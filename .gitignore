@@ -1,0 +1,21 @@
+# Python & uv
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+dist/
+build/
+*.egg-info/
+
+# Environment & secrets
+.env
+
+# Eval runtime artifacts (keep eval/cases.yaml and eval/REPORT.md in git)
+eval/cache/
+eval/results/
+
+# OS / Office files
+.DS_Store
+Thumbs.db
+*.docx
