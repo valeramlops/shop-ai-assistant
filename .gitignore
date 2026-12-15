@@ -19,3 +19,9 @@ eval/results/
 .DS_Store
 Thumbs.db
 *.docx
+
+# Agents
+AGENTS.md
+
+# Learninng
+src/_learning.py
