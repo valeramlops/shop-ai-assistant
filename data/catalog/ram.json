@@ -1,0 +1,512 @@
+[
+  {
+    "sku": "RAM-CRU-D4-8-3200",
+    "name": "Оперативная память Crucial DDR4 8 ГБ (CT8G4DFRA32A)",
+    "category_slug": "ram",
+    "brand": "Crucial",
+    "price": "2290.00",
+    "old_price": null,
+    "stock_qty": 24,
+    "warranty_months": 36,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 8,
+      "speed_mhz": 3200,
+      "kit": "1x8 ГБ"
+    },
+    "description": "Стандартный одиночный модуль DDR4 3200 МГц CL22 без радиаторов для офисных компьютеров и недорогого апгрейда памяти до двухканального режима. Работает на штатном напряжении 1.2 В по профилю JEDEC без настройки BIOS."
+  },
+  {
+    "sku": "RAM-CRU-S4-16-3200",
+    "name": "Оперативная память для ноутбука Crucial SO-DIMM DDR4 16 ГБ",
+    "category_slug": "ram",
+    "brand": "Crucial",
+    "price": "3690.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 36,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "kit": "1x16 ГБ"
+    },
+    "description": "Компактный модуль формата SO-DIMM для апгрейда ноутбуков и мини-ПК с памятью DDR4. Позволяет недорого расширить ОЗУ до 24 или 32 ГБ для комфортной работы с браузером, виртуализацией и обработкой фотографий."
+  },
+  {
+    "sku": "RAM-ADA-D4-16-3200",
+    "name": "Оперативная память ADATA XPG GAMMIX D35 DDR4 16 ГБ",
+    "category_slug": "ram",
+    "brand": "ADATA",
+    "price": "3990.00",
+    "old_price": null,
+    "stock_qty": 20,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "kit": "2x8 ГБ"
+    },
+    "description": "Доступный двухканальный комплект DDR4-3200 CL16 с низкопрофильными чёрными радиаторами высотой 34 мм. Не мешает крупным башенным кулерам и поддерживает профиль XMP 2.0 на платах AM4 и LGA1700."
+  },
+  {
+    "sku": "RAM-KNG-D4-16-3200",
+    "name": "Оперативная память Kingston FURY Beast Black DDR4 16 ГБ",
+    "category_slug": "ram",
+    "brand": "Kingston",
+    "price": "4490.00",
+    "old_price": "4990.00",
+    "stock_qty": 18,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mhz": 3200,
+      "kit": "2x8 ГБ"
+    },
+    "description": "Народный комплект DDR4-3200 CL16 с фирменными низкопрофильными радиаторами и проверенной совместимостью со всеми материнскими платами Intel и AMD. Пятилетняя гарантия и стабильная работа на штатных таймингах."
+  },
+  {
+    "sku": "RAM-PAT-D4-16-3600",
+    "name": "Оперативная память Patriot Viper Steel DDR4 16 ГБ",
+    "category_slug": "ram",
+    "brand": "Patriot",
+    "price": "4790.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 16,
+      "speed_mhz": 3600,
+      "kit": "2x8 ГБ"
+    },
+    "description": "Быстрый игровой набор DDR4-3600 CL17 в стильных серых алюминиевых радиаторах. Оптимальная частота 3600 МГц раскрывает шину Infinity Fabric процессоров AMD Ryzen 5000 на платформе AM4."
+  },
+  {
+    "sku": "RAM-GSK-D4-32-3200",
+    "name": "Оперативная память G.Skill Ripjaws V DDR4 32 ГБ",
+    "category_slug": "ram",
+    "brand": "G.Skill",
+    "price": "6990.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mhz": 3200,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Выгодный комплект на 32 ГБ DDR4-3200 CL16 для игровых и рабочих компьютеров на AM4 и LGA1700 DDR4. Строгие чёрные радиаторы без подсветки и проверенная стабильность в многопоточной нагрузке."
+  },
+  {
+    "sku": "RAM-KNG-D4-32-3200",
+    "name": "Оперативная память Kingston FURY Beast Black DDR4 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Kingston",
+    "price": "7490.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mhz": 3200,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Двухканальный набор 2x16 ГБ DDR4-3200 CL16 для комфортного гейминга, монтажа и работы с большим числом приложений. Компактная высота модулей гарантирует совместимость с любыми процессорными кулерами."
+  },
+  {
+    "sku": "RAM-COR-D4-32-3600",
+    "name": "Оперативная память Corsair Vengeance LPX DDR4 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Corsair",
+    "price": "8490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 32,
+      "speed_mhz": 3600,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Ультранизкие модули высотой 31 мм на частоте 3600 МГц CL18, специально созданные для компактных Mini-ITX сборок и систем с массивными двухсекционными кулерами. Алюминиевый теплораспределитель быстро отводит тепло."
+  },
+  {
+    "sku": "RAM-COR-D4-64-3200",
+    "name": "Оперативная память Corsair Vengeance LPX DDR4 64 ГБ",
+    "category_slug": "ram",
+    "brand": "Corsair",
+    "price": "13990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR4",
+      "capacity_gb": 64,
+      "speed_mhz": 3200,
+      "kit": "2x32 ГБ"
+    },
+    "description": "Большой двухмодульный комплект на 64 ГБ DDR4-3200 CL16 для модернизации рабочих станций AM4/LGA1700 под видеомонтаж, Docker-контейнеры, базы данных и тяжёлую обработку графики."
+  },
+  {
+    "sku": "RAM-ADA-S5-16-5600",
+    "name": "Оперативная память для ноутбука ADATA Premier SO-DIMM DDR5 16 ГБ",
+    "category_slug": "ram",
+    "brand": "ADATA",
+    "price": "5290.00",
+    "old_price": "5990.00",
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 16,
+      "speed_mhz": 5600,
+      "kit": "1x16 ГБ"
+    },
+    "description": "Одиночный модуль DDR5 SO-DIMM 5600 МГц с встроенным контроллером питания PMIC и коррекцией ошибок On-Die ECC. Отлично подходит для расширения памяти до 32 ГБ в современных игровых и рабочих ноутбуках."
+  },
+  {
+    "sku": "RAM-CRU-D5-16-5600",
+    "name": "Оперативная память Crucial DDR5 16 ГБ (CT16G56C46U5)",
+    "category_slug": "ram",
+    "brand": "Crucial",
+    "price": "5490.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 36,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 16,
+      "speed_mhz": 5600,
+      "kit": "1x16 ГБ"
+    },
+    "description": "Бюджетная одиночная планка настольной DDR5-5600 для старта сборки на AM5 или LGA1700/1851 с возможностью позже докупить второй такой же модуль. Стандарт JEDEC 1.1 В гарантирует мгновенный запуск без разгона."
+  },
+  {
+    "sku": "RAM-PAT-D5-32-6000",
+    "name": "Оперативная память Patriot Viper Venom DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Patriot",
+    "price": "10490.00",
+    "old_price": null,
+    "stock_qty": 17,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Самый доступный комплект DDR5-6000 с низкими таймингами CL30 и одновременной поддержкой профилей Intel XMP 3.0 и AMD EXPO. Лучшее соотношение цены и скорости для массовых игровых ПК на AM5 и LGA1700."
+  },
+  {
+    "sku": "RAM-ADA-D5-32-6000B",
+    "name": "Оперативная память ADATA XPG Lancer Blade Black DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "ADATA",
+    "price": "11490.00",
+    "old_price": "12990.00",
+    "stock_qty": 15,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Популярный низкопрофильный комплект DDR5-6000 CL30 на отборных чипах SK Hynix с поддержкой AMD EXPO и Intel XMP 3.0. Компактные радиаторы 33.8 мм без подсветки легко помещаются под любую башню охлаждения."
+  },
+  {
+    "sku": "RAM-KNG-S5-32-5600",
+    "name": "Оперативная память для ноутбука Kingston FURY Impact SO-DIMM DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Kingston",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 5600,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Парный высокоскоростной комплект SO-DIMM DDR5-5600 с пониженными таймингами CL40 и технологией Plug N Play, автоматически выставляющей максимальную частоту в игровых ноутбуках ASUS TUF, Lenovo LOQ и MSI Katana."
+  },
+  {
+    "sku": "RAM-TMG-D5-32-6000C",
+    "name": "Оперативная память TeamGroup T-Create Expert DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "TeamGroup",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Минималистичный комплект DDR5-6000 CL30 с 10-слойной печатной платой, термопроводящим силиконом и цельным перфорированным радиатором 32 мм. Разработан для стабильной длительной работы дизайнеров, программистов и геймеров."
+  },
+  {
+    "sku": "RAM-GSK-D5-32-6000F",
+    "name": "Оперативная память G.Skill Flare X5 DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "G.Skill",
+    "price": "12490.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Эталонный низкопрофильный (33 мм) комплект DDR5-6000 CL30, специально настроенный под процессоры AMD Ryzen 7000/9000 с профилем AMD EXPO. Минимальные задержки и отсутствие лишней RGB-подсветки."
+  },
+  {
+    "sku": "RAM-KNG-D5-32-6000",
+    "name": "Оперативная память Kingston FURY Beast Black DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Kingston",
+    "price": "12990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Универсальный комплект 2x16 ГБ DDR5-6000 CL30 с двойной сертификацией AMD EXPO и Intel XMP 3.0. Отличается высокой надёжностью, скромной высотой 34.9 мм и широкой поддержкой в списках QVL материнских плат."
+  },
+  {
+    "sku": "RAM-COR-D5-32-6000",
+    "name": "Оперативная память Corsair Vengeance DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Corsair",
+    "price": "13490.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Строгий матово-чёрный набор DDR5-6000 CL30 с поддержкой EXPO/XMP и встроенной регулировкой напряжения через Corsair iCUE. Компактная высота 35 мм подходит для компактных сборок и воздушного охлаждения."
+  },
+  {
+    "sku": "RAM-ADA-D5-32-6000W",
+    "name": "Оперативная память ADATA XPG Lancer RGB White DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "ADATA",
+    "price": "13990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Белоснежный комплект DDR5-6000 CL30 с яркой равномерной ARGB-подсветкой, синхронизируемой с ASUS Aura Sync, MSI Mystic Light и Gigabyte RGB Fusion. Идеально дополняет белые сборки на B850/B860."
+  },
+  {
+    "sku": "RAM-COR-D5-32-6000R",
+    "name": "Оперативная память Corsair Vengeance RGB DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Corsair",
+    "price": "14490.00",
+    "old_price": "15990.00",
+    "stock_qty": 9,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Версия Vengeance DDR5-6000 CL30 с панорамной 10-зонной динамической RGB-подсветкой, управляемой через iCUE. Сочетает низкие задержки для игр и эффектный внешний вид в корпусах с прозрачной стенкой."
+  },
+  {
+    "sku": "RAM-GSK-D5-32-6000N",
+    "name": "Оперативная память G.Skill Trident Z5 Neo RGB DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "G.Skill",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6000,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Премиальный игровой комплект DDR5-6000 CL30 с профилем AMD EXPO, двухтекстурным алюминиевым радиатором и тонкой RGB-полосой. Оптимальный выбор в пару к Ryzen 7 7800X3D и 9800X3D."
+  },
+  {
+    "sku": "RAM-KNG-D5-32-6400",
+    "name": "Оперативная память Kingston FURY Renegade Silver DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "Kingston",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 6400,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Высокочастотный набор DDR5-6400 CL32 с массивными чёрно-серебристыми радиаторами для платформ Intel LGA1700/1851 и ручной настройки под Ryzen 9000. Обеспечивает высокую пропускную способность без перегрева."
+  },
+  {
+    "sku": "RAM-TMG-D5-32-7200",
+    "name": "Оперативная память TeamGroup T-Force Delta RGB DDR5 32 ГБ",
+    "category_slug": "ram",
+    "brand": "TeamGroup",
+    "price": "16990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 32,
+      "speed_mhz": 7200,
+      "kit": "2x16 ГБ"
+    },
+    "description": "Разогнанный игровой комплект DDR5-7200 CL34 с широкоугольной 120-градусной RGB-подсветкой. Раскрывает потенциал процессоров Intel Core 14-го поколения и Core Ultra 200S на платах Z790/Z890."
+  },
+  {
+    "sku": "RAM-CRU-D5-48-6000",
+    "name": "Оперативная память Crucial Pro Overclocking DDR5 48 ГБ",
+    "category_slug": "ram",
+    "brand": "Crucial",
+    "price": "18490.00",
+    "old_price": "20990.00",
+    "stock_qty": 8,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 48,
+      "speed_mhz": 6000,
+      "kit": "2x24 ГБ"
+    },
+    "description": "Небинарный комплект на 48 ГБ (2x24 ГБ) DDR5-6000 CL36 — идеальный промежуточный объём для тех, кому уже тесно на 32 ГБ в браузере, IDE и современных играх, но не хочется переплачивать за 64 ГБ."
+  },
+  {
+    "sku": "RAM-COR-D5-48-6400",
+    "name": "Оперативная память Corsair Vengeance RGB DDR5 48 ГБ",
+    "category_slug": "ram",
+    "brand": "Corsair",
+    "price": "21990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 48,
+      "speed_mhz": 6400,
+      "kit": "2x24 ГБ"
+    },
+    "description": "Высокоскоростной небинарный набор 2x24 ГБ DDR5-6400 CL32 с 10-зонной RGB-подсветкой. Одноранговые 24-гигабайтные модули отлично держат высокие частоты и меньше нагружают контроллер памяти процессора."
+  },
+  {
+    "sku": "RAM-ADA-D5-64-6000",
+    "name": "Оперативная память ADATA XPG Lancer Blade DDR5 64 ГБ",
+    "category_slug": "ram",
+    "brand": "ADATA",
+    "price": "22990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 64,
+      "speed_mhz": 6000,
+      "kit": "2x32 ГБ"
+    },
+    "description": "Рабочий и игровой комплект 64 ГБ (2x32 ГБ) DDR5-6000 CL30 в низком корпусе с поддержкой EXPO и XMP 3.0. Два модуля вместо четырёх гарантируют стабильный запуск на 6000 МГц на любой плате AM5 и LGA1851."
+  },
+  {
+    "sku": "RAM-KNG-D5-64-6000",
+    "name": "Оперативная память Kingston FURY Beast Black DDR5 64 ГБ",
+    "category_slug": "ram",
+    "brand": "Kingston",
+    "price": "24990.00",
+    "old_price": "27990.00",
+    "stock_qty": 6,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 64,
+      "speed_mhz": 6000,
+      "kit": "2x32 ГБ"
+    },
+    "description": "Надёжный двухмодульный комплект на 64 ГБ DDR5-6000 CL30 для монтажа 4K-видео, Unreal Engine, виртуальных машин и локальных ИИ-пайплайнов. Сертифицирован под AMD EXPO и Intel XMP 3.0."
+  },
+  {
+    "sku": "RAM-GSK-D5-64-6000N",
+    "name": "Оперативная память G.Skill Trident Z5 Neo RGB DDR5 64 ГБ",
+    "category_slug": "ram",
+    "brand": "G.Skill",
+    "price": "26990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 64,
+      "speed_mhz": 6000,
+      "kit": "2x32 ГБ"
+    },
+    "description": "Флагманский 64-гигабайтный комплект DDR5-6000 CL30 с профилем AMD EXPO для топовых сборок на Ryzen 9 9900X и 9950X3D. Отборные чипы обеспечивают стабильность под круглосуточным рендерингом."
+  },
+  {
+    "sku": "RAM-GSK-D5-48-8200C",
+    "name": "Оперативная память G.Skill Trident Z5 CK CUDIMM DDR5 48 ГБ",
+    "category_slug": "ram",
+    "brand": "G.Skill",
+    "price": "29990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 48,
+      "speed_mhz": 8200,
+      "kit": "2x24 ГБ"
+    },
+    "description": "Новейшая память стандарта CUDIMM со встроенным тактовым драйвером CKD, созданная специально для материнских плат Z890 и процессоров Intel Core Ultra 200S (LGA1851). Стабильно работает на экстремальной частоте 8200 МГц CL40 с зеркальными чёрными радиаторами."
+  },
+  {
+    "sku": "RAM-COR-D5-96-6000",
+    "name": "Оперативная память Corsair Dominator Titanium DDR5 96 ГБ",
+    "category_slug": "ram",
+    "brand": "Corsair",
+    "price": "41990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 60,
+    "attributes": {
+      "ram_type": "DDR5",
+      "capacity_gb": 96,
+      "speed_mhz": 6000,
+      "kit": "2x48 ГБ"
+    },
+    "description": "Флагманский набор сверхвысокого объёма 96 ГБ (2x48 ГБ) DDR5-6000 CL30 с запатентованным охлаждением DHX и сменной верхней RGB-панелью. Создан для тяжёлого 3D-моделирования, анализа данных и локальных языковых моделей без потери скорости."
+  }
+]

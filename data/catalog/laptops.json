@@ -1,0 +1,762 @@
+[
+  {
+    "sku": "LAP-ASUS-VB15-R3",
+    "name": "Ноутбук ASUS Vivobook Go 15 E1504FA",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "36990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "AMD Ryzen 3 7320U",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "gpu": "Встроенная AMD Radeon 610M",
+      "screen_inches": 15.6,
+      "weight_kg": 1.63
+    },
+    "description": "Лёгкий базовый ноутбук для учёбы, браузера, документов и видеозвонков. Матовый Full HD экран с антибликовым покрытием и шарниром на 180 градусов, физическая шторка веб-камеры и быстрая зарядка до 60% за 49 минут."
+  },
+  {
+    "sku": "LAP-LNV-SLIM3-R5",
+    "name": "Ноутбук Lenovo IdeaPad Slim 3 15AMN8",
+    "category_slug": "laptops",
+    "brand": "Lenovo",
+    "price": "44990.00",
+    "old_price": "49990.00",
+    "stock_qty": 11,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 7520U",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "gpu": "Встроенная AMD Radeon 610M",
+      "screen_inches": 15.6,
+      "weight_kg": 1.62
+    },
+    "description": "Практичный ноутбук для дома и учёбы с тихой системой охлаждения и накопителем NVMe SSD на 512 ГБ. Оснащён матовой IPS-матрицей Full HD, полноразмерной клавиатурой с цифровым блоком и портом USB-C с поддержкой Power Delivery."
+  },
+  {
+    "sku": "LAP-LNV-SLIM3-I5",
+    "name": "Ноутбук Lenovo IdeaPad Slim 3 15IAH8",
+    "category_slug": "laptops",
+    "brand": "Lenovo",
+    "price": "54990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-12450H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel UHD Graphics",
+      "screen_inches": 15.6,
+      "weight_kg": 1.62
+    },
+    "description": "Старшая модификация линейки IdeaPad Slim 3 на производительном 8-ядерном процессоре Intel Core i5 H-серии и 16 ГБ оперативной памяти. Подходит для многозадачной офисной работы, больших таблиц, программирования и обработки фото."
+  },
+  {
+    "sku": "LAP-ACER-ASP3-R5",
+    "name": "Ноутбук Acer Aspire 3 A315-24P",
+    "category_slug": "laptops",
+    "brand": "Acer",
+    "price": "46990.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 7520U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная AMD Radeon 610M",
+      "screen_inches": 15.6,
+      "weight_kg": 1.78
+    },
+    "description": "Надёжный повседневный ноутбук с запасом оперативной памяти 16 ГБ LPDDR5 для комфортной работы с десятками вкладок в браузере. Энергоэффективный процессор обеспечивает до 9 часов автономной работы без подзарядки."
+  },
+  {
+    "sku": "LAP-HP-255G10-R5",
+    "name": "Ноутбук HP 255 G10",
+    "category_slug": "laptops",
+    "brand": "HP",
+    "price": "52990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 7530U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная AMD Radeon Graphics",
+      "screen_inches": 15.6,
+      "weight_kg": 1.52
+    },
+    "description": "Тонкий рабочий ноутбук весом всего 1.52 кг с шестиядерным процессором Ryzen 5 и встроенным модулем безопасности TPM 2.0. Удобен для командировок, удалённой работы и корпоративных задач, оснащён влагозащищённой клавиатурой."
+  },
+  {
+    "sku": "LAP-MSI-MOD15-I5",
+    "name": "Ноутбук MSI Modern 15 B12M",
+    "category_slug": "laptops",
+    "brand": "MSI",
+    "price": "57990.00",
+    "old_price": "64990.00",
+    "stock_qty": 7,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-1235U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel Iris Xe Graphics",
+      "screen_inches": 15.6,
+      "weight_kg": 1.7
+    },
+    "description": "Стильный офисный ноутбук с белой подсветкой клавиатуры, увеличенным тачпадом и сертификацией прочности MIL-STD-810G. Графика Intel Iris Xe уверенно справляется с видео в 4K, базовым монтажом и лёгкими онлайн-играми."
+  },
+  {
+    "sku": "LAP-HNR-MBX16-I5",
+    "name": "Ноутбук Honor MagicBook X16 2024",
+    "category_slug": "laptops",
+    "brand": "Honor",
+    "price": "62990.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-12450H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel UHD Graphics",
+      "screen_inches": 16.0,
+      "weight_kg": 1.68
+    },
+    "description": "Металлический ноутбук с увеличенным 16-дюймовым IPS-экраном формата 16:10 и защитой зрения TÜV Rheinland. Имеет второй свободный слот M.2 для установки дополнительного SSD, сканер отпечатков пальцев в кнопке питания и компактный блок USB-C 65 Вт."
+  },
+  {
+    "sku": "LAP-HUA-MBD16-I5",
+    "name": "Ноутбук Huawei MateBook D 16 2024 MCLF-X",
+    "category_slug": "laptops",
+    "brand": "Huawei",
+    "price": "71990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-13420H",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "Встроенная Intel UHD Graphics",
+      "screen_inches": 16.0,
+      "weight_kg": 1.72
+    },
+    "description": "Крупноформатный ноутбук в алюминиевом корпусе с накопителем на 1 ТБ и цифровым блоком клавиш. Антенна Metaline обеспечивает стабильный приём Wi-Fi на большом расстоянии, а экран 16:10 удобен для кода и документов."
+  },
+  {
+    "sku": "LAP-XIA-RBP15-R7",
+    "name": "Ноутбук Xiaomi RedmiBook Pro 15 2023 Ryzen Edition",
+    "category_slug": "laptops",
+    "brand": "Xiaomi",
+    "price": "79990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 7840HS",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная AMD Radeon 780M",
+      "screen_inches": 15.6,
+      "weight_kg": 1.78
+    },
+    "description": "Производительный ноутбук в цельнометаллическом корпусе с экраном 3.2K 120 Гц и мощной встроенной графикой Radeon 780M. Отлично подходит для разработки, цветокоррекции и запуска современных игр на средне-низких настройках без дискретной видеокарты."
+  },
+  {
+    "sku": "LAP-ACER-SWGO14-U5",
+    "name": "Ноутбук Acer Swift Go 14 SFG14-73",
+    "category_slug": "laptops",
+    "brand": "Acer",
+    "price": "89990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core Ultra 5 125H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel Arc Graphics",
+      "screen_inches": 14.0,
+      "weight_kg": 1.32
+    },
+    "description": "Компактный ультрабук на платформе Intel Evo с ярким 2.8K OLED-дисплеем 90 Гц и двумя портами Thunderbolt 4. Весит 1.32 кг, оснащён веб-камерой 1440p с ИИ-шумоподавлением и работает от батареи до 12 часов."
+  },
+  {
+    "sku": "LAP-ASUS-UX3405-U5",
+    "name": "Ноутбук ASUS Zenbook 14 OLED UX3405MA-QD280",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "99990.00",
+    "old_price": "112990.00",
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 5 125H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel Arc Graphics",
+      "screen_inches": 14.0,
+      "weight_kg": 1.2
+    },
+    "description": "Ультратонкий алюминиевый ультрабук весом 1.2 кг с эталонным OLED-экраном Lumina 100% DCI-P3 и аккумулятором 75 Вт·ч. Тихий в работе, заряжается через USB-C и оборудован акустикой Harman Kardon."
+  },
+  {
+    "sku": "LAP-ASUS-UX3405-U7",
+    "name": "Ноутбук ASUS Zenbook 14 OLED UX3405MA-PP310",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "134990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 7 155H",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "Встроенная Intel Arc Graphics",
+      "screen_inches": 14.0,
+      "weight_kg": 1.2
+    },
+    "description": "Старшая конфигурация Zenbook 14 OLED с процессором Core Ultra 7, 32 ГБ памяти LPDDR5X, SSD на 1 ТБ и дисплеем 2.8K 120 Гц. Создан для разработчиков, аналитиков и дизайнеров, которым нужна максимальная мобильность без компромиссов по памяти."
+  },
+  {
+    "sku": "LAP-HUA-MB14-U5",
+    "name": "Ноутбук Huawei MateBook 14 2024 FLMH-X",
+    "category_slug": "laptops",
+    "brand": "Huawei",
+    "price": "94990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core Ultra 5 125H",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "Встроенная Intel Arc Graphics",
+      "screen_inches": 14.2,
+      "weight_kg": 1.31
+    },
+    "description": "Элегантный ультрабук с сенсорным OLED-экраном 2.8K 120 Гц формата 3:2, на котором помещается больше строк текста и кода. Быстрый SSD на 1 ТБ и аккумулятор 70 Вт·ч делают его отличным выбором для работы в дороге."
+  },
+  {
+    "sku": "LAP-LNV-TPE14-R5",
+    "name": "Ноутбук Lenovo ThinkPad E14 Gen 5",
+    "category_slug": "laptops",
+    "brand": "Lenovo",
+    "price": "82990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 7530U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная AMD Radeon Graphics",
+      "screen_inches": 14.0,
+      "weight_kg": 1.43
+    },
+    "description": "Корпоративный ноутбук знаменитой серии ThinkPad с фирменным манипулятором TrackPoint, удобнейшей клавиатурой с подсветкой и портом Ethernet RJ-45. Прошёл испытания по военному стандарту MIL-STD-810H и поддерживает расширение ОЗУ."
+  },
+  {
+    "sku": "LAP-HP-PB450-I5",
+    "name": "Ноутбук HP ProBook 450 G10",
+    "category_slug": "laptops",
+    "brand": "HP",
+    "price": "86990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i5-1335U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel Iris Xe Graphics",
+      "screen_inches": 15.6,
+      "weight_kg": 1.79
+    },
+    "description": "Бизнес-ноутбук с алюминиевой крышкой, полноценным проводным портом RJ-45, двумя слотами SO-DIMM для апгрейда памяти до 32 ГБ и сканером отпечатка пальца. Надёжный рабочий инструмент для офиса и бухгалтерии."
+  },
+  {
+    "sku": "LAP-DELL-LAT5440-I7",
+    "name": "Ноутбук Dell Latitude 5440",
+    "category_slug": "laptops",
+    "brand": "Dell",
+    "price": "118990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "cpu": "Intel Core i7-1355U",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel Iris Xe Graphics",
+      "screen_inches": 14.0,
+      "weight_kg": 1.36
+    },
+    "description": "Корпоративный ноутбук премиум-класса с расширенной трёхлетней гарантией, двумя портами Thunderbolt 4, ИК-камерой Windows Hello и интеллектуальной системой снижения шума при звонках. Весит 1.36 кг и легко апгрейдится."
+  },
+  {
+    "sku": "LAP-APL-MBA13-M2",
+    "name": "Ноутбук Apple MacBook Air 13 M2 (8/256)",
+    "category_slug": "laptops",
+    "brand": "Apple",
+    "price": "92990.00",
+    "old_price": "104990.00",
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Apple M2",
+      "ram_gb": 8,
+      "storage_gb": 256,
+      "gpu": "Встроенная Apple M2 8-core",
+      "screen_inches": 13.6,
+      "weight_kg": 1.24
+    },
+    "description": "Абсолютно бесшумный ультрабук без вентиляторов в тонком алюминиевом корпусе с дисплеем Liquid Retina и магнитной зарядкой MagSafe 3. Работает до 18 часов от одного заряда, идеален для учёбы, текстов и повседневных задач."
+  },
+  {
+    "sku": "LAP-APL-MBA13-M3",
+    "name": "Ноутбук Apple MacBook Air 13 M3 (16/512)",
+    "category_slug": "laptops",
+    "brand": "Apple",
+    "price": "139990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Apple M3",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Apple M3 10-core",
+      "screen_inches": 13.6,
+      "weight_kg": 1.24
+    },
+    "description": "Обновлённый MacBook Air на чипе Apple M3 с увеличенным объёмом объединённой памяти 16 ГБ и SSD на 512 ГБ. Поддерживает Wi-Fi 6E, подключение двух внешних мониторов при закрытой крышке и аппаратное декодирование AV1."
+  },
+  {
+    "sku": "LAP-APL-MBA15-M3",
+    "name": "Ноутбук Apple MacBook Air 15 M3 (16/512)",
+    "category_slug": "laptops",
+    "brand": "Apple",
+    "price": "159990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Apple M3",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Apple M3 10-core",
+      "screen_inches": 15.3,
+      "weight_kg": 1.51
+    },
+    "description": "Большой 15.3-дюймовый MacBook Air на базе чипа M3 с шестью динамиками и потрясающей автономностью. Сохраняет тонкий профиль 11.5 мм и пассивное бесшумное охлаждение, предоставляя просторное рабочее поле для двух окон рядом."
+  },
+  {
+    "sku": "LAP-APL-MBP14-M3P",
+    "name": "Ноутбук Apple MacBook Pro 14 M3 Pro (18/512)",
+    "category_slug": "laptops",
+    "brand": "Apple",
+    "price": "219990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Apple M3 Pro",
+      "ram_gb": 18,
+      "storage_gb": 512,
+      "gpu": "Встроенная Apple M3 Pro 14-core",
+      "screen_inches": 14.2,
+      "weight_kg": 1.61
+    },
+    "description": "Профессиональная рабочая станция с mini-LED экраном Liquid Retina XDR 120 Гц, яркостью до 1600 нит в HDR, полноразмерным HDMI и кардридером SDXC. Высокая пропускная способность памяти ускоряет монтаж видео 4K ProRes, компиляцию и работу с локальными моделями ИИ."
+  },
+  {
+    "sku": "LAP-MSI-THIN15-2050",
+    "name": "Ноутбук MSI Thin 15 B12UCX",
+    "category_slug": "laptops",
+    "brand": "MSI",
+    "price": "69990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-12450H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "NVIDIA GeForce RTX 2050 4 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 1.86
+    },
+    "description": "Доступный игровой ноутбук в тонком корпусе весом 1.86 кг с экраном IPS 144 Гц и синей подсветкой клавиатуры. Подойдёт для киберспортивных дисциплин (CS2, Dota 2, Valorant), учёбы на инженерных специальностях и любительского монтажа."
+  },
+  {
+    "sku": "LAP-ASUS-TUF15-3050",
+    "name": "Ноутбук ASUS TUF Gaming F15 FX507ZC4",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "84990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-12500H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "NVIDIA GeForce RTX 3050 4 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.2
+    },
+    "description": "Прочный игровой ноутбук с защищённым корпусом стандарта MIL-STD-810H, экраном Full HD 144 Гц с технологией Adaptive-Sync и двумя вентиляторами Arc Flow. Младшая модель в серии TUF Gaming F15 для комфортного гейминга в Full HD."
+  },
+  {
+    "sku": "LAP-ACER-NITV15-4050",
+    "name": "Ноутбук Acer Nitro V 15 ANV15-51",
+    "category_slug": "laptops",
+    "brand": "Acer",
+    "price": "89990.00",
+    "old_price": "97990.00",
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-13420H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "NVIDIA GeForce RTX 4050 6 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.11
+    },
+    "description": "Сбалансированный игровой ноутбук с видеокартой RTX 4050 с поддержкой DLSS 3 и генерации кадров, памятью DDR5 и портом Thunderbolt 4. Оснащён двумя слотами M.2 для простого добавления второго SSD."
+  },
+  {
+    "sku": "LAP-HP-VIC15-4050",
+    "name": "Ноутбук HP Victus 15-fa1093",
+    "category_slug": "laptops",
+    "brand": "HP",
+    "price": "91990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-13420H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "NVIDIA GeForce RTX 4050 6 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.29
+    },
+    "description": "Игровой ноутбук в сдержанном строгом дизайне без агрессивной подсветки, который органично смотрится и в офисе, и на учёбе. Оснащён дисплеем IPS 144 Гц, аудиосистемой B&O и полноразмерной клавиатурой с цифровым блоком."
+  },
+  {
+    "sku": "LAP-GIG-G5KF-4060",
+    "name": "Ноутбук Gigabyte G5 KF5",
+    "category_slug": "laptops",
+    "brand": "Gigabyte",
+    "price": "99990.00",
+    "old_price": "109990.00",
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i7-13620H",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.08
+    },
+    "description": "Один из самых доступных ноутбуков с видеокартой GeForce RTX 4060 на 8 ГБ и процессором Core i7 13-го поколения. Охлаждение WINDFORCE Infinity поддерживает стабильные частоты в современных ААА-играх и 3D-редакторах."
+  },
+  {
+    "sku": "LAP-LNV-LOQ15-4060",
+    "name": "Ноутбук Lenovo LOQ 15IRX9",
+    "category_slug": "laptops",
+    "brand": "Lenovo",
+    "price": "109990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-13450HX",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.38
+    },
+    "description": "Популярный игровой ноутбук с полноваттной видеокартой RTX 4060 (до 115 Вт), экраном 100% sRGB 144 Гц с G-SYNC и передовой системой отвода горячего воздуха строго назад. Оснащён ИИ-чипом LA1 для динамического распределения питания."
+  },
+  {
+    "sku": "LAP-MSI-KAT15-4060",
+    "name": "Ноутбук MSI Katana 15 B13VFK",
+    "category_slug": "laptops",
+    "brand": "MSI",
+    "price": "112990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i7-13620H",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.25
+    },
+    "description": "Игровой ноутбук с вместительным SSD на 1 ТБ, 4-зонной RGB-подсветкой клавиатуры с выделенными клавишами WASD и системой охлаждения Cooler Boost 5 с 6 тепловыми трубками. Поддерживает MUX-переключатель для максимального FPS."
+  },
+  {
+    "sku": "LAP-ASUS-TUF15-4060",
+    "name": "Ноутбук ASUS TUF Gaming F15 FX507VV",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "114990.00",
+    "old_price": "129990.00",
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i7-13620H",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.2
+    },
+    "description": "Старшая версия TUF Gaming F15 с видеокартой RTX 4060 на 140 Вт, аккумулятором повышенной ёмкости 90 Вт·ч, экраном 100% sRGB 144 Гц и SSD на 1 ТБ. Поддерживает NVIDIA Advanced Optimus и зарядку до 100 Вт через USB-C."
+  },
+  {
+    "sku": "LAP-ASUS-TUFA15-4060",
+    "name": "Ноутбук ASUS TUF Gaming A15 FA507NV",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "119990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 7735HS",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.2
+    },
+    "description": "Аналог TUF Gaming F15 на энергоэффективном 8-ядерном процессоре AMD Ryzen 7, обеспечивающий лучшую автономность среди игровых моделей — до 10 часов при просмотре видео. Оснащён портом USB4 и двумя слотами DDR5 SO-DIMM."
+  },
+  {
+    "sku": "LAP-GIG-AORUS15-4060",
+    "name": "Ноутбук Gigabyte AORUS 15 BKF",
+    "category_slug": "laptops",
+    "brand": "Gigabyte",
+    "price": "134990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i7-13700H",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 2.39
+    },
+    "description": "Игровой ноутбук суббренда AORUS с чётким QHD-дисплеем 2560x1440 165 Гц и полным охватом DCI-P3, откалиброванным на заводе. Алюминиевая крышка, аккумулятор 99 Вт·ч и два слота PCIe 4.0 M.2."
+  },
+  {
+    "sku": "LAP-ACER-PRED16-5060",
+    "name": "Ноутбук Acer Predator Helios Neo 16 PHN16-73 (2026)",
+    "category_slug": "laptops",
+    "brand": "Acer",
+    "price": "149990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core Ultra 7 255HX",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5060 8 ГБ",
+      "screen_inches": 16.0,
+      "weight_kg": 2.55
+    },
+    "description": "Обновлённый 16-дюймовый геймерский ноутбук 2026 года на процессоре Core Ultra 7 255HX и видеокарте RTX 5060 с памятью GDDR7 и поддержкой DLSS 4 Multi Frame Generation. Жидкий металл на кристалле, металлические вентиляторы AeroBlade 3D и экран WQXGA 165 Гц с яркостью 400 нит."
+  },
+  {
+    "sku": "LAP-HP-OMEN16-4070",
+    "name": "Ноутбук HP OMEN 16-wf1015",
+    "category_slug": "laptops",
+    "brand": "HP",
+    "price": "169990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i7-14700HX",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4070 8 ГБ",
+      "screen_inches": 16.1,
+      "weight_kg": 2.35
+    },
+    "description": "Высокопроизводительный игровой ноутбук с 32 ГБ памяти DDR5-5600, видеокартой RTX 4070 и экраном QHD 240 Гц с откликом 3 мс. Улучшенное охлаждение OMEN Tempest Cooling уверенно держит нагрузку в играх 2K и рендеринге."
+  },
+  {
+    "sku": "LAP-LNV-LEG5P-4070",
+    "name": "Ноутбук Lenovo Legion Pro 5 16IRX9",
+    "category_slug": "laptops",
+    "brand": "Lenovo",
+    "price": "179990.00",
+    "old_price": "199990.00",
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i7-14700HX",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4070 8 ГБ",
+      "screen_inches": 16.0,
+      "weight_kg": 2.5
+    },
+    "description": "Флагман среднего класса с дисплеем PureSight Gaming 2560x1600 240 Гц, яркостью 500 нит и поддержкой HDR400. Фирменная клавиатура TrueStrike, охлаждение ColdFront и быстрая зарядка Super Rapid Charge до 70% за 30 минут."
+  },
+  {
+    "sku": "LAP-ASUS-STRIX16-5070TI",
+    "name": "Ноутбук ASUS ROG Strix G16 G615LR (2026)",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "219990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 9 275HX",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti 12 ГБ",
+      "screen_inches": 16.0,
+      "weight_kg": 2.5
+    },
+    "description": "Топовый игровой ноутбук 2026 года с 24-ядерным Core Ultra 9 275HX, видеокартой RTX 5070 Ti на 12 ГБ GDDR7 с DLSS 4 и дисплеем ROG Nebula 240 Гц (100% DCI-P3, Pantone Validated). Трёхвентиляторное охлаждение с жидким металлом и испарительной камерой."
+  },
+  {
+    "sku": "LAP-MSI-CREA16-4070",
+    "name": "Ноутбук MSI Creator M16 HX C14VGG",
+    "category_slug": "laptops",
+    "brand": "MSI",
+    "price": "209990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i9-14900HX",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4070 8 ГБ",
+      "screen_inches": 16.0,
+      "weight_kg": 2.25
+    },
+    "description": "Мобильная станция для видеомонтажа, 3D-графики и архитектуры на драйверах NVIDIA Studio. Строгий корпус из магниевого сплава, экран QHD+ 16:10 с заводской калибровкой цвета Delta E < 2 и поддержкой апгрейда памяти до 96 ГБ."
+  },
+  {
+    "sku": "LAP-ASUS-ZEPH16-5070",
+    "name": "Ноутбук ASUS ROG Zephyrus G16 GU605CR (2026)",
+    "category_slug": "laptops",
+    "brand": "ASUS",
+    "price": "234990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 9 285H",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5070 8 ГБ",
+      "screen_inches": 16.0,
+      "weight_kg": 1.85
+    },
+    "description": "Ультратонкий игровой и творческий ноутбук 2026 года в фрезерованном алюминиевом корпусе толщиной 14.9 мм и весом 1.85 кг. Оснащён видеокартой RTX 5070 GDDR7 с DLSS 4, OLED-дисплеем ROG Nebula 2.5K 240 Гц с G-SYNC и шестью динамиками."
+  },
+  {
+    "sku": "LAP-DELL-XPS15-4060",
+    "name": "Ноутбук Dell XPS 15 9530",
+    "category_slug": "laptops",
+    "brand": "Dell",
+    "price": "239990.00",
+    "old_price": null,
+    "stock_qty": 1,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i7-13700H",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "screen_inches": 15.6,
+      "weight_kg": 1.92
+    },
+    "description": "Премиальный безрамочный ноутбук с корпусом из алюминия и углеволокна, сенсорным 3.5K OLED-экраном InfinityEdge и полноразмерным слотом для SD-карт. Гармонично сочетает имиджевый дизайн и мощь для Adobe Premiere и Blender."
+  },
+  {
+    "sku": "LAP-LNV-TPX1C-U7",
+    "name": "Ноутбук Lenovo ThinkPad X1 Carbon Gen 12",
+    "category_slug": "laptops",
+    "brand": "Lenovo",
+    "price": "214990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 36,
+    "attributes": {
+      "cpu": "Intel Core Ultra 7 155U",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "Встроенная Intel Graphics",
+      "screen_inches": 14.0,
+      "weight_kg": 1.09
+    },
+    "description": "Флагманский ультралёгкий бизнес-ноутбук из карбонового волокна весом 1.09 кг с 3-летней гарантией. Оснащён 2.8K OLED-экраном 120 Гц с антибликовым покрытием, модемом Wi-Fi 6E и расширенной аппаратной защитой ThinkShield."
+  },
+  {
+    "sku": "LAP-APL-MBP16-M3P",
+    "name": "Ноутбук Apple MacBook Pro 16 M3 Pro (36/1000)",
+    "category_slug": "laptops",
+    "brand": "Apple",
+    "price": "269990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Apple M3 Pro",
+      "ram_gb": 36,
+      "storage_gb": 1000,
+      "gpu": "Встроенная Apple M3 Pro 18-core",
+      "screen_inches": 16.2,
+      "weight_kg": 2.14
+    },
+    "description": "Флагманский 16-дюймовый MacBook Pro с 36 ГБ объединённой памяти, 1 ТБ сверхбыстрого SSD и эталонным экраном Liquid Retina XDR 120 Гц. Обеспечивает до 22 часов автономности и стабильную максимальную мощность даже при работе от батареи."
+  },
+  {
+    "sku": "LAP-MSI-RAID18-5080",
+    "name": "Ноутбук MSI Raider 18 HX AI A2XW (2026)",
+    "category_slug": "laptops",
+    "brand": "MSI",
+    "price": "329990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 9 285HX",
+      "ram_gb": 64,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5080 16 ГБ",
+      "screen_inches": 18.0,
+      "weight_kg": 3.6
+    },
+    "description": "Экстремальная замена настольному ПК 2026 года с 64 ГБ ОЗУ DDR5, SSD PCIe 5.0 на 2 ТБ и флагманской графикой RTX 5080 на 16 ГБ GDDR7 (до 175 Вт, DLSS 4). Mini-LED дисплей UHD+ 120 Гц, акустика Dynaudio из шести динамиков и два порта Thunderbolt 5."
+  }
+]

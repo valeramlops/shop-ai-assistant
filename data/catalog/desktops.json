@@ -1,0 +1,452 @@
+[
+  {
+    "sku": "PC-MSI-PRODP21-I3",
+    "name": "Компьютер MSI PRO DP21 14M",
+    "category_slug": "desktops",
+    "brand": "MSI",
+    "price": "38990.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i3-14100",
+      "ram_gb": 8,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel UHD Graphics 730",
+      "psu_w": 120
+    },
+    "description": "Сверхкомпактный офисный мини-ПК объёмом 2.3 литра с креплением VESA на заднюю стенку монитора. Тихо работает в режиме 24/7, оснащён Wi-Fi 6E, портом COM и быстрым NVMe SSD для бухгалтерии, касс и повседневных документов."
+  },
+  {
+    "sku": "PC-LNV-IC3-I5",
+    "name": "Компьютер Lenovo IdeaCentre 3 07IRB8",
+    "category_slug": "desktops",
+    "brand": "Lenovo",
+    "price": "52990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-13400",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel UHD Graphics 730",
+      "psu_w": 260
+    },
+    "description": "Узкий домашний и офисный системный блок на 10-ядерном процессоре Core i5 и 16 ГБ оперативной памяти. Легко помещается на рабочем столе, поддерживает одновременное подключение двух мониторов по HDMI и VGA и имеет фронтальный порт USB-C."
+  },
+  {
+    "sku": "PC-ASUS-EXPD5-I5",
+    "name": "Компьютер ASUS ExpertCenter D500SE",
+    "category_slug": "desktops",
+    "brand": "ASUS",
+    "price": "56990.00",
+    "old_price": "62990.00",
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i5-13400",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel UHD Graphics 730",
+      "psu_w": 300
+    },
+    "description": "Надёжный корпоративный ПК в корпусе Small Form Factor с материнской платой ASUS на твердотельных конденсаторах, модулем TPM 2.0 и расширенной 2-летней гарантией. Прошёл тесты надёжности MIL-STD-810H и допускает установку низкопрофильной видеокарты."
+  },
+  {
+    "sku": "PC-ACER-VERX-I5",
+    "name": "Компьютер Acer Veriton X2710G",
+    "category_slug": "desktops",
+    "brand": "Acer",
+    "price": "59990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-14400",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная Intel UHD Graphics 730",
+      "psu_w": 300
+    },
+    "description": "Современный рабочий системный блок на процессоре Intel Core i5 14-го поколения с энергоэффективным блоком питания 80+ Bronze и безвинтовым доступом внутрь корпуса для быстрого обслуживания и апгрейда накопителей."
+  },
+  {
+    "sku": "PC-LNV-TC70Q-R5",
+    "name": "Компьютер Lenovo ThinkCentre M75q Gen 5 Tiny",
+    "category_slug": "desktops",
+    "brand": "Lenovo",
+    "price": "67990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 PRO 8500GE",
+      "ram_gb": 16,
+      "storage_gb": 512,
+      "gpu": "Встроенная AMD Radeon 740M",
+      "psu_w": 135
+    },
+    "description": "Сверхкомпактный бизнес-компьютер объёмом 1 литр с трёхлетней гарантией и аппаратным управлением DASH. Экономичный процессор Ryzen 5 PRO с графикой Radeon 740M тянет три 4K-дисплея одновременно при минимальном уровне шума."
+  },
+  {
+    "sku": "PC-HP-PD400-I7",
+    "name": "Компьютер HP ProDesk 400 G9 SFF",
+    "category_slug": "desktops",
+    "brand": "HP",
+    "price": "74990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i7-13700",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "Встроенная Intel UHD Graphics 770",
+      "psu_w": 260
+    },
+    "description": "Мощный офисный и инженерный системный блок с 16-ядерным Core i7 и накопителем на 1 ТБ для тяжёлых баз данных, компиляции кода, 1С и многозадачности. Оснащён двумя DisplayPort, HDMI и защитой BIOS HP Sure Start."
+  },
+  {
+    "sku": "PC-ACER-N50-4060",
+    "name": "Игровой ПК Acer Nitro N50-656",
+    "category_slug": "desktops",
+    "brand": "Acer",
+    "price": "89990.00",
+    "old_price": "99990.00",
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i5-14400F",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "psu_w": 500
+    },
+    "description": "Компактный готовый игровой компьютер для Full HD гейминга на высоких и ультра-настройках с поддержкой DLSS 3. Оснащён модулем Wi-Fi 6E, быстрым SSD на 1 ТБ и передней панелью с красной подсветкой и портом USB-C."
+  },
+  {
+    "sku": "PC-HP-VIC15L-4060",
+    "name": "Игровой ПК HP Victus 15L TG02-2010",
+    "category_slug": "desktops",
+    "brand": "HP",
+    "price": "92990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 7500F",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4060 8 ГБ",
+      "psu_w": 500
+    },
+    "description": "Сдержанный игровой системный блок на современной платформе AM5 с памятью DDR5 и видеокартой RTX 4060. Тихая 15-литровая сборка с отличной игровой производительностью в CS2, Cyberpunk 2077 и Dota 2 и заделом под будущий апгрейд процессора."
+  },
+  {
+    "sku": "PC-MSI-MAGS3-5060",
+    "name": "Игровой ПК MSI MAG Infinite S3 14NVP (2026)",
+    "category_slug": "desktops",
+    "brand": "MSI",
+    "price": "109990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i5-14400F",
+      "ram_gb": 16,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5060 8 ГБ",
+      "psu_w": 650
+    },
+    "description": "Обновлённый игровой системный блок 2026 года с видеокартой нового поколения GeForce RTX 5060 GDDR7 (DLSS 4) и блоком питания 650 Вт 80+ Bronze. Продуваемый корпус с прозрачной боковой стенкой и простым доступом к слотам памяти и M.2."
+  },
+  {
+    "sku": "PC-ASUS-G13-5060",
+    "name": "Игровой ПК ASUS ROG Strix G13CHR (2026)",
+    "category_slug": "desktops",
+    "brand": "ASUS",
+    "price": "119990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core i5-14400F",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5060 8 ГБ",
+      "psu_w": 650
+    },
+    "description": "Фирменный игровой ПК ROG Strix 2026 года с удвоенным объёмом оперативной памяти 32 ГБ DDR5 и видеокартой RTX 5060. Двухкамерная схема охлаждения отделяет блок питания от основных компонентов, снижая нагрев и шум под нагрузкой."
+  },
+  {
+    "sku": "PC-LNV-LEG5-5060TI",
+    "name": "Игровой ПК Lenovo Legion T5 26ARA8 (2026)",
+    "category_slug": "desktops",
+    "brand": "Lenovo",
+    "price": "134990.00",
+    "old_price": "147990.00",
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 7600X",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti 16 ГБ",
+      "psu_w": 650
+    },
+    "description": "Сбалансированный компьютер для игр в 2K (1440p) и работы с нейросетями благодаря 16 ГБ быстрой видеопамяти GDDR7 у RTX 5060 Ti. Сетчатая фронтальная панель с тремя 120-мм ARGB-вентиляторами и башенным кулером на 150 Вт."
+  },
+  {
+    "sku": "PC-MSI-CODEX-7800XT",
+    "name": "Игровой ПК MSI Codex R2 AMD Edition",
+    "category_slug": "desktops",
+    "brand": "MSI",
+    "price": "139990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 7700",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "AMD Radeon RX 7800 XT 16 ГБ",
+      "psu_w": 750
+    },
+    "description": "Производительная сборка полностью на базе AMD с 8-ядерным Ryzen 7, 32 ГБ DDR5 и видеокартой Radeon RX 7800 XT 16 ГБ. Отличный выбор для высокой частоты кадров в нативном разрешении 2560x1440 без переплаты за трассировку лучей."
+  },
+  {
+    "sku": "PC-HPC-LUMEN-5060TI",
+    "name": "Игровой ПК HYPERPC LUMEN Standard (2026)",
+    "category_slug": "desktops",
+    "brand": "HYPERPC",
+    "price": "144990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 5 9600X",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5060 Ti 16 ГБ",
+      "psu_w": 750
+    },
+    "description": "Кастомная сборка на архитектуре Zen 5 с процессором Ryzen 5 9600X, видеокартой RTX 5060 Ti 16 ГБ и блоком питания 750 Вт 80+ Gold. Аккуратный кабель-менеджмент, предпродажное стресс-тестирование и закалённое стекло."
+  },
+  {
+    "sku": "PC-HP-OMEN25L-4070S",
+    "name": "Игровой ПК HP OMEN 25L GT15-2040",
+    "category_slug": "desktops",
+    "brand": "HP",
+    "price": "154990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core i7-14700F",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 4070 Super 12 ГБ",
+      "psu_w": 750
+    },
+    "description": "Универсальный мощный ПК с 20-ядерным процессором Core i7 и проверенной видеокартой RTX 4070 Super для игр в 1440p 165 Гц, стриминга и монтажа видео в DaVinci Resolve. Стильный строгий корпус с быстрым открытием боковой панели кнопкой."
+  },
+  {
+    "sku": "PC-ASUS-TUF-5070",
+    "name": "Игровой ПК ASUS TUF Gaming T500 (2026)",
+    "category_slug": "desktops",
+    "brand": "ASUS",
+    "price": "169990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 9700X",
+      "ram_gb": 32,
+      "storage_gb": 1000,
+      "gpu": "NVIDIA GeForce RTX 5070 12 ГБ",
+      "psu_w": 750
+    },
+    "description": "Надёжный системный блок 2026 года на холодном 8-ядерном Ryzen 7 9700X и видеокарте RTX 5070 с поддержкой DLSS 4 и PCIe 5.0. Материнская плата серии TUF Gaming, модульный блок питания 80+ Gold и тихие корпусные вентиляторы с пылевыми фильтрами."
+  },
+  {
+    "sku": "PC-MSI-TRID-5070",
+    "name": "Игровой ПК MSI MPG Trident AS 14NVR (2026)",
+    "category_slug": "desktops",
+    "brand": "MSI",
+    "price": "189990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 7 265K",
+      "ram_gb": 32,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5070 12 ГБ",
+      "psu_w": 750
+    },
+    "description": "Компактный консолеподобный ПК объёмом 10 литров с полноценной дискретной RTX 5070, процессором Core Ultra 7 265K и SSD на 2 ТБ. Фирменное разделённое охлаждение Silent Storm Cooling 3 позволяет ставить систему прямо на стол или рядом с ТВ."
+  },
+  {
+    "sku": "PC-GIG-AORUS-9070XT",
+    "name": "Игровой ПК Gigabyte AORUS Model S AMD (2026)",
+    "category_slug": "desktops",
+    "brand": "Gigabyte",
+    "price": "199990.00",
+    "old_price": "219990.00",
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "ram_gb": 32,
+      "storage_gb": 2000,
+      "gpu": "AMD Radeon RX 9070 XT 16 ГБ",
+      "psu_w": 850
+    },
+    "description": "Киберспортивный и 2K/4K игровой компьютер 2026 года на лучшем игровом процессоре Ryzen 7 9800X3D с 3D V-Cache и видеокартой Radeon RX 9070 XT 16 ГБ (FSR 4). Жидкостное охлаждение 360 мм, SSD на 2 ТБ и блок питания 850 Вт 80+ Gold."
+  },
+  {
+    "sku": "PC-ACER-ORION5-5070TI",
+    "name": "Игровой ПК Acer Predator Orion 5000 PO5-660 (2026)",
+    "category_slug": "desktops",
+    "brand": "Acer",
+    "price": "224990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 12,
+    "attributes": {
+      "cpu": "Intel Core Ultra 7 265K",
+      "ram_gb": 32,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti 16 ГБ",
+      "psu_w": 850
+    },
+    "description": "Мощный системный блок для игр в 2K 240 Гц и 4K с видеокартой RTX 5070 Ti на 16 ГБ GDDR7 и 20-ядерным Core Ultra 7. Оснащён фирменными вентиляторами Predator FrostBlade, сетевой картой Killer 2.5G и Wi-Fi 7."
+  },
+  {
+    "sku": "PC-HPC-LUMEN-5070TI",
+    "name": "Игровой ПК HYPERPC LUMEN Plus (2026)",
+    "category_slug": "desktops",
+    "brand": "HYPERPC",
+    "price": "244990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "ram_gb": 32,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti 16 ГБ",
+      "psu_w": 850
+    },
+    "description": "Выверенная премиальная сборка для максимального FPS: связка Ryzen 7 9800X3D + RTX 5070 Ti 16 ГБ + быстрая память DDR5-6000 CL30 и NVMe SSD на 2 ТБ. Система жидкостного охлаждения 360 мм обеспечивает тихую работу даже в затяжных игровых сессиях."
+  },
+  {
+    "sku": "PC-LNV-LEG7-5070TI",
+    "name": "Игровой ПК Lenovo Legion T7 34IRZ9 (2026)",
+    "category_slug": "desktops",
+    "brand": "Lenovo",
+    "price": "249990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 9 285K",
+      "ram_gb": 32,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5070 Ti 16 ГБ",
+      "psu_w": 850
+    },
+    "description": "Флагманский системный блок линейки Legion с 24-ядерным Core Ultra 9 285K, 360-мм СЖО, видеокартой RTX 5070 Ti 16 ГБ и массивными радиаторами зоны VRM. Одинаково силён в 4K-играх, 3D-визуализации и тяжёлом видеомонтаже."
+  },
+  {
+    "sku": "PC-ASUS-G700-5080",
+    "name": "Игровой ПК ASUS ROG G700 GM700 (2026)",
+    "category_slug": "desktops",
+    "brand": "ASUS",
+    "price": "299990.00",
+    "old_price": "329990.00",
+    "stock_qty": 2,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "AMD Ryzen 9 9900X",
+      "ram_gb": 64,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5080 16 ГБ",
+      "psu_w": 1000
+    },
+    "description": "Высокопроизводительный компьютер класса 4K Ultra на 12-ядерном Ryzen 9 9900X, 64 ГБ ОЗУ DDR5 и видеокарте RTX 5080 16 ГБ GDDR7. Собран на компонентах серии ROG с блоком питания 1000 Вт ATX 3.1 и панорамным стеклянным корпусом."
+  },
+  {
+    "sku": "PC-GIG-AORUS-5080",
+    "name": "Игровой ПК Gigabyte AORUS Model X Pro (2026)",
+    "category_slug": "desktops",
+    "brand": "Gigabyte",
+    "price": "309990.00",
+    "old_price": null,
+    "stock_qty": 1,
+    "warranty_months": 36,
+    "attributes": {
+      "cpu": "AMD Ryzen 7 9800X3D",
+      "ram_gb": 64,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5080 16 ГБ",
+      "psu_w": 1000
+    },
+    "description": "Топовая игровая система с 3-летней гарантией, процессором Ryzen 7 9800X3D, 64 ГБ DDR5 и флагманской видеокартой AORUS GeForce RTX 5080 16 ГБ. Оснащена SSD PCIe 5.0, сетевым портом 5 Гбит/с и настраиваемым ЖК-дисплеем на помпе СЖО."
+  },
+  {
+    "sku": "PC-HP-OMEN45L-5080",
+    "name": "Игровой ПК HP OMEN 45L GT22-3010 (2026)",
+    "category_slug": "desktops",
+    "brand": "HP",
+    "price": "314990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 9 285K",
+      "ram_gb": 64,
+      "storage_gb": 2000,
+      "gpu": "NVIDIA GeForce RTX 5080 16 ГБ",
+      "psu_w": 1000
+    },
+    "description": "Флагманский корпус OMEN 45L с запатентованной верхней камерой Cryo Chamber, которая забирает для 360-мм радиатора СЖО свежий воздух снаружи корпуса. Идеален для бесшумного 4K-гейминга, 3D-рендеринга и стриминга в AV1."
+  },
+  {
+    "sku": "PC-MSI-MEG-5090",
+    "name": "Игровой ПК MSI MEG Vision X AI 2nd (2026)",
+    "category_slug": "desktops",
+    "brand": "MSI",
+    "price": "439990.00",
+    "old_price": null,
+    "stock_qty": 1,
+    "warranty_months": 24,
+    "attributes": {
+      "cpu": "Intel Core Ultra 9 285K",
+      "ram_gb": 64,
+      "storage_gb": 4000,
+      "gpu": "NVIDIA GeForce RTX 5090 32 ГБ",
+      "psu_w": 1200
+    },
+    "description": "Бескомпромиссный флагман 2026 года с сенсорным экраном AI HMI на передней панели, видеокартой RTX 5090 на 32 ГБ GDDR7 и 4 ТБ быстрых NVMe-накопителей. Справляется с нативным 4K с полной трассировкой пути и локальным запуском крупных LLM."
+  },
+  {
+    "sku": "PC-HPC-CYBER-5090",
+    "name": "Рабочая станция HYPERPC CYBER Pro AI (2026)",
+    "category_slug": "desktops",
+    "brand": "HYPERPC",
+    "price": "479990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "cpu": "AMD Ryzen 9 9950X",
+      "ram_gb": 128,
+      "storage_gb": 4000,
+      "gpu": "NVIDIA GeForce RTX 5090 32 ГБ",
+      "psu_w": 1300
+    },
+    "description": "Профессиональная станция для машинного обучения, 3D-графики в Unreal Engine и 8K-монтажа: 16-ядерный Ryzen 9 9950X, 128 ГБ DDR5, RTX 5090 32 ГБ и платиновый блок питания 1300 Вт ATX 3.1 с 3-летней гарантией."
+  }
+]

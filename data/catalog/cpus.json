@@ -1,0 +1,542 @@
+[
+  {
+    "sku": "CPU-AMD-R5-5500",
+    "name": "Процессор AMD Ryzen 5 5500 OEM",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "8990.00",
+    "old_price": null,
+    "stock_qty": 18,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.6,
+      "tdp_w": 65
+    },
+    "description": "Доступный 6-ядерный процессор на архитектуре Zen 3 для бюджетных игровых и домашних сборок под сокет AM4. Поддерживает разгон до 4.2 ГГц, нетребователен к охлаждению и материнской плате, поставляется в OEM-версии без кулера."
+  },
+  {
+    "sku": "CPU-AMD-R5-5600",
+    "name": "Процессор AMD Ryzen 5 5600 BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "11990.00",
+    "old_price": "13490.00",
+    "stock_qty": 15,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.5,
+      "tdp_w": 65
+    },
+    "description": "Народный хит для апгрейда платформы AM4 с увеличенным кэшем L3 32 МБ и поддержкой PCIe 4.0 (в отличие от Ryzen 5 5500). Комплектуется штатным кулером Wraith Stealth и официальной трёхлетней гарантией."
+  },
+  {
+    "sku": "CPU-AMD-R5-5600G",
+    "name": "Процессор AMD Ryzen 5 5600G BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "13490.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM4",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.9,
+      "tdp_w": 65
+    },
+    "description": "Универсальный гибридный процессор со встроенной графикой Radeon Vega 7, позволяющий собрать тихий компактный компьютер без дискретной видеокарты. Уверенно тянет офисные задачи, мультимедиа и популярные онлайн-игры."
+  },
+  {
+    "sku": "CPU-AMD-R7-5700X3D",
+    "name": "Процессор AMD Ryzen 7 5700X3D OEM",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "23990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "AM4",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.0,
+      "tdp_w": 105
+    },
+    "description": "Лучший игровой процессор для максимального апгрейда существующей платформы AM4 без замены материнской платы и памяти DDR4. Огромный кэш 96 МБ 3D V-Cache даёт резкий прирост FPS в онлайн-шутерах и симуляторах."
+  },
+  {
+    "sku": "CPU-AMD-R5-7500F",
+    "name": "Процессор AMD Ryzen 5 7500F OEM",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "16490.00",
+    "old_price": null,
+    "stock_qty": 22,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.7,
+      "tdp_w": 65
+    },
+    "description": "Оптимальный входной билет на актуальную платформу AM5 и память DDR5: 6 быстрых ядер Zen 4 с разгоном до 5.0 ГГц без встроенной графики. Холодный (65 Вт) и отлично раскрывает видеокарты среднего уровня в играх."
+  },
+  {
+    "sku": "CPU-AMD-R5-7600",
+    "name": "Процессор AMD Ryzen 5 7600 BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "19990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.8,
+      "tdp_w": 65
+    },
+    "description": "Коробочная версия 6-ядерного Ryzen 5 для сокета AM5 с базовым встроенным видеоядром Radeon Graphics и кулером в комплекте. В отличие от 7500F позволяет запустить и диагностировать ПК даже без дискретной видеокарты."
+  },
+  {
+    "sku": "CPU-AMD-R5-7600X",
+    "name": "Процессор AMD Ryzen 5 7600X OEM",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "21990.00",
+    "old_price": "24990.00",
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 4.7,
+      "tdp_w": 105
+    },
+    "description": "Разогнанная с завода версия Ryzen 5 на Zen 4 с высокой базовой частотой 4.7 ГГц и бустом до 5.3 ГГц. Подходит для игровых сборок с башенным кулером, оснащён 32 МБ кэша L3 и встроенной графикой."
+  },
+  {
+    "sku": "CPU-AMD-R5-8600G",
+    "name": "Процессор AMD Ryzen 5 8600G BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "22490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 4.3,
+      "tdp_w": 65
+    },
+    "description": "Современный APU под AM5 с мощной встроенной графикой Radeon 760M (RDNA 3) и встроенным нейроблоком Ryzen AI. Позволяет играть в Full HD на низко-средних настройках в ультракомпактных корпусах вообще без видеокарты."
+  },
+  {
+    "sku": "CPU-AMD-R5-9600X",
+    "name": "Процессор AMD Ryzen 5 9600X BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "26990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 3.9,
+      "tdp_w": 65
+    },
+    "description": "Шестиядерный процессор нового поколения Zen 5 с улучшенным IPC, поддержкой AVX-512 и пониженным теплопакетом 65 Вт. Тише и холоднее предшественника 7600X при более высокой производительности в играх и однопоточных задачах."
+  },
+  {
+    "sku": "CPU-AMD-R7-7700",
+    "name": "Процессор AMD Ryzen 7 7700 OEM",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "27990.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.8,
+      "tdp_w": 65
+    },
+    "description": "Золотая середина для игр и работы под AM5: 8 полноценных ядер и 16 потоков в энергоэффективном теплопакете 65 Вт. Отлично справляется со стримингом, сборкой проектов и современными играми без дорогой системы жидкостного охлаждения."
+  },
+  {
+    "sku": "CPU-AMD-R7-9700X",
+    "name": "Процессор AMD Ryzen 7 9700X BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "36990.00",
+    "old_price": "41990.00",
+    "stock_qty": 8,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 3.8,
+      "tdp_w": 65
+    },
+    "description": "Энергоэффективный 8-ядерный процессор архитектуры Zen 5 с турбочастотой до 5.5 ГГц и низкими температурами под нагрузкой. Удачный универсал для тихой игровой и рабочей станции с поддержкой PCIe 5.0."
+  },
+  {
+    "sku": "CPU-AMD-R7-7800X3D",
+    "name": "Процессор AMD Ryzen 7 7800X3D OEM",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "41990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 4.2,
+      "tdp_w": 120
+    },
+    "description": "Проверенный игровой бестселлер на Zen 4 с 96 МБ кэша 3D V-Cache и минимальным реальным энергопотреблением в играх (около 60–75 Вт). Остаётся выгодной альтернативой старшему 9800X3D для сборок с RTX 5070 и 5070 Ti."
+  },
+  {
+    "sku": "CPU-AMD-R7-9800X3D",
+    "name": "Процессор AMD Ryzen 7 9800X3D BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "54990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 8,
+      "threads": 16,
+      "base_ghz": 4.7,
+      "tdp_w": 120
+    },
+    "description": "Лучший чисто игровой процессор на платформе AM5 с технологией 3D V-Cache 2-го поколения (кэш под кристаллом ядер). За счёт лучшего отвода тепла держит более высокие частоты, поддерживает разгон и существенно быстрее 7800X3D в рабочих задачах."
+  },
+  {
+    "sku": "CPU-AMD-R9-9900X",
+    "name": "Процессор AMD Ryzen 9 9900X BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "49990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 12,
+      "threads": 24,
+      "base_ghz": 4.4,
+      "tdp_w": 120
+    },
+    "description": "Двенадцатиядерный процессор Zen 5 с кэшем L3 64 МБ и бустом до 5.6 ГГц для 3D-моделирования, рендеринга в Blender, компиляции больших кодовых баз и монтажа видео 4K. Сочетает высокую многопоточность с умеренным TDP 120 Вт."
+  },
+  {
+    "sku": "CPU-AMD-R9-9950X3D",
+    "name": "Процессор AMD Ryzen 9 9950X3D BOX",
+    "category_slug": "cpus",
+    "brand": "AMD",
+    "price": "79990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "AM5",
+      "cores": 16,
+      "threads": 32,
+      "base_ghz": 4.3,
+      "tdp_w": 170
+    },
+    "description": "Абсолютный 16-ядерный флагман AM5 с 128 МБ кэша L3, объединяющий игровую мощь 9800X3D и рабочую производительность полноценной 32-поточной станции. Требует качественную СЖО 360 мм и материнскую плату с усиленным VRM."
+  },
+  {
+    "sku": "CPU-INT-I3-12100F",
+    "name": "Процессор Intel Core i3-12100F OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "7490.00",
+    "old_price": null,
+    "stock_qty": 20,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.3,
+      "tdp_w": 58
+    },
+    "description": "Сверхбюджетный 4-ядерный процессор с сильной производительностью на ядро для недорогих домашних и стартовых игровых ПК под LGA1700. Работает с памятью DDR4 и DDR5, почти не греется и довольствуется простейшим кулером."
+  },
+  {
+    "sku": "CPU-INT-I3-14100",
+    "name": "Процессор Intel Core i3-14100 BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "12490.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 4,
+      "threads": 8,
+      "base_ghz": 3.5,
+      "tdp_w": 60
+    },
+    "description": "Надёжный офисный и домашний процессор с интегрированной графикой Intel UHD Graphics 730, аппаратным декодером AV1 и комплектным кулером Laminar RM1. Оптимален для рабочих станций без дискретной видеокарты."
+  },
+  {
+    "sku": "CPU-INT-I5-12400F",
+    "name": "Процессор Intel Core i5-12400F OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "11490.00",
+    "old_price": "12990.00",
+    "stock_qty": 19,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 6,
+      "threads": 12,
+      "base_ghz": 2.5,
+      "tdp_w": 65
+    },
+    "description": "Проверенный временем 6-ядерный народный процессор LGA1700 для недорогих игровых сборок с RTX 4060 или RTX 5060. Разгоняется в турбо до 4.4 ГГц, холодный в работе и совместим как с бюджетными платами DDR4, так и с DDR5."
+  },
+  {
+    "sku": "CPU-INT-I5-13400F",
+    "name": "Процессор Intel Core i5-13400F OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "15990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "tdp_w": 65
+    },
+    "description": "Десятиядерный гибридный процессор (6 производительных + 4 энергоэффективных ядра) с турбобустом до 4.6 ГГц. Обеспечивает плавную работу игр параллельно с браузером, Discord и фоновой записью экрана."
+  },
+  {
+    "sku": "CPU-INT-I5-14400F",
+    "name": "Процессор Intel Core i5-14400F BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "18490.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 10,
+      "threads": 16,
+      "base_ghz": 2.5,
+      "tdp_w": 65
+    },
+    "description": "Обновлённый 10-ядерный Core i5 14-го поколения с повышенной частотой буста до 4.7 ГГц, комплектным кулером и 3-летней гарантией. Универсальное решение для среднего сегмента на сокете LGA1700 без переплаты за разгон."
+  },
+  {
+    "sku": "CPU-INT-I5-14600KF",
+    "name": "Процессор Intel Core i5-14600KF OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "25990.00",
+    "old_price": "29490.00",
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 14,
+      "threads": 20,
+      "base_ghz": 3.5,
+      "tdp_w": 125
+    },
+    "description": "Мощный 14-ядерный процессор (6P + 8E) с разблокированным множителем и частотой до 5.3 ГГц. Один из лучших вариантов по соотношению цены и производительности на LGA1700 как для игр в 2K, так и для многопоточной работы."
+  },
+  {
+    "sku": "CPU-INT-I7-14700F",
+    "name": "Процессор Intel Core i7-14700F OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "35990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_ghz": 2.1,
+      "tdp_w": 65
+    },
+    "description": "Двадцатиядерный процессор (8P + 12E) с базовым теплопакетом 65 Вт и бустом до 5.4 ГГц для производительных сборок на материнских платах B760 без разгона. Силён в рендеринге, виртуализации и тяжёлой многозадачности."
+  },
+  {
+    "sku": "CPU-INT-I7-14700K",
+    "name": "Процессор Intel Core i7-14700K BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "42990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 20,
+      "threads": 28,
+      "base_ghz": 3.4,
+      "tdp_w": 125
+    },
+    "description": "Старшая оверклокерская версия Core i7 14-го поколения с частотой до 5.6 ГГц и встроенной графикой UHD 770 для аппаратного ускорения монтажа Intel Quick Sync. Рекомендуется установка на платы Z790 с СЖО 280–360 мм."
+  },
+  {
+    "sku": "CPU-INT-I9-14900K",
+    "name": "Процессор Intel Core i9-14900K BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "56990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1700",
+      "cores": 24,
+      "threads": 32,
+      "base_ghz": 3.2,
+      "tdp_w": 125
+    },
+    "description": "Топовый 24-ядерный флагман сокета LGA1700 (8P + 16E) с турбочастотой до 6.0 ГГц и 36 МБ кэша Smart Cache. Обеспечивает максимальную производительность при апгрейде систем на LGA1700 в видеомонтаже, 3D-графике и играх."
+  },
+  {
+    "sku": "CPU-INT-U5-225F",
+    "name": "Процессор Intel Core Ultra 5 225F OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "21990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1851",
+      "cores": 10,
+      "threads": 10,
+      "base_ghz": 3.3,
+      "tdp_w": 65
+    },
+    "description": "Доступный процессор нового поколения Arrow Lake под сокет LGA1851 с 10 физическими ядрами (6P + 4E), выделенным NPU для ИИ-задач и отличной энергоэффективностью 65 Вт. Работает исключительно с памятью DDR5 и поддерживает PCIe 5.0."
+  },
+  {
+    "sku": "CPU-INT-U5-245KF",
+    "name": "Процессор Intel Core Ultra 5 245KF OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "29990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1851",
+      "cores": 14,
+      "threads": 14,
+      "base_ghz": 4.2,
+      "tdp_w": 125
+    },
+    "description": "Четырнадцатиядерный процессор LGA1851 (6P + 8E, до 5.2 ГГц) без встроенного видеоядра для современных сборок с дискретной видеокартой. Холоднее 14600KF под нагрузкой и поддерживает скоростную память DDR5 CUDIMM."
+  },
+  {
+    "sku": "CPU-INT-U5-245K",
+    "name": "Процессор Intel Core Ultra 5 245K BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "32990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1851",
+      "cores": 14,
+      "threads": 14,
+      "base_ghz": 4.2,
+      "tdp_w": 125
+    },
+    "description": "Коробочная версия Core Ultra 5 245K с интегрированной графикой Intel Graphics (архитектура Xe-LPG) для ускорения видеомонтажа Quick Sync и кодирования AV1. Отличается от 245KF наличием видеоядра и трёхлетней гарантией."
+  },
+  {
+    "sku": "CPU-INT-U7-265KF",
+    "name": "Процессор Intel Core Ultra 7 265KF OEM",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "39990.00",
+    "old_price": "44990.00",
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "socket": "LGA1851",
+      "cores": 20,
+      "threads": 20,
+      "base_ghz": 3.9,
+      "tdp_w": 125
+    },
+    "description": "Двадцатиядерный процессор архитектуры Arrow Lake (8P + 12E, буст до 5.5 ГГц) со встроенным NPU и низким энергопотреблением по сравнению с 14-м поколением. Удачный выбор для рабочей и игровой сборки на LGA1851 с дискретной видеокартой."
+  },
+  {
+    "sku": "CPU-INT-U7-265K",
+    "name": "Процессор Intel Core Ultra 7 265K BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "43990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1851",
+      "cores": 20,
+      "threads": 20,
+      "base_ghz": 3.9,
+      "tdp_w": 125
+    },
+    "description": "Полноценная коробочная версия Core Ultra 7 265K со встроенной графикой Xe-LPG, поддержкой 20 линий PCIe 5.0 от процессора и аппаратным ускорением кодеков H.265/AV1. Идеален для монтажёров видео, разработчиков и геймеров."
+  },
+  {
+    "sku": "CPU-INT-U9-285K",
+    "name": "Процессор Intel Core Ultra 9 285K BOX",
+    "category_slug": "cpus",
+    "brand": "Intel",
+    "price": "67990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "socket": "LGA1851",
+      "cores": 24,
+      "threads": 24,
+      "base_ghz": 3.7,
+      "tdp_w": 125
+    },
+    "description": "Флагманский 24-ядерный процессор Intel Core Ultra 200S (8P + 16E) с максимальной частотой до 5.7 ГГц и заметно сниженными температурами относительно Core i9-14900K. Создан для флагманских рабочих станций, рендеринга, ИИ-задач и 4K-игр."
+  }
+]

@@ -1,0 +1,512 @@
+[
+  {
+    "sku": "GPU-MSI-3050-6G",
+    "name": "Видеокарта MSI GeForce RTX 3050 LP 6G OC",
+    "category_slug": "gpus",
+    "brand": "MSI",
+    "price": "19990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 3050",
+      "vram_gb": 6,
+      "tdp_w": 70,
+      "length_mm": 174
+    },
+    "description": "Низкопрофильная компактная видеокарта длиной всего 174 мм, работающая без кабеля дополнительного питания напрямую от слота PCIe (70 Вт). Идеально подходит для апгрейда офисных и SFF-корпусов под игры в Full HD и ускорение мультимедиа."
+  },
+  {
+    "sku": "GPU-ASR-RX6600-8G",
+    "name": "Видеокарта ASRock AMD Radeon RX 6600 Challenger D 8G",
+    "category_slug": "gpus",
+    "brand": "ASRock",
+    "price": "22990.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 6600",
+      "vram_gb": 8,
+      "tdp_w": 132,
+      "length_mm": 269
+    },
+    "description": "Бюджетная игровая видеокарта с 8 ГБ GDDR6 и тихим полупассивным режимом 0dB Silent Cooling. Обеспечивает стабильные 60+ FPS в Full HD в массовых играх при скромном энергопотреблении 132 Вт и одном 8-pin разъёме питания."
+  },
+  {
+    "sku": "GPU-SAP-RX7600-8G",
+    "name": "Видеокарта Sapphire AMD Radeon RX 7600 Pulse 8G",
+    "category_slug": "gpus",
+    "brand": "Sapphire",
+    "price": "28990.00",
+    "old_price": "32490.00",
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 7600",
+      "vram_gb": 8,
+      "tdp_w": 165,
+      "length_mm": 240
+    },
+    "description": "Компактная двухвентиляторная видеокарта на архитектуре RDNA 3 с аппаратным кодированием AV1, металлической задней пластиной и подшипниками Dual-X. Отличный недорогой вариант для киберспорта и Full HD гейминга."
+  },
+  {
+    "sku": "GPU-GIG-5050-8G",
+    "name": "Видеокарта Gigabyte GeForce RTX 5050 Windforce OC 8G",
+    "category_slug": "gpus",
+    "brand": "Gigabyte",
+    "price": "31490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5050",
+      "vram_gb": 8,
+      "tdp_w": 130,
+      "length_mm": 199
+    },
+    "description": "Сверхкомпактная видеокарта начального уровня линейки RTX 50-й серии длиной 199 мм с поддержкой DLSS 4 Multi Frame Generation и кодировщика NVENC 9-го поколения. Поместится почти в любой Mini-ITX корпус."
+  },
+  {
+    "sku": "GPU-ASR-B580-12G",
+    "name": "Видеокарта ASRock Intel Arc B580 Steel Legend OC 12G",
+    "category_slug": "gpus",
+    "brand": "ASRock",
+    "price": "31990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "Arc B580",
+      "vram_gb": 12,
+      "tdp_w": 190,
+      "length_mm": 298
+    },
+    "description": "Белая трёхвентиляторная видеокарта на архитектуре Intel Battlemage с 12 ГБ видеопамяти и 192-битной шиной по цене бюджетного сегмента. Сильна в 1440p с масштабированием XeSS 2 и аппаратном видеомонтаже AV1."
+  },
+  {
+    "sku": "GPU-PAL-4060-8G",
+    "name": "Видеокарта Palit GeForce RTX 4060 Dual 8G",
+    "category_slug": "gpus",
+    "brand": "Palit",
+    "price": "33990.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 4060",
+      "vram_gb": 8,
+      "tdp_w": 115,
+      "length_mm": 250
+    },
+    "description": "Проверенная энергоэффективная видеокарта с теплопакетом 115 Вт, подходящая даже к недорогому блоку питания на 450–500 Вт. Поддерживает DLSS 3, трассировку лучей и тихую остановку вентиляторов в простое."
+  },
+  {
+    "sku": "GPU-ASUS-4060-8G",
+    "name": "Видеокарта ASUS Dual GeForce RTX 4060 EVO OC 8G",
+    "category_slug": "gpus",
+    "brand": "ASUS",
+    "price": "36990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 4060",
+      "vram_gb": 8,
+      "tdp_w": 115,
+      "length_mm": 227
+    },
+    "description": "Короткая 227-миллиметровая версия RTX 4060 с вентиляторами Axial-tech на двойных шарикоподшипниках, защитным металлическим бэкплейтом и автоматизированной пайкой Auto-Extreme для повышенного ресурса."
+  },
+  {
+    "sku": "GPU-MSI-5060-8G",
+    "name": "Видеокарта MSI GeForce RTX 5060 Ventus 2X OC 8G",
+    "category_slug": "gpus",
+    "brand": "MSI",
+    "price": "41990.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5060",
+      "vram_gb": 8,
+      "tdp_w": 145,
+      "length_mm": 197
+    },
+    "description": "Сверхкомпактная (197 мм) видеокарта 50-й серии на памяти GDDR7 с поддержкой PCIe 5.0 и DLSS 4. Заметно быстрее RTX 4060 в Full HD и лёгком 2K при невысоком энергопотреблении 145 Вт и классическом 8-pin разъёме."
+  },
+  {
+    "sku": "GPU-ASUS-5060-8G",
+    "name": "Видеокарта ASUS Dual GeForce RTX 5060 OC 8G",
+    "category_slug": "gpus",
+    "brand": "ASUS",
+    "price": "44990.00",
+    "old_price": "48990.00",
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5060",
+      "vram_gb": 8,
+      "tdp_w": 145,
+      "length_mm": 228
+    },
+    "description": "Тихая и холодная двухвентиляторная RTX 5060 с двойным BIOS (переключатель Performance / Quiet) и вентиляторами Axial-tech. Увеличенный радиатор относительно Ventus 2X обеспечивает более низкий шум под полной нагрузкой."
+  },
+  {
+    "sku": "GPU-SAP-9060XT-16G",
+    "name": "Видеокарта Sapphire AMD Radeon RX 9060 XT Pulse 16G",
+    "category_slug": "gpus",
+    "brand": "Sapphire",
+    "price": "46990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 9060 XT",
+      "vram_gb": 16,
+      "tdp_w": 160,
+      "length_mm": 240
+    },
+    "description": "Выгодная новинка на архитектуре RDNA 4 с 16 ГБ видеопамяти и аппаратным апскейлером FSR 4. Запас памяти 16 ГБ и умеренный TDP 160 Вт делают её сильной альтернативой 8-гигабайтным картам для 1080p/1440p."
+  },
+  {
+    "sku": "GPU-PAL-5060TI-8G",
+    "name": "Видеокарта Palit GeForce RTX 5060 Ti Dual 8G",
+    "category_slug": "gpus",
+    "brand": "Palit",
+    "price": "48990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5060 Ti",
+      "vram_gb": 8,
+      "tdp_w": 180,
+      "length_mm": 262
+    },
+    "description": "Младшая модификация RTX 5060 Ti с 8 ГБ сверхбыстрой памяти GDDR7 и двумя 95-мм вентиляторами. Подойдёт для высокогерцового гейминга в Full HD с трассировкой лучей и DLSS 4, если не требуется большой объём видеопамяти."
+  },
+  {
+    "sku": "GPU-PWC-7700XT-12G",
+    "name": "Видеокарта PowerColor AMD Radeon RX 7700 XT Fighter 12G",
+    "category_slug": "gpus",
+    "brand": "PowerColor",
+    "price": "49990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "chip": "RX 7700 XT",
+      "vram_gb": 12,
+      "tdp_w": 245,
+      "length_mm": 290
+    },
+    "description": "Строгая трёхвентиляторная видеокарта без RGB-подсветки с 12 ГБ GDDR6 и 192-битной шиной памяти. Уверенно справляется с играми в разрешении 2560x1440 на высоких настройках графики."
+  },
+  {
+    "sku": "GPU-PAL-5060TI-16G",
+    "name": "Видеокарта Palit GeForce RTX 5060 Ti Infinity 3 16G",
+    "category_slug": "gpus",
+    "brand": "Palit",
+    "price": "56990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5060 Ti",
+      "vram_gb": 16,
+      "tdp_w": 180,
+      "length_mm": 292
+    },
+    "description": "Старшая 16-гигабайтная версия RTX 5060 Ti GDDR7 в тонком двухслотовом SFF-исполнении с тремя вентиляторами. Отличный выбор для 2K-гейминга с запасом видеопамяти, Blender и локального запуска моделей генерации изображений и LLM."
+  },
+  {
+    "sku": "GPU-GIG-5060TI-16G",
+    "name": "Видеокарта Gigabyte GeForce RTX 5060 Ti Eagle OC 16G",
+    "category_slug": "gpus",
+    "brand": "Gigabyte",
+    "price": "58990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5060 Ti",
+      "vram_gb": 16,
+      "tdp_w": 180,
+      "length_mm": 215
+    },
+    "description": "Уникально компактная (215 мм) видеокарта с 16 ГБ GDDR7, системой охлаждения WINDFORCE и термогелем серверного класса на чипах памяти и VRM. Позволяет собрать мощный мини-ПК для ИИ и 2K-игр."
+  },
+  {
+    "sku": "GPU-MSI-5060TI-16G",
+    "name": "Видеокарта MSI GeForce RTX 5060 Ti Gaming Trio OC 16G",
+    "category_slug": "gpus",
+    "brand": "MSI",
+    "price": "61990.00",
+    "old_price": "67990.00",
+    "stock_qty": 7,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5060 Ti",
+      "vram_gb": 16,
+      "tdp_w": 180,
+      "length_mm": 300
+    },
+    "description": "Флагманское исполнение RTX 5060 Ti 16 ГБ с массивным трёхвентиляторным охлаждением TRI FROZR 4, никелированной медной базой и минимальным уровнем шума. Оснащена подсветкой Mystic Light и комплектной подставкой от провисания."
+  },
+  {
+    "sku": "GPU-SAP-7800XT-16G",
+    "name": "Видеокарта Sapphire AMD Radeon RX 7800 XT Nitro+ 16G",
+    "category_slug": "gpus",
+    "brand": "Sapphire",
+    "price": "62990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 7800 XT",
+      "vram_gb": 16,
+      "tdp_w": 263,
+      "length_mm": 320
+    },
+    "description": "Культовое премиальное исполнение Nitro+ с цельной литой рамой, ARGB-полосой, двойным BIOS и 16 ГБ видеопамяти на 256-битной шине. Отличается выдающимся акустическим комфортом и высокой производительностью в нативном 1440p."
+  },
+  {
+    "sku": "GPU-KFA-4070S-12G",
+    "name": "Видеокарта KFA2 GeForce RTX 4070 Super X Black 12G",
+    "category_slug": "gpus",
+    "brand": "KFA2",
+    "price": "66990.00",
+    "old_price": "73990.00",
+    "stock_qty": 4,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 4070 Super",
+      "vram_gb": 12,
+      "tdp_w": 220,
+      "length_mm": 323
+    },
+    "description": "Проверенная видеокарта прошлого поколения со скидкой, 12 ГБ GDDR6X и умеренным энергопотреблением 220 Вт. Оснащена тремя крупными вентиляторами WINGS 2.0 и уверенно тянет современные ААА-игры в разрешении 2K."
+  },
+  {
+    "sku": "GPU-GIG-5070-12G",
+    "name": "Видеокарта Gigabyte GeForce RTX 5070 Windforce OC SFF 12G",
+    "category_slug": "gpus",
+    "brand": "Gigabyte",
+    "price": "71990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5070",
+      "vram_gb": 12,
+      "tdp_w": 250,
+      "length_mm": 282
+    },
+    "description": "Оптимальная видеокарта 2026 года для 2K-гейминга на максимальных настройках с трассировкой лучей и DLSS 4. Соответствует стандарту NVIDIA SFF-Ready (длина 282 мм, 2.5 слота) и комплектуется переходником 12V-2x6."
+  },
+  {
+    "sku": "GPU-PWC-9070-16G",
+    "name": "Видеокарта PowerColor AMD Radeon RX 9070 Hellhound 16G",
+    "category_slug": "gpus",
+    "brand": "PowerColor",
+    "price": "72990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 9070",
+      "vram_gb": 16,
+      "tdp_w": 220,
+      "length_mm": 327
+    },
+    "description": "Невероятно тихая и энергоэффективная карта RDNA 4 с 16 ГБ видеопамяти на 256-битной шине при теплопакете всего 220 Вт. Поддерживает ИИ-апскейлинг FSR 4 и питается от двух привычных 8-pin разъёмов."
+  },
+  {
+    "sku": "GPU-ASUS-5070-12G",
+    "name": "Видеокарта ASUS Prime GeForce RTX 5070 OC 12G",
+    "category_slug": "gpus",
+    "brand": "ASUS",
+    "price": "74990.00",
+    "old_price": "81990.00",
+    "stock_qty": 8,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5070",
+      "vram_gb": 12,
+      "tdp_w": 250,
+      "length_mm": 304
+    },
+    "description": "Строгий минималистичный дизайн без лишней подсветки, термоинтерфейс с фазовым переходом вместо обычной термопасты и три вентилятора Axial-tech. Стабильные температуры и совместимость с компактными корпусами SFF-Ready."
+  },
+  {
+    "sku": "GPU-MSI-5070-12G",
+    "name": "Видеокарта MSI GeForce RTX 5070 Gaming Trio OC 12G",
+    "category_slug": "gpus",
+    "brand": "MSI",
+    "price": "77990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5070",
+      "vram_gb": 12,
+      "tdp_w": 250,
+      "length_mm": 338
+    },
+    "description": "Усиленная старшая версия RTX 5070 с крупным 338-миллиметровым радиатором TRI FROZR 4, заводским разгоном и усиленной подсистемой питания. Один из самых тихих вариантов RTX 5070 для просторных корпусов Mid-Tower."
+  },
+  {
+    "sku": "GPU-SAP-9070XT-16G",
+    "name": "Видеокарта Sapphire AMD Radeon RX 9070 XT Pure 16G",
+    "category_slug": "gpus",
+    "brand": "Sapphire",
+    "price": "84990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 9070 XT",
+      "vram_gb": 16,
+      "tdp_w": 304,
+      "length_mm": 320
+    },
+    "description": "Белоснежный флагман AMD RDNA 4 с 16 ГБ видеопамяти, значительно ускоренной трассировкой лучей и поддержкой FSR 4. Отличное соотношение цены и FPS в 2K 240 Гц и 4K, комплектуется белой опорной планкой."
+  },
+  {
+    "sku": "GPU-GIG-9070XT-16G",
+    "name": "Видеокарта Gigabyte AMD Radeon RX 9070 XT Gaming OC 16G",
+    "category_slug": "gpus",
+    "brand": "Gigabyte",
+    "price": "86990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RX 9070 XT",
+      "vram_gb": 16,
+      "tdp_w": 304,
+      "length_mm": 288
+    },
+    "description": "Относительно короткое (288 мм) трёхвентиляторное исполнение RX 9070 XT с испарительной камерой и термогелем серверного класса. Выдаёт высокую частоту кадров в 4K при сохранении совместимости со средними корпусами."
+  },
+  {
+    "sku": "GPU-PAL-5070TI-16G",
+    "name": "Видеокарта Palit GeForce RTX 5070 Ti GamingPro 16G",
+    "category_slug": "gpus",
+    "brand": "Palit",
+    "price": "99990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5070 Ti",
+      "vram_gb": 16,
+      "tdp_w": 300,
+      "length_mm": 332
+    },
+    "description": "Наиболее сбалансированная высококлассная видеокарта 50-й серии с 16 ГБ GDDR7 на 256-битной шине, двойным кодировщиком NVENC и производительностью уровня полноценного 4K-гейминга. Подходит для 3D-рендеринга, монтажа 4K/8K и локальных ИИ-моделей."
+  },
+  {
+    "sku": "GPU-ASUS-5070TI-16G",
+    "name": "Видеокарта ASUS TUF Gaming GeForce RTX 5070 Ti OC 16G",
+    "category_slug": "gpus",
+    "brand": "ASUS",
+    "price": "112990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5070 Ti",
+      "vram_gb": 16,
+      "tdp_w": 300,
+      "length_mm": 329
+    },
+    "description": "Бронированная версия RTX 5070 Ti с цельнометаллическим кожухом, компонентами военного класса TUF, защитным покрытием платы от влаги и пыли и термопрокладкой с фазовым переходом. Имеет два выхода HDMI 2.1b и три DisplayPort 2.1b."
+  },
+  {
+    "sku": "GPU-MSI-5080-16G",
+    "name": "Видеокарта MSI GeForce RTX 5080 Ventus 3X OC Plus 16G",
+    "category_slug": "gpus",
+    "brand": "MSI",
+    "price": "139990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5080",
+      "vram_gb": 16,
+      "tdp_w": 360,
+      "length_mm": 303
+    },
+    "description": "Самая компактная RTX 5080 в каталоге (303 мм, 2.5 слота, SFF-Ready) со сверхбыстрой памятью GDDR7 30 Гбит/с и строгим серебристо-чёрным кожухом. Уверенно тянет нативное 4K с полной трассировкой пути и DLSS 4."
+  },
+  {
+    "sku": "GPU-GIG-5080-16G",
+    "name": "Видеокарта Gigabyte AORUS GeForce RTX 5080 Master 16G",
+    "category_slug": "gpus",
+    "brand": "Gigabyte",
+    "price": "159990.00",
+    "old_price": "174990.00",
+    "stock_qty": 3,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5080",
+      "vram_gb": 16,
+      "tdp_w": 360,
+      "length_mm": 360
+    },
+    "description": "Массивный флагман длиной 360 мм с большим испарительным радиатором, боковым настраиваемым LCD-экраном Edge View для мониторинга температур и дополнительным верхним вентилятором в комплекте. Требует просторный корпус и БП от 850 Вт."
+  },
+  {
+    "sku": "GPU-ASUS-5080-16G",
+    "name": "Видеокарта ASUS ROG Astral GeForce RTX 5080 OC 16G",
+    "category_slug": "gpus",
+    "brand": "ASUS",
+    "price": "169990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5080",
+      "vram_gb": 16,
+      "tdp_w": 360,
+      "length_mm": 358
+    },
+    "description": "Четырёхвентиляторный флагман линейки ROG Astral с дополнительным тыльным вентилятором на бэкплейте, запатентованной фрезерованной испарительной камерой и встроенным мониторингом токов на каждом контакте разъёма 12V-2x6."
+  },
+  {
+    "sku": "GPU-MSI-5090-32G",
+    "name": "Видеокарта MSI GeForce RTX 5090 Suprim SOC 32G",
+    "category_slug": "gpus",
+    "brand": "MSI",
+    "price": "279990.00",
+    "old_price": null,
+    "stock_qty": 1,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 359
+    },
+    "description": "Абсолютный монстр производительности с 32 ГБ GDDR7 на 512-битной шине, охлаждением HYPER FROZR с испарительной камерой и премиальным алюминиевым корпусом. Создана для 4K/8K-рендеринга, локального инференса крупных ИИ-моделей и бескомпромиссных игр (рекомендуется БП от 1000 Вт ATX 3.1)."
+  },
+  {
+    "sku": "GPU-ASUS-5090-32G",
+    "name": "Видеокарта ASUS ROG Astral GeForce RTX 5090 OC 32G",
+    "category_slug": "gpus",
+    "brand": "ASUS",
+    "price": "299990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "chip": "RTX 5090",
+      "vram_gb": 32,
+      "tdp_w": 575,
+      "length_mm": 358
+    },
+    "description": "Топовое четырёхвентиляторное исполнение флагманской RTX 5090 32 ГБ с усиленной 80-амперной подсистемой питания, литой металлической рамой, фазовым термоинтерфейсом и аппаратным контролем нагрузки на разъём питания Power Detector+."
+  }
+]
