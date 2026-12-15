@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "laptops",
+    "name": "Ноутбуки",
+    "description": "Ноутбуки для работы, учёбы, творчества и современных игр — от ультрабуков до мобильных станций."
+  },
+  {
+    "slug": "desktops",
+    "name": "Готовые ПК",
+    "description": "Готовые системные блоки и компактные мини-ПК для офиса, 2K/4K-гейминга, монтажа и локального ИИ."
+  },
+  {
+    "slug": "cpus",
+    "name": "Процессоры",
+    "description": "Настольные процессоры AMD Ryzen и Intel Core / Core Ultra под сокеты AM4, AM5, LGA1700 и LGA1851."
+  },
+  {
+    "slug": "gpus",
+    "name": "Видеокарты",
+    "description": "Дискретные видеокарты NVIDIA GeForce RTX, AMD Radeon RX и Intel Arc для игр, 3D-графики и ИИ."
+  },
+  {
+    "slug": "motherboards",
+    "name": "Материнские платы",
+    "description": "Материнские платы ATX, Micro-ATX и Mini-ITX под сокеты AM4, AM5, LGA1700 и LGA1851 с DDR4 и DDR5."
+  },
+  {
+    "slug": "ram",
+    "name": "Оперативная память",
+    "description": "Комплекты и модули оперативной памяти DDR4, DDR5, CUDIMM и ноутбучные SO-DIMM от 8 до 96 ГБ."
+  },
+  {
+    "slug": "storage",
+    "name": "Накопители",
+    "description": "Внутренние NVMe SSD PCIe 4.0/5.0, SATA SSD, внешние USB-C SSD и жёсткие диски 3.5\" HDD."
+  },
+  {
+    "slug": "psus",
+    "name": "Блоки питания",
+    "description": "Блоки питания от 550 до 1200 Вт с сертификатами 80+ Bronze/Gold/Platinum/Titanium и стандартом ATX 3.1."
+  },
+  {
+    "slug": "monitors",
+    "name": "Мониторы",
+    "description": "Офисные, профессиональные и игровые мониторы IPS, VA, Mini-LED и OLED с разрешением от Full HD до 4K."
+  },
+  {
+    "slug": "keyboards",
+    "name": "Клавиатуры",
+    "description": "Офисные тихие, низкопрофильные, кастомные механические и магнитные Hall Effect клавиатуры."
+  },
+  {
+    "slug": "mice",
+    "name": "Мыши",
+    "description": "Бесшумные офисные, эргономичные вертикальные и ультралёгкие беспроводные игровые мыши."
+  },
+  {
+    "slug": "headphones",
+    "name": "Наушники",
+    "description": "Игровые гарнитуры, студийные мониторные наушники, полноразмерные ANC и внутриканальные TWS."
+  }
+]

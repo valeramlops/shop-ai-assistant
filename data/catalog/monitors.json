@@ -1,0 +1,682 @@
+[
+  {
+    "sku": "MON-XIA-A24I-24",
+    "name": "Монитор Xiaomi A24i 23.8\"",
+    "category_slug": "monitors",
+    "brand": "Xiaomi",
+    "price": "9990.00",
+    "old_price": null,
+    "stock_qty": 22,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 100
+    },
+    "description": "Сверхтонкий (7.5 мм) бюджетный офисный и домашний монитор с качественной IPS-матрицей 100 Гц, охватом 99% sRGB и заводской калибровкой Delta E < 2. Подходит для учёбы, документов и двухмониторных рабочих мест."
+  },
+  {
+    "sku": "MON-MSI-MP243X",
+    "name": "Монитор MSI PRO MP243X 23.8\"",
+    "category_slug": "monitors",
+    "brand": "MSI",
+    "price": "10490.00",
+    "old_price": "11990.00",
+    "stock_qty": 19,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 100
+    },
+    "description": "Практичный офисный монитор с защитой глаз EyesErgo (Anti-Flicker и Less Blue Light), встроенными динамиками 2x3 Вт и удобным слотом для смартфона в подставке. Поддерживает крепление VESA 75x75 под кронштейн."
+  },
+  {
+    "sku": "MON-LG-24MR400",
+    "name": "Монитор LG 24MR400-B 23.8\"",
+    "category_slug": "monitors",
+    "brand": "LG",
+    "price": "10990.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 100
+    },
+    "description": "Безрамочный с трёх сторон монитор на фирменной IPS-матрице LG с поддержкой FreeSync, режимом чтения и функцией разделения экрана OnScreen Control. Отличный базовый вариант для дома и офиса."
+  },
+  {
+    "sku": "MON-ASUS-VA24EHF",
+    "name": "Монитор ASUS VA24EHF 23.8\"",
+    "category_slug": "monitors",
+    "brand": "ASUS",
+    "price": "11490.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 100
+    },
+    "description": "Надёжный монитор для работы и лёгких игр с временем отклика 1 мс MPRT, технологией защиты зрения TÜV Eye Care и трёхлетней гарантией ASUS. Матовое антибликовое покрытие комфортно при ярком офисном свете."
+  },
+  {
+    "sku": "MON-SAM-S3-24",
+    "name": "Монитор Samsung Essential S3 S24C310EAI 24\"",
+    "category_slug": "monitors",
+    "brand": "Samsung",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 24.0,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 75
+    },
+    "description": "Классический 24-дюймовый монитор Samsung с широкими углами обзора 178°, режимом Eye Saver для снижения синего света и функцией Eco Saving Plus. Простой и проверенный экран для офисной работы."
+  },
+  {
+    "sku": "MON-BNQ-GW2490",
+    "name": "Монитор BenQ GW2490 23.8\"",
+    "category_slug": "monitors",
+    "brand": "BenQ",
+    "price": "13490.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 100
+    },
+    "description": "Специализированный монитор для длительной работы с текстом и кодом: датчик освещённости Brightness Intelligence автоматически подстраивает яркость, а режимы ePaper и Coding снижают усталость глаз."
+  },
+  {
+    "sku": "MON-ACER-VG240Y",
+    "name": "Монитор Acer Nitro VG240Y M3 23.8\"",
+    "category_slug": "monitors",
+    "brand": "Acer",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Доступный игровой Full HD монитор с частотой 180 Гц, быстрой IPS-матрицей 1 мс и поддержкой AMD FreeSync Premium. Выгодный старт для динамичных шутеров на бюджетной видеокарте уровня RTX 4060 / 5060."
+  },
+  {
+    "sku": "MON-MSI-G244FE2",
+    "name": "Монитор MSI G244F E2 23.8\"",
+    "category_slug": "monitors",
+    "brand": "MSI",
+    "price": "15990.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Игровой монитор на скоростной матрице Rapid IPS 180 Гц с откликом 1 мс GtG, технологией высветления тёмных участков Night Vision и широким цветовым охватом 118% sRGB."
+  },
+  {
+    "sku": "MON-AOC-24G4X",
+    "name": "Монитор AOC 24G4X 23.8\"",
+    "category_slug": "monitors",
+    "brand": "AOC",
+    "price": "16990.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Один из лучших 24-дюймовых игровых мониторов с эргономичной подставкой (регулировка высоты, наклона и портретный поворот Pivot), Fast IPS 180 Гц, совместимостью с G-SYNC и трёхлетней гарантией."
+  },
+  {
+    "sku": "MON-ASUS-VG249Q3A",
+    "name": "Монитор ASUS TUF Gaming VG249Q3A 23.8\"",
+    "category_slug": "monitors",
+    "brand": "ASUS",
+    "price": "17490.00",
+    "old_price": "19490.00",
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Игровой монитор серии TUF Gaming с технологией подавления размытия в движении ELMB, переменной частотой обновления (FreeSync + G-SYNC Compatible), встроенными динамиками и охватом 99% sRGB."
+  },
+  {
+    "sku": "MON-LG-24GS60F",
+    "name": "Монитор LG UltraGear 24GS60F-B 23.8\"",
+    "category_slug": "monitors",
+    "brand": "LG",
+    "price": "17990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Быстрый монитор LG UltraGear 180 Гц с поддержкой HDR10, минимальной задержкой ввода Dynamic Action Sync и аппаратным стабилизатором чёрного Black Stabilizer для лучшей видимости противников в тени."
+  },
+  {
+    "sku": "MON-GIG-G24F2",
+    "name": "Монитор Gigabyte G24F 2 23.8\"",
+    "category_slug": "monitors",
+    "brand": "Gigabyte",
+    "price": "18490.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 23.8,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 165
+    },
+    "description": "Популярный игровой 24-дюймовый монитор на Super Speed IPS с разгоном до 180 Гц, встроенным USB-хабом (2x USB 3.2), регулировкой по высоте и богатым цветовым охватом 95% DCI-P3."
+  },
+  {
+    "sku": "MON-SAM-G4-25",
+    "name": "Монитор Samsung Odyssey G4 S25BG400EI 25\"",
+    "category_slug": "monitors",
+    "brand": "Samsung",
+    "price": "24990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 25.0,
+      "resolution": "1920x1080",
+      "panel": "IPS",
+      "refresh_hz": 240
+    },
+    "description": "Скоростной киберспортивный монитор 240 Гц на IPS-матрице с официальной поддержкой NVIDIA G-SYNC Compatible, регулируемой подставкой с разворотом на 90° и чётким откликом 1 мс GtG для CS2, Valorant и Apex Legends."
+  },
+  {
+    "sku": "MON-BNQ-XL2546X",
+    "name": "Монитор BenQ ZOWIE XL2546X 24.5\"",
+    "category_slug": "monitors",
+    "brand": "BenQ",
+    "price": "52990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 24.5,
+      "resolution": "1920x1080",
+      "panel": "TN",
+      "refresh_hz": 240
+    },
+    "description": "Турнирный киберспортивный стандарт на матрице Fast TN 240 Гц с технологией двойной подсветки DyAc 2, полностью устраняющей смазывание при резком развороте и зажиме в шутерах. В комплекте боковые шторки и пульт S-Switch."
+  },
+  {
+    "sku": "MON-ACER-XV272U",
+    "name": "Монитор Acer Nitro XV272U V3 27\"",
+    "category_slug": "monitors",
+    "brand": "Acer",
+    "price": "22990.00",
+    "old_price": "25490.00",
+    "stock_qty": 12,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Самый выгодный 27-дюймовый QHD-монитор 180 Гц на Agile-Splendor IPS с охватом 95% DCI-P3, сертификацией DisplayHDR 400 и полноценной эргономичной подставкой. Отличная пара для видеокарт RTX 5060 Ti и RTX 5070."
+  },
+  {
+    "sku": "MON-AOC-Q27G4X",
+    "name": "Монитор AOC Q27G4X 27\"",
+    "category_slug": "monitors",
+    "brand": "AOC",
+    "price": "24990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Сбалансированный 2K-монитор на Fast IPS с яркостью 450 нит, откликом 1 мс GtG, минимальным засветом и удобной стойкой с регулировкой высоты. Хорош как для динамичных игр, так и для работы с текстом."
+  },
+  {
+    "sku": "MON-MSI-G274QPF",
+    "name": "Монитор MSI G274QPF E2 27\"",
+    "category_slug": "monitors",
+    "brand": "MSI",
+    "price": "26990.00",
+    "old_price": "29990.00",
+    "stock_qty": 13,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Универсальный 27-дюймовый QHD Rapid IPS 180 Гц с портом USB-C (DisplayPort Alt Mode + зарядка 15 Вт), яркостью 400 нит и широким цветовым пространством 93% DCI-P3. Удобно подключать как к игровому ПК, так и к ноутбуку."
+  },
+  {
+    "sku": "MON-ASUS-VG27AQ3A",
+    "name": "Монитор ASUS TUF Gaming VG27AQ3A 27\"",
+    "category_slug": "monitors",
+    "brand": "ASUS",
+    "price": "27990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Игровой 2K-монитор TUF Gaming с технологией ELMB Sync, позволяющей одновременно включать адаптивную синхронизацию FreeSync/G-SYNC и стробоскопическое повышение чёткости в движении. Охват 130% sRGB и 3 года гарантии."
+  },
+  {
+    "sku": "MON-LG-27GS75Q",
+    "name": "Монитор LG UltraGear 27GS75Q-B 27\"",
+    "category_slug": "monitors",
+    "brand": "LG",
+    "price": "28990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Современная модель UltraGear QHD с разгоном до 200 Гц, официальным сертификатом NVIDIA G-SYNC Compatible, 99% sRGB и поворотной подставкой L-формы, экономящей место на столе под коврик для мыши."
+  },
+  {
+    "sku": "MON-GIG-M27Q",
+    "name": "Монитор Gigabyte M27Q 27\"",
+    "category_slug": "monitors",
+    "brand": "Gigabyte",
+    "price": "29990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 170
+    },
+    "description": "Знаменитый универсальный 2K-монитор со встроенным аппаратным KVM-переключателем: позволяет одной кнопкой перебрасывать клавиатуру и мышь между домашним игровым ПК и рабочим ноутбуком, подключённым по USB-C."
+  },
+  {
+    "sku": "MON-SAM-G50D-27",
+    "name": "Монитор Samsung Odyssey G5 G50D 27\"",
+    "category_slug": "monitors",
+    "brand": "Samsung",
+    "price": "29490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 180
+    },
+    "description": "Плоский игровой QHD-монитор на быстрой IPS-матрице 180 Гц с сертификацией DisplayHDR 400, поддержкой AMD FreeSync и полноценной подставкой с разворотом в портретный режим."
+  },
+  {
+    "sku": "MON-DELL-S2722DC",
+    "name": "Монитор Dell S2722DC 27\" USB-C",
+    "category_slug": "monitors",
+    "brand": "Dell",
+    "price": "31990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 75
+    },
+    "description": "Элегантный рабочий 2K-монитор с подключением к ноутбуку одним кабелем USB-C (передача видео, данных USB-хаба и зарядка Power Delivery до 65 Вт). Встроенные динамики и аппаратная защита зрения ComfortView Plus."
+  },
+  {
+    "sku": "MON-ASUS-PA278QV",
+    "name": "Монитор ASUS ProArt Display PA278QV 27\"",
+    "category_slug": "monitors",
+    "brand": "ASUS",
+    "price": "33990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 75
+    },
+    "description": "Профессиональный монитор для фотографов, дизайнеров и верстальщиков с сертификацией Calman Verified, 100% sRGB / Rec. 709 и точностью цветопередачи Delta E < 2 прямо из коробки. Встроенный 4-портовый USB-хаб."
+  },
+  {
+    "sku": "MON-LG-34WQ650",
+    "name": "Монитор LG 34WQ650-W 34\" UltraWide",
+    "category_slug": "monitors",
+    "brand": "LG",
+    "price": "34990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 34.0,
+      "resolution": "2560x1080",
+      "panel": "IPS",
+      "refresh_hz": 100
+    },
+    "description": "Широкоформатный монитор 21:9 для многозадачности, таймлайнов видеомонтажа и работы сразу с тремя окнами без стыков рамок. Оснащён IPS-матрицей 100 Гц, встроенными динамиками MaxxAudio 2x7 Вт и регулировкой высоты."
+  },
+  {
+    "sku": "MON-AOC-Q27G3XMN",
+    "name": "Монитор AOC Q27G3XMN 27\" Mini-LED",
+    "category_slug": "monitors",
+    "brand": "AOC",
+    "price": "35990.00",
+    "old_price": "39990.00",
+    "stock_qty": 8,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "Mini-LED VA",
+      "refresh_hz": 180
+    },
+    "description": "Революционный доступный HDR-монитор с локальным затемнением Mini-LED на 336 зон, пиковой яркостью свыше 1000 нит (DisplayHDR 1000) и глубочайшим чёрным цветом. Не подвержен выгоранию в отличие от OLED."
+  },
+  {
+    "sku": "MON-XIA-GPRO27I",
+    "name": "Монитор Xiaomi G Pro 27i 27\" Mini-LED",
+    "category_slug": "monitors",
+    "brand": "Xiaomi",
+    "price": "37990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "Mini-LED IPS",
+      "refresh_hz": 180
+    },
+    "description": "Яркий 27-дюймовый QHD-монитор на Fast IPS с рекордными для сегмента 1152 зонами подсветки Mini-LED, квантовыми точками (99% DCI-P3) и сертификатом DisplayHDR 1000. Лучшие углы обзора и отклик в тёмных сценах относительно VA."
+  },
+  {
+    "sku": "MON-AOC-CU34G2XP",
+    "name": "Монитор AOC CU34G2XP/BK 34\" UltraWide",
+    "category_slug": "monitors",
+    "brand": "AOC",
+    "price": "39990.00",
+    "old_price": "44990.00",
+    "stock_qty": 7,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 34.0,
+      "resolution": "3440x1440",
+      "panel": "VA",
+      "refresh_hz": 180
+    },
+    "description": "Изогнутый (1500R) игровой ультраширокий монитор UWQHD 3440x1440 с частотой 180 Гц, высоким контрастом 4000:1 и яркостью 400 нит. Дарит панорамное погружение в автосимуляторах, RPG и при работе с таблицами."
+  },
+  {
+    "sku": "MON-GIG-M27QX",
+    "name": "Монитор Gigabyte M27Q X 27\" 240 Гц",
+    "category_slug": "monitors",
+    "brand": "Gigabyte",
+    "price": "44990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS",
+      "refresh_hz": 240
+    },
+    "description": "Старшая версия M27Q с частотой обновления 240 Гц, 10-битной цветопередачей, аппаратным KVM-переключателем и быстрым временем отклика Super Speed IPS. Идеальное сочетание для соревновательных шутеров в 2K и удалённой работы."
+  },
+  {
+    "sku": "MON-LG-27UP850N",
+    "name": "Монитор LG 27UP850N-W 27\" 4K USB-C",
+    "category_slug": "monitors",
+    "brand": "LG",
+    "price": "44990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 12,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "3840x2160",
+      "panel": "IPS",
+      "refresh_hz": 60
+    },
+    "description": "Чёткий 4K-монитор с высокой плотностью пикселей 163 PPI и мощным портом USB-C Power Delivery до 96 Вт — оптимальная пара для MacBook Air и MacBook Pro. Поддерживает аппаратную калибровку цвета и 95% DCI-P3."
+  },
+  {
+    "sku": "MON-ASUS-PA279CRV",
+    "name": "Монитор ASUS ProArt Display PA279CRV 27\" 4K",
+    "category_slug": "monitors",
+    "brand": "ASUS",
+    "price": "54990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "3840x2160",
+      "panel": "IPS",
+      "refresh_hz": 60
+    },
+    "description": "Студийный 4K-монитор для цветокоррекции и полиграфии с охватом 99% DCI-P3 и 99% Adobe RGB, заводским отчётом Calman Verified (Delta E < 2) и сквозным подключением Daisy-Chain по DisplayPort + USB-C 96 Вт."
+  },
+  {
+    "sku": "MON-DELL-U2724DE",
+    "name": "Монитор Dell UltraSharp U2724DE 27\" Thunderbolt",
+    "category_slug": "monitors",
+    "brand": "Dell",
+    "price": "56990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "IPS Black",
+      "refresh_hz": 120
+    },
+    "description": "Эталонный рабочий монитор с технологией IPS Black (контрастность 2000:1), плавной частотой 120 Гц, встроенной док-станцией Thunderbolt 4 (зарядка 90 Вт), портом 2.5G Ethernet RJ-45 и датчиком освещённости."
+  },
+  {
+    "sku": "MON-GIG-M32U",
+    "name": "Монитор Gigabyte M32U 31.5\" 4K 144 Гц",
+    "category_slug": "monitors",
+    "brand": "Gigabyte",
+    "price": "64990.00",
+    "old_price": "71990.00",
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 31.5,
+      "resolution": "3840x2160",
+      "panel": "IPS",
+      "refresh_hz": 144
+    },
+    "description": "Универсальный 32-дюймовый 4K 144 Гц монитор на быстрой IPS-матрице без риска выгорания статичных элементов интерфейса. Оснащён двумя HDMI 2.1 для PS5/Xbox Series X, DisplayPort 1.4 и встроенным KVM."
+  },
+  {
+    "sku": "MON-MSI-271QPX",
+    "name": "Монитор MSI MAG 271QPX QD-OLED E2 27\"",
+    "category_slug": "monitors",
+    "brand": "MSI",
+    "price": "74990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "QD-OLED",
+      "refresh_hz": 240
+    },
+    "description": "Доступный игровой QD-OLED нового поколения с мгновенным откликом 0.03 мс, идеальным чёрным, 240 Гц, пассивным графеновым охлаждением без вентилятора и 3-летней гарантией от выгорания OLED Care 2.0."
+  },
+  {
+    "sku": "MON-LG-27GS95QE",
+    "name": "Монитор LG UltraGear OLED 27GS95QE-B 27\"",
+    "category_slug": "monitors",
+    "brand": "LG",
+    "price": "82990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "WOLED",
+      "refresh_hz": 240
+    },
+    "description": "Матовый игровой WOLED 240 Гц с повышенной яркостью Micro Lens Array+ (до 1300 нит в HDR) и антибликовым покрытием, сохраняющим глубокий чёрный цвет даже в ярко освещённой комнате днём."
+  },
+  {
+    "sku": "MON-DELL-U3223QE",
+    "name": "Монитор Dell UltraSharp U3223QE 31.5\" 4K",
+    "category_slug": "monitors",
+    "brand": "Dell",
+    "price": "84990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 31.5,
+      "resolution": "3840x2160",
+      "panel": "IPS Black",
+      "refresh_hz": 60
+    },
+    "description": "Флагманский 32-дюймовый 4K-монитор для разработчиков, аналитиков и дизайнеров с панелью IPS Black (2000:1), 98% DCI-P3, встроенным KVM, RJ-45 Ethernet и USB-C хабом с зарядкой 90 Вт."
+  },
+  {
+    "sku": "MON-SAM-G60SD",
+    "name": "Монитор Samsung Odyssey OLED G6 S27DG602SI 27\"",
+    "category_slug": "monitors",
+    "brand": "Samsung",
+    "price": "89990.00",
+    "old_price": "99990.00",
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 27.0,
+      "resolution": "2560x1440",
+      "panel": "QD-OLED",
+      "refresh_hz": 360
+    },
+    "description": "Сверхскоростной 360-герцовый QD-OLED с фирменным матовым покрытием OLED Glare Free (убирающим отражения ламп), динамическим охлаждением на пульсирующей тепловой трубке и откликом 0.03 мс."
+  },
+  {
+    "sku": "MON-MSI-341CQP",
+    "name": "Монитор MSI MAG 341CQP QD-OLED 34\"",
+    "category_slug": "monitors",
+    "brand": "MSI",
+    "price": "94990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 34.0,
+      "resolution": "3440x1440",
+      "panel": "QD-OLED",
+      "refresh_hz": 175
+    },
+    "description": "Изогнутый 1800R ультраширокий QD-OLED 34 дюйма с бесконечной контрастностью, сертификатом True Black 400, встроенным KVM-переключателем и 3-летней защитой MSI OLED Care 2.0."
+  },
+  {
+    "sku": "MON-MSI-321URX",
+    "name": "Монитор MSI MPG 321URX QD-OLED 31.5\" 4K",
+    "category_slug": "monitors",
+    "brand": "MSI",
+    "price": "114990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 31.5,
+      "resolution": "3840x2160",
+      "panel": "QD-OLED",
+      "refresh_hz": 240
+    },
+    "description": "Хит среди 4K 240 Гц OLED-мониторов с улучшенной субпиксельной чёткостью текста, портом USB-C Power Delivery 90 Вт, KVM-хабом и бесшумным пассивным графеновым радиатором. Идеальная пара для RTX 5080 и RTX 5090."
+  },
+  {
+    "sku": "MON-SAM-G80SD",
+    "name": "Монитор Samsung Odyssey OLED G8 S32DG802SI 32\" 4K",
+    "category_slug": "monitors",
+    "brand": "Samsung",
+    "price": "124990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 24,
+    "attributes": {
+      "diagonal_inches": 32.0,
+      "resolution": "3840x2160",
+      "panel": "QD-OLED",
+      "refresh_hz": 240
+    },
+    "description": "Премиальный 4K 240 Гц QD-OLED с антибликовым матовым покрытием Glare Free, встроенным процессором NQ8 AI Gen3, платформой Smart TV Tizen с пультом ДУ и динамиками. Работает и как топ-монитор, и как мини-кинотеатр."
+  },
+  {
+    "sku": "MON-ASUS-PG32UCDM",
+    "name": "Монитор ASUS ROG Swift OLED PG32UCDM 31.5\" 4K",
+    "category_slug": "monitors",
+    "brand": "ASUS",
+    "price": "139990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "diagonal_inches": 31.5,
+      "resolution": "3840x2160",
+      "panel": "QD-OLED",
+      "refresh_hz": 240
+    },
+    "description": "Флагманский 4K 240 Гц QD-OLED монитор с поддержкой Dolby Vision HDR, равномерной яркостью Uniform Brightness, USB-C 90 Вт, оптическим аудиовыходом SPDIF и 3-летней гарантией от выгорания."
+  }
+]

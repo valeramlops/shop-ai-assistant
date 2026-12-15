@@ -1,0 +1,682 @@
+[
+  {
+    "sku": "MOU-LOG-PEB350S",
+    "name": "Мышь Logitech Pebble Mouse 2 M350s",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "2490.00",
+    "old_price": null,
+    "stock_qty": 26,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Bluetooth",
+      "dpi": 4000,
+      "weight_g": 76,
+      "noise_level": "бесшумная"
+    },
+    "description": "Сверхтонкая и практически бесшумная мышь с технологией Silent Touch (на 90% тише обычных кликов) и переключением между 3 устройствами. Легко помещается в карман чехла для ноутбука и работает до 24 месяцев от одной батарейки AA."
+  },
+  {
+    "sku": "MOU-ASUS-MD100",
+    "name": "Мышь ASUS Marshmallow Mouse MD100",
+    "category_slug": "mice",
+    "brand": "ASUS",
+    "price": "2790.00",
+    "old_price": null,
+    "stock_qty": 18,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth",
+      "dpi": 1600,
+      "weight_g": 56,
+      "noise_level": "бесшумная"
+    },
+    "description": "Лёгкая дорожная офисная мышь с тихими переключателями (<20 дБ), выдвижным ремешком для переноски, магнитной сменной верхней крышкой двух цветов и ножками из 100% PTFE."
+  },
+  {
+    "sku": "MOU-LOG-M650",
+    "name": "Мышь Logitech Signature M650",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "3990.00",
+    "old_price": null,
+    "stock_qty": 20,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Logi Bolt / Bluetooth",
+      "dpi": 4000,
+      "weight_g": 101,
+      "noise_level": "бесшумная"
+    },
+    "description": "Удобная офисная мышь с прорезиненными боками, бесшумными кликами SilentTouch и умным колесом SmartWheel, автоматически переключающимся с построчной прокрутки на сверхбыструю инерционную."
+  },
+  {
+    "sku": "MOU-LOG-LIFT",
+    "name": "Мышь вертикальная Logitech Lift Vertical",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "6990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Logi Bolt / Bluetooth",
+      "dpi": 4000,
+      "weight_g": 125,
+      "noise_level": "бесшумная"
+    },
+    "description": "Эргономичная вертикальная мышь с естественным углом хвата 57°, снижающая нагрузку на лучезапястный сустав и предплечье при долгой работе за компьютером. Бесшумные кнопки и переключение между 3 ПК."
+  },
+  {
+    "sku": "MOU-KCH-M6",
+    "name": "Мышь Keychron M6 Wireless",
+    "category_slug": "mice",
+    "brand": "Keychron",
+    "price": "5990.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 26000,
+      "weight_g": 78,
+      "noise_level": "тихая"
+    },
+    "description": "Уникальный гибрид рабочей и игровой мыши: эргономичная форма с боковым колесом горизонтальной прокрутки и свободным инерционным скроллом, как у MX Master, но с флагманским игровым сенсором PixArt PAW3395, 1000 Гц и весом всего 78 г."
+  },
+  {
+    "sku": "MOU-LOG-MXANY3S",
+    "name": "Мышь Logitech MX Anywhere 3S",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "7990.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Bluetooth",
+      "dpi": 8000,
+      "weight_g": 99,
+      "noise_level": "бесшумная"
+    },
+    "description": "Компактная премиальная мышь для работы в дороге: оптический сенсор Darkfield 8000 DPI работает даже на прозрачном стекле, электромагнитное стальное колесо MagSpeed прокручивает 1000 строк в секунду, а клики почти не слышны."
+  },
+  {
+    "sku": "MOU-LOG-MXMAST3S",
+    "name": "Мышь Logitech MX Master 3S",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "9990.00",
+    "old_price": "11490.00",
+    "stock_qty": 16,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Logi Bolt / Bluetooth",
+      "dpi": 8000,
+      "weight_g": 141,
+      "noise_level": "бесшумная"
+    },
+    "description": "Эталонная профессиональная мышь для разработчиков, видеомонтажёров и аналитиков с бесшумными кликами, стальным электромагнитным колесом MagSpeed, боковым скроллом под большой палец и работой на стекле. До 70 дней автономности."
+  },
+  {
+    "sku": "MOU-RZR-DAESS",
+    "name": "Мышь Razer DeathAdder Essential",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "2290.00",
+    "old_price": null,
+    "stock_qty": 24,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 6400,
+      "weight_g": 96,
+      "noise_level": "стандартная"
+    },
+    "description": "Самая доступная модель в легендарной эргономичной форме DeathAdder под правую руку с 5 программируемыми кнопками и цепкими боковыми накладками. Простой вход в игровой сегмент."
+  },
+  {
+    "sku": "MOU-LOG-G102",
+    "name": "Мышь Logitech G102 Lightsync",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "2690.00",
+    "old_price": null,
+    "stock_qty": 28,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 8000,
+      "weight_g": 85,
+      "noise_level": "стандартная"
+    },
+    "description": "Народная симметричная игровая мышь с подпружиненным механизмом основных клавиш, чётким кликом, сенсором 8000 DPI и 3-зонной подсветкой Lightsync. Отличный выбор для небольшой и средней ладони."
+  },
+  {
+    "sku": "MOU-ASUS-TUFM3G2",
+    "name": "Мышь ASUS TUF Gaming M3 Gen II",
+    "category_slug": "mice",
+    "brand": "ASUS",
+    "price": "2990.00",
+    "old_price": null,
+    "stock_qty": 17,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 8000,
+      "weight_g": 59,
+      "noise_level": "стандартная"
+    },
+    "description": "Сверхлёгкая бюджетная проводная мышь весом 59 г с защитой корпуса от пыли и влаги IP56, антибактериальным покрытием ASUS Antibacterial Guard и долговечными переключателями на 60 млн нажатий."
+  },
+  {
+    "sku": "MOU-STS-RIV3",
+    "name": "Мышь SteelSeries Rival 3",
+    "category_slug": "mice",
+    "brand": "SteelSeries",
+    "price": "3490.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 8500,
+      "weight_g": 77,
+      "noise_level": "стандартная"
+    },
+    "description": "Надёжная симметричная игровая мышь с точным сенсором TrueMove Core 1:1, ресурсом кнопок 60 млн кликов и стильной нижней полосой Prism RGB подсветки."
+  },
+  {
+    "sku": "MOU-COR-KATARXT",
+    "name": "Мышь Corsair Katar Pro XT",
+    "category_slug": "mice",
+    "brand": "Corsair",
+    "price": "3690.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 18000,
+      "weight_g": 73,
+      "noise_level": "стандартная"
+    },
+    "description": "Компактная проводная мышь под когтевой и пальцевый хват с лёгким паракордовым кабелем, преднатянутыми кнопками Quickstrike и точным оптическим сенсором 18 000 DPI."
+  },
+  {
+    "sku": "MOU-RZR-COBRA",
+    "name": "Мышь Razer Cobra",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "4290.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 8500,
+      "weight_g": 58,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Лёгкая (58 г) компактная проводная мышь на оптических переключателях Razer Gen-3 (90 млн нажатий, без риска двойного клика), с мягким кабелем Speedflex и градиентной подсветкой в нижней части."
+  },
+  {
+    "sku": "MOU-LOG-G305",
+    "name": "Мышь Logitech G305 Lightspeed",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "4490.00",
+    "old_price": null,
+    "stock_qty": 22,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц",
+      "dpi": 12000,
+      "weight_g": 99,
+      "noise_level": "стандартная"
+    },
+    "description": "Легендарная доступная беспроводная игровая мышь с быстрым радиоканалом Lightspeed (1 мс), энергоэффективным сенсором HERO 12K и автономностью до 250 часов в игровом режиме от одной батарейки AA."
+  },
+  {
+    "sku": "MOU-RZR-OROCHI",
+    "name": "Мышь Razer Orochi V2",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "4990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth",
+      "dpi": 18000,
+      "weight_g": 60,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Ультракомпактная игровая и дорожная мышь (60 г без батарейки) с универсальным отсеком под батарейку AA или AAA (можно менять баланс веса) и двумя режимами подключения — HyperSpeed 2.4 ГГц и Bluetooth до 950 часов."
+  },
+  {
+    "sku": "MOU-HYP-HASTE2",
+    "name": "Мышь HyperX Pulsefire Haste 2",
+    "category_slug": "mice",
+    "brand": "HyperX",
+    "price": "4990.00",
+    "old_price": "5790.00",
+    "stock_qty": 15,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 26000,
+      "weight_g": 53,
+      "noise_level": "тихая"
+    },
+    "description": "Сверхлёгкая проводная мышь весом 53 г в цельном корпусе без перфорации с реальной частотой опроса 8000 Гц, флагманским сенсором 26K и комплектом грипсов и запасных глайдов."
+  },
+  {
+    "sku": "MOU-RZR-BASV3",
+    "name": "Мышь Razer Basilisk V3",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "5990.00",
+    "old_price": "6990.00",
+    "stock_qty": 13,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "dpi": 26000,
+      "weight_g": 101,
+      "noise_level": "стандартная"
+    },
+    "description": "Эргономичная многофункциональная мышь с 11 программируемыми кнопками, умным колесом HyperScroll Tilt (автоматически переходит в режим свободного вращения при быстром пролистывании) и 11-зонной RGB-подсветкой."
+  },
+  {
+    "sku": "MOU-HYP-HASTE2W",
+    "name": "Мышь HyperX Pulsefire Haste 2 Wireless",
+    "category_slug": "mice",
+    "brand": "HyperX",
+    "price": "7490.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 26000,
+      "weight_g": 61,
+      "noise_level": "тихая"
+    },
+    "description": "Беспроводная версия Haste 2 весом 61 г с рекордной автономностью до 100 часов, датчиком HyperX 26K и мягким комплектным кабелем для игры во время зарядки."
+  },
+  {
+    "sku": "MOU-STS-AEROX3W",
+    "name": "Мышь SteelSeries Aerox 3 Wireless (2022)",
+    "category_slug": "mice",
+    "brand": "SteelSeries",
+    "price": "7990.00",
+    "old_price": "8990.00",
+    "stock_qty": 9,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 18000,
+      "weight_g": 68,
+      "noise_level": "стандартная"
+    },
+    "description": "Перфорированная лёгкая мышь с влагозащитой платы AquaBarrier IP54, быстрой зарядкой по USB-C (15 минут дают до 40 часов игры) и яркой просвечивающей RGB-подсветкой."
+  },
+  {
+    "sku": "MOU-STS-AEROX5W",
+    "name": "Мышь SteelSeries Aerox 5 Wireless",
+    "category_slug": "mice",
+    "brand": "SteelSeries",
+    "price": "9990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 18000,
+      "weight_g": 74,
+      "noise_level": "стандартная"
+    },
+    "description": "Универсальная лёгкая (74 г) мультижанровая мышь с 9 программируемыми кнопками, включая удобную боковую качельку вверх/вниз и кнопку снайпера — удобна для MMO, RPG, шутеров и рабочих хоткеев."
+  },
+  {
+    "sku": "MOU-LMZ-ATLM4K",
+    "name": "Мышь Lamzu Atlantis Mini 4K",
+    "category_slug": "mice",
+    "brand": "Lamzu",
+    "price": "9490.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 26000,
+      "weight_g": 51,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Сверхлёгкая компактная симметричная мышь весом 51 г для когтевого хвата с флагманским сенсором PixArt 3395, комплектным 4000 Гц ресивером и чёткими переключателями Huano Blue Shell Pink Dot."
+  },
+  {
+    "sku": "MOU-LMZ-THORN4K",
+    "name": "Мышь Lamzu Thorn 4K",
+    "category_slug": "mice",
+    "brand": "Lamzu",
+    "price": "9990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 26000,
+      "weight_g": 52,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Компактная эргономичная мышь под правую руку весом всего 52 г с оптическими переключателями без двойного клика, сенсором PAW3395 и поддержкой частоты опроса 4000 Гц."
+  },
+  {
+    "sku": "MOU-PLS-X2V2M",
+    "name": "Мышь Pulsar X2V2 Mini",
+    "category_slug": "mice",
+    "brand": "Pulsar",
+    "price": "9990.00",
+    "old_price": "11490.00",
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 26000,
+      "weight_g": 51,
+      "noise_level": "тихая"
+    },
+    "description": "Популярная миниатюрная киберспортивная мышь (51 г) с низким горбом для пальцевого и когтевого хвата, оптическими переключателями, пылезащищённым энкодером Pulsar Blue и поддержкой 4K-донгла."
+  },
+  {
+    "sku": "MOU-PLS-X2H",
+    "name": "Мышь Pulsar X2H Wireless",
+    "category_slug": "mice",
+    "brand": "Pulsar",
+    "price": "10490.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 26000,
+      "weight_g": 54,
+      "noise_level": "тихая"
+    },
+    "description": "Модификация X2 с приподнятой задней частью (High Hump) и более узкой талией для плотной фиксации ладони при агрессивном когтевом хвате. Оптические клики и сенсор PixArt 3395."
+  },
+  {
+    "sku": "MOU-LMZ-PARO",
+    "name": "Мышь Lamzu Paro Wireless",
+    "category_slug": "mice",
+    "brand": "Lamzu",
+    "price": "10990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 30000,
+      "weight_g": 48,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Ультралёгкая эргономичная мышь нового поколения (48 г) на сенсоре PixArt PAW3950 с оптическими микриками Omron, веб-конфигуратором Aurora без установки драйверов и поддержкой 8000 Гц."
+  },
+  {
+    "sku": "MOU-HYP-SAGAPRO",
+    "name": "Мышь HyperX Pulsefire Saga Pro",
+    "category_slug": "mice",
+    "brand": "HyperX",
+    "price": "11490.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 26000,
+      "weight_g": 72,
+      "noise_level": "стандартная"
+    },
+    "description": "Модульная беспроводная мышь со сменными магнитными накладками корпуса и кнопок в комплекте (16 комбинаций формы под любой хват), поддержкой 4K беспроводного опроса и оптическими переключателями."
+  },
+  {
+    "sku": "MOU-COR-M75AIR",
+    "name": "Мышь Corsair M75 Air Wireless",
+    "category_slug": "mice",
+    "brand": "Corsair",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 26000,
+      "weight_g": 60,
+      "noise_level": "тихая"
+    },
+    "description": "Сдержанная симметричная киберспортивная мышь без подсветки весом 60 г с нулевым люфтом кнопок Quickstrike, оптическими свитчами на 100 млн кликов и сенсором Corsair Marksman 26K."
+  },
+  {
+    "sku": "MOU-LMZ-MAYAX",
+    "name": "Мышь Lamzu Maya X 8K",
+    "category_slug": "mice",
+    "brand": "Lamzu",
+    "price": "12490.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 30000,
+      "weight_g": 47,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Хит 2025–2026 годов среди энтузиастов шутеров: полноразмерная универсальная форма при феноменальном весе 47 г, сенсор PAW3950, оптические клики Omron и донгл 8000 Гц сразу в коробке."
+  },
+  {
+    "sku": "MOU-LOG-G502XL",
+    "name": "Мышь Logitech G502 X Lightspeed",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "12490.00",
+    "old_price": "13990.00",
+    "stock_qty": 11,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 25600,
+      "weight_g": 102,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Беспроводное переосмысление культовой G502 с 13 программируемыми элементами, гибридными оптико-механическими переключателями Lightforce, двухрежимным инерционным колесом и автономностью до 140 часов."
+  },
+  {
+    "sku": "MOU-ASUS-HARPE",
+    "name": "Мышь ASUS ROG Harpe Ace Aim Lab Edition",
+    "category_slug": "mice",
+    "brand": "ASUS",
+    "price": "12990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 36000,
+      "weight_g": 54,
+      "noise_level": "стандартная"
+    },
+    "description": "Профессиональная лёгкая мышь (54 г) в корпусе из прочного био-нейлона, разработанная совместно с киберспортсменами Aim Lab. Оснащена сенсором ROG AimPoint 36K, трёхрежимным подключением и функцией SpeedNova."
+  },
+  {
+    "sku": "MOU-PLS-XLITE3ES",
+    "name": "Мышь Pulsar Xlite V3 eS",
+    "category_slug": "mice",
+    "brand": "Pulsar",
+    "price": "13490.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 26000,
+      "weight_g": 65,
+      "noise_level": "тихая"
+    },
+    "description": "Турнирная эргономичная мышь со встроенным миниатюрным OLED-дисплеем на дне для настройки DPI, LOD, задержки и частоты опроса 4000 Гц (8000 Гц по кабелю) вообще без установки программного обеспечения."
+  },
+  {
+    "sku": "MOU-PLS-X2CL",
+    "name": "Мышь Pulsar X2 Crazylight",
+    "category_slug": "mice",
+    "brand": "Pulsar",
+    "price": "13990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 32000,
+      "weight_g": 35,
+      "noise_level": "тихая"
+    },
+    "description": "Экстремально лёгкая 35-граммовая беспроводная мышь в сплошном корпусе без дырок, оснащённая новым сенсором Pulsar XS-1 (32 000 DPI), оптическими переключателями и донглом 8000 Гц в комплекте."
+  },
+  {
+    "sku": "MOU-ASUS-KERIS2",
+    "name": "Мышь ASUS ROG Keris II Ace",
+    "category_slug": "mice",
+    "brand": "ASUS",
+    "price": "14490.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 42000,
+      "weight_g": 54,
+      "noise_level": "стандартная"
+    },
+    "description": "Эргономичная 54-граммовая мышь с сенсором ROG AimPoint Pro (42 000 DPI, работает даже на стекле), оптическими переключателями на 100 млн кликов и фирменным адаптером Polling Rate Booster на 4000 Гц по воздуху / 8000 Гц по кабелю."
+  },
+  {
+    "sku": "MOU-RZR-DAV3P",
+    "name": "Мышь Razer DeathAdder V3 Pro",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "14990.00",
+    "old_price": "16990.00",
+    "stock_qty": 9,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 30000,
+      "weight_g": 63,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Одна из самых титулованных эргономичных киберспортивных мышей весом 63 г под среднюю и крупную ладонь. Оптический сенсор Focus Pro 30K, переключатели Razer Gen-3 и до 90 часов работы от одного заряда."
+  },
+  {
+    "sku": "MOU-RZR-BASV3P",
+    "name": "Мышь Razer Basilisk V3 Pro",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "15490.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 30000,
+      "weight_g": 112,
+      "noise_level": "стандартная"
+    },
+    "description": "Флагманская беспроводная универсальная мышь с 13-зонной подсветкой Chroma по периметру, автоматическим колесом свободной прокрутки HyperScroll Tilt и поддержкой беспроводной зарядки Qi. Главный конкурент Logitech G502 X."
+  },
+  {
+    "sku": "MOU-BNQ-EC2CW",
+    "name": "Мышь BenQ ZOWIE EC2-CW Wireless",
+    "category_slug": "mice",
+    "brand": "BenQ",
+    "price": "15990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 3200,
+      "weight_g": 77,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Легендарная турнирная эргономичная форма EC2 в беспроводном исполнении с фирменной усиленной док-станцией-приёмником (уменьшает помехи на LAN-турнирах и заряжает мышь). Полностью plug-and-play без драйверов."
+  },
+  {
+    "sku": "MOU-BNQ-U2",
+    "name": "Мышь BenQ ZOWIE U2 Wireless",
+    "category_slug": "mice",
+    "brand": "BenQ",
+    "price": "15990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 3200,
+      "weight_g": 60,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Облегчённая (60 г) симметричная киберспортивная мышь ZOWIE с вогнутыми боковинами под уверенный когтевой хват и быстрый отрыв от коврика. Комплектуется усиленным ресивером-зарядной станцией."
+  },
+  {
+    "sku": "MOU-LOG-GPXSL2",
+    "name": "Мышь Logitech G PRO X SUPERLIGHT 2",
+    "category_slug": "mice",
+    "brand": "Logitech",
+    "price": "15990.00",
+    "old_price": "17990.00",
+    "stock_qty": 10,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 44000,
+      "weight_g": 60,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Культовая киберспортивная симметричная мышь весом 60 г на сенсоре HERO 2 (до 44 000 DPI и 8000 Гц беспроводного опроса), с гибридными оптико-механическими кликами Lightforce, зарядкой USB-C и автономностью до 95 часов."
+  },
+  {
+    "sku": "MOU-RZR-VIPV3P",
+    "name": "Мышь Razer Viper V3 Pro",
+    "category_slug": "mice",
+    "brand": "Razer",
+    "price": "16990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / USB-C",
+      "dpi": 35000,
+      "weight_g": 54,
+      "noise_level": "отчётливый клик"
+    },
+    "description": "Самая популярная мышь среди про-игроков CS2 и Valorant: идеальная симметричная форма весом 54 г с бархатистым покрытием, сенсор Focus Pro 35K Gen-2, крупные тефлоновые глайды и донгл 8000 Гц сразу в комплекте."
+  },
+  {
+    "sku": "MOU-ASUS-HARPEX",
+    "name": "Мышь ASUS ROG Harpe Ace Extreme",
+    "category_slug": "mice",
+    "brand": "ASUS",
+    "price": "24990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "dpi": 42000,
+      "weight_g": 47,
+      "noise_level": "стандартная"
+    },
+    "description": "Коллекционный флагман в корпусе из настоящего углеволокна (карбона) весом 47 г с сенсором AimPoint Pro 42K, стеклянными глайдами Corning Gorilla Glass, жёстким кейсом и адаптером Polling Rate Booster 8000 Гц."
+  }
+]

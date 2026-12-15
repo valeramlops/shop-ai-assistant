@@ -1,0 +1,74 @@
+[
+  {
+    "code": "WELCOME10",
+    "discount_type": "percent",
+    "discount_value": "10.00",
+    "min_order_amount": "5000.00",
+    "valid_until": "2027-12-31",
+    "is_active": true
+  },
+  {
+    "code": "TECH2000",
+    "discount_type": "fixed",
+    "discount_value": "2000.00",
+    "min_order_amount": "25000.00",
+    "valid_until": "2027-06-30",
+    "is_active": true
+  },
+  {
+    "code": "PRO5000",
+    "discount_type": "fixed",
+    "discount_value": "5000.00",
+    "min_order_amount": "80000.00",
+    "valid_until": "2027-06-30",
+    "is_active": true
+  },
+  {
+    "code": "WINTER15",
+    "discount_type": "percent",
+    "discount_value": "15.00",
+    "min_order_amount": "40000.00",
+    "valid_until": "2027-02-28",
+    "is_active": true
+  },
+  {
+    "code": "FREE500",
+    "discount_type": "fixed",
+    "discount_value": "500.00",
+    "min_order_amount": "0.00",
+    "valid_until": "2027-03-31",
+    "is_active": true
+  },
+  {
+    "code": "SUMMER2026",
+    "discount_type": "percent",
+    "discount_value": "12.00",
+    "min_order_amount": "10000.00",
+    "valid_until": "2026-08-31",
+    "is_active": true
+  },
+  {
+    "code": "BLACKFRIDAY26",
+    "discount_type": "percent",
+    "discount_value": "20.00",
+    "min_order_amount": "30000.00",
+    "valid_until": "2026-11-30",
+    "is_active": true
+  },
+  {
+    "code": "VIP25",
+    "discount_type": "percent",
+    "discount_value": "25.00",
+    "min_order_amount": "100000.00",
+    "valid_until": "2027-12-31",
+    "is_active": false
+  },
+  {
+    "code": "TEST1000",
+    "discount_type": "fixed",
+    "discount_value": "1000.00",
+    "min_order_amount": "3000.00",
+    "valid_until": "2027-12-31",
+    "is_active": false
+  }
+]

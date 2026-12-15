@@ -1,0 +1,402 @@
+[
+  {
+    "sku": "PSU-DPC-PK550D",
+    "name": "Блок питания DeepCool PK550D 550W",
+    "category_slug": "psus",
+    "brand": "DeepCool",
+    "price": "4990.00",
+    "old_price": null,
+    "stock_qty": 18,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 550,
+      "certification": "80+ Bronze",
+      "modular": "non"
+    },
+    "description": "Надёжный базовый блок питания на схемотехнике DC-DC с плоскими чёрными кабелями, сертификатом 80+ Bronze и 5-летней гарантией. Оптимален для офисных и бюджетных игровых ПК с видеокартами уровня RTX 3050, RX 6600 и RTX 4060."
+  },
+  {
+    "sku": "PSU-BQT-SP10-550",
+    "name": "Блок питания be quiet! System Power 10 550W",
+    "category_slug": "psus",
+    "brand": "be quiet!",
+    "price": "5490.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 550,
+      "certification": "80+ Bronze",
+      "modular": "non"
+    },
+    "description": "Тихий 550-ваттный блок питания с оптимизированным 120-мм вентилятором, стабилизацией DC-DC и полным набором электрических защит (OCP, OVP, UVP, SCP, OTP, OPP). Отличный выбор для бесшумных домашних сборок."
+  },
+  {
+    "sku": "PSU-DPC-PK650D",
+    "name": "Блок питания DeepCool PK650D 650W",
+    "category_slug": "psus",
+    "brand": "DeepCool",
+    "price": "5690.00",
+    "old_price": null,
+    "stock_qty": 20,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 650,
+      "certification": "80+ Bronze",
+      "modular": "non"
+    },
+    "description": "Один из самых популярных бюджетных блоков питания на 650 Вт с честной линией 12 В (648 Вт), двумя раздельными кабелями PCIe 6+2 pin и тихим 120-мм вентилятором. Спокойно питает сборки с RTX 5060 и RX 9060 XT."
+  },
+  {
+    "sku": "PSU-MSI-A650BN",
+    "name": "Блок питания MSI MAG A650BN 650W",
+    "category_slug": "psus",
+    "brand": "MSI",
+    "price": "5990.00",
+    "old_price": "6790.00",
+    "stock_qty": 17,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 650,
+      "certification": "80+ Bronze",
+      "modular": "non"
+    },
+    "description": "Компактный 140-мм блок питания 80+ Bronze со схемой DC-DC, активным PFC и малошумным вентилятором на подшипнике скольжения. Надёжный недорогой вариант для игровых систем среднего начального уровня."
+  },
+  {
+    "sku": "PSU-ADA-PYL650",
+    "name": "Блок питания ADATA XPG PYLON 650W",
+    "category_slug": "psus",
+    "brand": "ADATA",
+    "price": "6290.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 650,
+      "certification": "80+ Bronze",
+      "modular": "non"
+    },
+    "description": "Бронзовый блок питания с японским основным конденсатором 105 °C, вентилятором на гидродинамическом подшипнике FDB и сертификацией Cybenetics Silver по тишине. Рассчитан на круглосуточную стабильную работу."
+  },
+  {
+    "sku": "PSU-DPC-PL750D",
+    "name": "Блок питания DeepCool PL750D 750W ATX 3.0",
+    "category_slug": "psus",
+    "brand": "DeepCool",
+    "price": "6990.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Bronze",
+      "modular": "non"
+    },
+    "description": "Доступный блок питания стандарта ATX 3.0 с нативным кабелем 12VHPWR 450 Вт для современных видеокарт NVIDIA без переходников. Хороший компромисс для экономных игровых сборок с RTX 5060 Ti и RTX 5070."
+  },
+  {
+    "sku": "PSU-COR-CX750M",
+    "name": "Блок питания Corsair CX750M 750W",
+    "category_slug": "psus",
+    "brand": "Corsair",
+    "price": "8290.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Bronze",
+      "modular": "semi"
+    },
+    "description": "Полумодульный блок питания 750 Вт, где несъёмными оставлены только базовые кабели 24-pin и CPU, а линии видеокарты и накопителей подключаются по мере необходимости. Упрощает укладку проводов в компактных корпусах."
+  },
+  {
+    "sku": "PSU-SEA-G12GM-650",
+    "name": "Блок питания Seasonic G12 GM-650 650W",
+    "category_slug": "psus",
+    "brand": "Seasonic",
+    "price": "8490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 650,
+      "certification": "80+ Gold",
+      "modular": "semi"
+    },
+    "description": "Высокоэффективный полумодульный блок питания 80+ Gold от Seasonic с интеллектуальным управлением вентилятором S2FC и высоким КПД до 90%. Сочетает фирменную стабильность напряжений с аккуратным кабель-менеджментом."
+  },
+  {
+    "sku": "PSU-SEA-G12GM-750",
+    "name": "Блок питания Seasonic G12 GM-750 750W",
+    "category_slug": "psus",
+    "brand": "Seasonic",
+    "price": "9990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Gold",
+      "modular": "semi"
+    },
+    "description": "Старшая полумодульная версия G12 GM на 750 Вт с сертификатом 80+ Gold и плоскими отстёгивающимися кабелями для PCIe и SATA. Отличается малыми пульсациями на линии 12 В и строгим качеством сборки."
+  },
+  {
+    "sku": "PSU-DPC-PN750M",
+    "name": "Блок питания DeepCool PN750M 750W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "DeepCool",
+    "price": "9490.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Выгодный полностью модульный блок питания нового стандарта ATX 3.1 с безопасным кабелем 12V-2x6 (до 450 Вт), сертификацией 80+ Gold и 10-летней гарантией. Оптимальный выбор под RTX 5070 и RX 9070."
+  },
+  {
+    "sku": "PSU-MSI-A750GL",
+    "name": "Блок питания MSI MAG A750GL PCIE5 750W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "MSI",
+    "price": "10490.00",
+    "old_price": "11990.00",
+    "stock_qty": 14,
+    "warranty_months": 84,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Компактный (140 мм) полностью модульный блок 80+ Gold с двухцветным жёлто-чёрным разъёмом 12V-2x6, который визуально помогает убедиться в полном дощёлкивании штекера в видеокарту. Вентилятор FDB и 7 лет гарантии."
+  },
+  {
+    "sku": "PSU-COR-RM750E",
+    "name": "Блок питания Corsair RM750e 750W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "Corsair",
+    "price": "11490.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 84,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Малошумный полностью модульный блок питания ATX 3.1 с поддержкой режима Zero RPM (вентилятор полностью останавливается при малой нагрузке), сертификатом Cybenetics A- по уровню шума и гибкими тиснеными кабелями."
+  },
+  {
+    "sku": "PSU-BQT-PP12M-750",
+    "name": "Блок питания be quiet! Pure Power 12 M 750W ATX 3.0",
+    "category_slug": "psus",
+    "brand": "be quiet!",
+    "price": "12490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Исключительно тихий полностью модульный блок 80+ Gold с фирменным 120-мм вентилятором be quiet!, топологией LLC + SR + DC-DC, кабелем PCIe 5.0 600 Вт и десятилетней гарантией."
+  },
+  {
+    "sku": "PSU-ASUS-TUF-750G",
+    "name": "Блок питания ASUS TUF Gaming 750G 750W ATX 3.0",
+    "category_slug": "psus",
+    "brand": "ASUS",
+    "price": "13490.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 750,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Повышенная износостойкость серии TUF: защитное конформное покрытие платы от пыли и влаги, вентилятор Axial-tech на двойных шарикоподшипниках, конденсаторы военного класса и гибкие кабели в индивидуальной оплётке."
+  },
+  {
+    "sku": "PSU-DPC-PN850M",
+    "name": "Блок питания DeepCool PN850M 850W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "DeepCool",
+    "price": "10990.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Доступный 850-ваттный блок 80+ Gold стандарта ATX 3.1 с кабелем 12V-2x6 на 600 Вт и тремя отдельными кабелями PCIe 8-pin. Отличный вариант с запасом мощности под RTX 5070 Ti, RX 9070 XT и RTX 5080."
+  },
+  {
+    "sku": "PSU-MSI-A850GL",
+    "name": "Блок питания MSI MAG A850GL PCIE5 850W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "MSI",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 84,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Старшая версия популярной линейки A-GL на 850 Вт с фирменным жёлтым коннектором 12V-2x6 (600 Вт), компактным корпусом 140 мм и выдерживанием двойных пиковых скачков мощности видеокарты по спецификации ATX 3.1."
+  },
+  {
+    "sku": "PSU-ADA-CR2-850",
+    "name": "Блок питания ADATA XPG CORE REACTOR II 850W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "ADATA",
+    "price": "12490.00",
+    "old_price": "13990.00",
+    "stock_qty": 10,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Высококлассная платформа CWT с полностью японскими конденсаторами 105 °C, ультранизкими пульсациями напряжения, сертификатом Cybenetics Gold и 10-летней гарантией. Один из лидеров по соотношению цены и начинки в сегменте 850 Вт."
+  },
+  {
+    "sku": "PSU-BQT-PP12M-850",
+    "name": "Блок питания be quiet! Pure Power 12 M 850W ATX 3.0",
+    "category_slug": "psus",
+    "brand": "be quiet!",
+    "price": "13990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Бесшумный 850-ваттный блок с двумя независимыми 12-вольтовыми линиями, кабелем 12VHPWR 600 Вт и КПД до 93.2%. Оптимален для мощных и при этом максимально тихих игровых ПК с RTX 5070 Ti или RTX 5080."
+  },
+  {
+    "sku": "PSU-ASUS-TUF-850G",
+    "name": "Блок питания ASUS TUF Gaming 850G 850W ATX 3.0",
+    "category_slug": "psus",
+    "brand": "ASUS",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Надёжный модульный блок 850 Вт с влагозащитным лаком печатной платы, долговечным 135-мм вентилятором Axial-tech и кабелем PCIe 5.0 600 Вт. Рассчитан на 10 лет безотказной эксплуатации под игровой нагрузкой."
+  },
+  {
+    "sku": "PSU-COR-RM850X",
+    "name": "Блок питания Corsair RM850x 850W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "Corsair",
+    "price": "15990.00",
+    "old_price": "17490.00",
+    "stock_qty": 6,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Обновлённая эталонная серия RMx стандарта ATX 3.1 со 100% японскими конденсаторами, 140-мм магнитно-левитационным вентилятором с ручной регулировкой минимальных оборотов на задней панели и нативным 12V-2x6."
+  },
+  {
+    "sku": "PSU-COR-SF850",
+    "name": "Блок питания Corsair SF850 850W SFX ATX 3.1",
+    "category_slug": "psus",
+    "brand": "Corsair",
+    "price": "19990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 84,
+    "attributes": {
+      "wattage": 850,
+      "certification": "80+ Platinum",
+      "modular": "full"
+    },
+    "description": "Эталонный миниатюрный блок питания формата SFX с сертификатом 80+ Platinum, разъёмами Type-5 Micro-Fit и кабелем 12V-2x6 600 Вт для мощных Mini-ITX сборок с RTX 5070 Ti или RTX 5080. В комплекте переходная рамка SFX-to-ATX."
+  },
+  {
+    "sku": "PSU-MSI-A1000G",
+    "name": "Блок питания MSI MPG A1000G PCIE5 1000W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "MSI",
+    "price": "16990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 1000,
+      "certification": "80+ Gold",
+      "modular": "full"
+    },
+    "description": "Киловаттный полностью модульный блок питания ATX 3.1 со 100% японскими конденсаторами, аппаратной кнопкой полупассивного режима Zero Fan и кабелем 12V-2x6 600 Вт. Уверенный запас под RTX 5080 и RTX 5090."
+  },
+  {
+    "sku": "PSU-ASUS-STRIX-1000P",
+    "name": "Блок питания ASUS ROG Strix 1000W Platinum ATX 3.1",
+    "category_slug": "psus",
+    "brand": "ASUS",
+    "price": "23990.00",
+    "old_price": "26490.00",
+    "stock_qty": 4,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 1000,
+      "certification": "80+ Platinum",
+      "modular": "full"
+    },
+    "description": "Инновационный платиновый блок питания на нитрид-галлиевых транзисторах (GaN MOSFET) с запатентованной технологией GPU-First — интеллектуальным стабилизатором напряжения на кабеле видеокарты, улучшающим стабильность на 45%."
+  },
+  {
+    "sku": "PSU-BQT-DP13-1000",
+    "name": "Блок питания be quiet! Dark Power 13 1000W ATX 3.0",
+    "category_slug": "psus",
+    "brand": "be quiet!",
+    "price": "29990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 1000,
+      "certification": "80+ Titanium",
+      "modular": "full"
+    },
+    "description": "Флагманский титановый блок питания с КПД до 95.8%, безрамочным бесшумным вентилятором Silent Wings, переключателем Overclocking Key (4 линии 12 В или одна мощная линия) и 10-летней гарантией."
+  },
+  {
+    "sku": "PSU-SEA-VTX-1200P",
+    "name": "Блок питания Seasonic Vertex PX-1200 1200W ATX 3.1",
+    "category_slug": "psus",
+    "brand": "Seasonic",
+    "price": "32990.00",
+    "old_price": null,
+    "stock_qty": 3,
+    "warranty_months": 120,
+    "attributes": {
+      "wattage": 1200,
+      "certification": "80+ Platinum",
+      "modular": "full"
+    },
+    "description": "Топовый платиновый блок питания 1200 Вт ATX 3.1 от Seasonic, созданный для рабочих станций с RTX 5090 (575 Вт) и флагманскими процессорами Ryzen 9 / Core Ultra 9. Бесшумный гибридный режим, индивидуальная оплётка кабелей и 10 лет гарантии."
+  }
+]

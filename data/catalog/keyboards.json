@@ -1,0 +1,682 @@
+[
+  {
+    "sku": "KB-LOG-K120",
+    "name": "Клавиатура Logitech K120",
+    "category_slug": "keyboards",
+    "brand": "Logitech",
+    "price": "1290.00",
+    "old_price": null,
+    "stock_qty": 32,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "мембранные тихие",
+      "layout": "полноразмерная 100%",
+      "backlight": "нет"
+    },
+    "description": "Неубиваемая базовая офисная клавиатура с влагозащищённым корпусом, тихим ходом клавиш и полноразмерным цифровым блоком. Проверенная рабочая лошадка для дома, офиса и учебных аудиторий."
+  },
+  {
+    "sku": "KB-LOG-PEB380S",
+    "name": "Клавиатура Logitech Pebble Keys 2 K380s",
+    "category_slug": "keyboards",
+    "brand": "Logitech",
+    "price": "3990.00",
+    "old_price": null,
+    "stock_qty": 19,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Bluetooth",
+      "switch_type": "ножничные тихие",
+      "layout": "компактная 75%",
+      "backlight": "нет"
+    },
+    "description": "Тонкая бесшумная беспроводная клавиатура с круглыми клавишами и мгновенным переключением Easy-Switch между 3 устройствами (ПК, ноутбук, планшет). Работает до 36 месяцев от двух батареек AAA."
+  },
+  {
+    "sku": "KB-COR-K55CORE",
+    "name": "Клавиатура Corsair K55 Core RGB",
+    "category_slug": "keyboards",
+    "brand": "Corsair",
+    "price": "4490.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "мембранные тихие",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB 10 зон"
+    },
+    "description": "Доступная тихая игровая клавиатура с защитой от пролития до 300 мл жидкости, выделенными мультимедийными клавишами и 10-зонной RGB-подсветкой iCUE. Подойдёт для ночных игр, когда не нужна громкая механика."
+  },
+  {
+    "sku": "KB-RZR-ORNV3X",
+    "name": "Клавиатура Razer Ornata V3 X",
+    "category_slug": "keyboards",
+    "brand": "Razer",
+    "price": "4790.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "мембранные низкопрофильные",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB"
+    },
+    "description": "Низкопрофильная игровая клавиатура со съёмной эргономичной подставкой под запястья, износостойким UV-покрытием кейкапов и мягким бесшумным нажатием. Отличный вариант для перехода с ноутбучной клавиатуры."
+  },
+  {
+    "sku": "KB-ASUS-TUFK1",
+    "name": "Клавиатура ASUS TUF Gaming K1",
+    "category_slug": "keyboards",
+    "brand": "ASUS",
+    "price": "4990.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "мембранные тактильные",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB 5 зон"
+    },
+    "description": "Прочная клавиатура с влагозащитой до 300 мл, удобным выделенным колесом регулировки громкости, боковой подсветкой Aura Sync и съёмной подставкой для рук."
+  },
+  {
+    "sku": "KB-HYP-ALLOYC",
+    "name": "Клавиатура HyperX Alloy Core RGB",
+    "category_slug": "keyboards",
+    "brand": "HyperX",
+    "price": "5290.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "мембранные тихие",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB"
+    },
+    "description": "Тихая мембранная клавиатура с усиленной пластиковой рамой, фирменной световой полосой в верхней части, защитой от брызг и функцией блокировки клавиши Windows для комфортного гейминга."
+  },
+  {
+    "sku": "KB-STS-APX3TKL",
+    "name": "Клавиатура SteelSeries Apex 3 TKL",
+    "category_slug": "keyboards",
+    "brand": "SteelSeries",
+    "price": "5490.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "мембранные Whisper Quiet",
+      "layout": "TKL 80%",
+      "backlight": "RGB 8 зон"
+    },
+    "description": "Компактная игровая TKL-клавиатура с влагозащитой IP32, фирменным металлическим роликом громкости и сверхтихими переключателями с ресурсом свыше 20 млн нажатий. Оставляет больше места на столе для мыши."
+  },
+  {
+    "sku": "KB-KCH-C3PRO",
+    "name": "Клавиатура Keychron C3 Pro",
+    "category_slug": "keyboards",
+    "brand": "Keychron",
+    "price": "5990.00",
+    "old_price": null,
+    "stock_qty": 18,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "механические линейные красные",
+      "layout": "TKL 80%",
+      "backlight": "красная"
+    },
+    "description": "Одна из самых доступных механических клавиатур с конструкцией Gasket Mount, шумоизоляционной пеной и полной открытой прошивкой QMK/VIA для переназначения любых клавиш и макросов. Переключатель раскладки Windows / macOS."
+  },
+  {
+    "sku": "KB-LOG-G413TKL",
+    "name": "Клавиатура Logitech G413 TKL SE",
+    "category_slug": "keyboards",
+    "brand": "Logitech",
+    "price": "6990.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "механические тактильные коричневые",
+      "layout": "TKL 80%",
+      "backlight": "белая"
+    },
+    "description": "Строгая механическая клавиатура в корпусе со шлифованной алюминиевой верхней пластиной, износостойкими PBT-кейкапами и строгой белой подсветкой. Подходит как для игр, так и для набора больших объёмов текста."
+  },
+  {
+    "sku": "KB-COR-K70CORE",
+    "name": "Клавиатура Corsair K70 Core RGB",
+    "category_slug": "keyboards",
+    "brand": "Corsair",
+    "price": "8990.00",
+    "old_price": "10490.00",
+    "stock_qty": 12,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "механические линейные Corsair MLX Red",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB"
+    },
+    "description": "Полноразмерная игровая механика с завода смазанными линейными свитчами MLX Red, двумя слоями акустической шумоизоляции и многофункциональным поворотным энкодером в правом верхнем углу."
+  },
+  {
+    "sku": "KB-HYP-ORIGC",
+    "name": "Клавиатура HyperX Alloy Origins Core",
+    "category_slug": "keyboards",
+    "brand": "HyperX",
+    "price": "9490.00",
+    "old_price": "10990.00",
+    "stock_qty": 11,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "механические линейные HyperX Red",
+      "layout": "TKL 80%",
+      "backlight": "RGB"
+    },
+    "description": "Прочная турнирная механика в цельнофрезерованном корпусе из авиационного алюминия со съёмным кабелем USB-C и яркими светодиодами открытого типа. Ресурс фирменных переключателей HyperX Red — 80 млн нажатий."
+  },
+  {
+    "sku": "KB-AKK-5075B",
+    "name": "Клавиатура Akko 5075B Plus Black & Silver",
+    "category_slug": "keyboards",
+    "brand": "Akko",
+    "price": "9990.00",
+    "old_price": "11490.00",
+    "stock_qty": 13,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные Akko V3 Cream Yellow",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Популярная беспроводная кастом-ориентированная механика 75% с креплением Gasket Mount, горячей заменой свитчей Hot-Swap, кремовым глубоким звучанием, PBT-кейкапами и поворотной ручкой громкости."
+  },
+  {
+    "sku": "KB-AKK-3098B",
+    "name": "Клавиатура Akko 3098B Multi-Modes",
+    "category_slug": "keyboards",
+    "brand": "Akko",
+    "price": "10490.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические тактильные Akko V3 Lavender Purple",
+      "layout": "компактная 96%",
+      "backlight": "RGB"
+    },
+    "description": "Компактная раскладка 96% (98 клавиш), сохраняющая полноценный цифровой блок Numpad при габаритах обычной TKL. Оснащена Hot-Swap, двойными PBT-колпачками профиля ASA и аккумулятором 3000 мА·ч."
+  },
+  {
+    "sku": "KB-RZR-BWV4X",
+    "name": "Клавиатура Razer BlackWidow V4 X",
+    "category_slug": "keyboards",
+    "brand": "Razer",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-A",
+      "switch_type": "механические линейные тихие Razer Yellow",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB"
+    },
+    "description": "Игровая полноразмерная механика с 6 выделенными макроклавишами слева, металлическим роликом мультимедиа, шумопоглощающей пеной внутри корпуса и тихими линейными свитчами Razer Yellow Gen-3 с силиконовыми демпферами."
+  },
+  {
+    "sku": "KB-LOG-MXKEYS",
+    "name": "Клавиатура Logitech MX Keys S",
+    "category_slug": "keyboards",
+    "brand": "Logitech",
+    "price": "11990.00",
+    "old_price": "13490.00",
+    "stock_qty": 15,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Logi Bolt / Bluetooth",
+      "switch_type": "ножничные тихие Perfect Stroke",
+      "layout": "полноразмерная 100%",
+      "backlight": "белая адаптивная"
+    },
+    "description": "Эталонная тихая офисная клавиатура для программистов, редакторов и аналитиков со сферическими углублениями клавиш и датчиком приближения рук, автоматически включающим белую подсветку. Поддержка 3 устройств и Smart Actions."
+  },
+  {
+    "sku": "KB-APL-MAGIC-TID",
+    "name": "Клавиатура Apple Magic Keyboard с Touch ID",
+    "category_slug": "keyboards",
+    "brand": "Apple",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Bluetooth / USB-C",
+      "switch_type": "ножничные тихие",
+      "layout": "компактная 75%",
+      "backlight": "нет"
+    },
+    "description": "Оригинальная ультратонкая алюминиевая клавиатура Apple со встроенным сканером отпечатка Touch ID для мгновенной разблокировки Mac на чипах Apple Silicon (M1/M2/M3/M4) и подтверждения паролей. До месяца работы от одного заряда."
+  },
+  {
+    "sku": "KB-KCH-V1MAX",
+    "name": "Клавиатура Keychron V1 Max",
+    "category_slug": "keyboards",
+    "brand": "Keychron",
+    "price": "11490.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические тактильные Gateron Jupiter Banana",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Беспроводная кастомная механика 75% с частотой опроса 1000 Гц по радиоканалу 2.4 ГГц, конструкцией Gasket Mount, Hot-Swap, прошивкой QMK/VIA, поворотным колесом и двойными сменными кейкапами для macOS и Windows."
+  },
+  {
+    "sku": "KB-KCH-K2MAX",
+    "name": "Клавиатура Keychron K2 Max",
+    "category_slug": "keyboards",
+    "brand": "Keychron",
+    "price": "12490.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные Keychron Super Red",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Обновлённая классическая компактная модель K2 с добавлением игрового радиоканала 2.4 ГГц (1000 Гц), многослойной акустической пены IXPE/PET/EPDM и открытой веб-настройкой Keychron Launcher (QMK)."
+  },
+  {
+    "sku": "KB-STS-APX9MINI",
+    "name": "Клавиатура SteelSeries Apex 9 Mini",
+    "category_slug": "keyboards",
+    "brand": "SteelSeries",
+    "price": "12990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "оптические линейные OptiPoint",
+      "layout": "компактная 60%",
+      "backlight": "RGB"
+    },
+    "description": "Сверхкомпактная 60-процентная киберспортивная клавиатура с оптическими свитчами OptiPoint (переключение точки срабатывания 1.0 мм / 1.5 мм), горячей заменой и прочными PBT-кейкапами двойного литья."
+  },
+  {
+    "sku": "KB-LOG-MXMECHM",
+    "name": "Клавиатура Logitech MX Mechanical Mini",
+    "category_slug": "keyboards",
+    "brand": "Logitech",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная Logi Bolt / Bluetooth",
+      "switch_type": "механические низкопрофильные тактильные тихие",
+      "layout": "компактная 75%",
+      "backlight": "белая адаптивная"
+    },
+    "description": "Компактная низкопрофильная рабочая механика в алюминиевом корпусе с тихими тактильными переключателями Tactile Quiet, умной белой подсветкой и поддержкой 3 устройств. Баланс механического отклика и офисной тишины."
+  },
+  {
+    "sku": "KB-KCH-K3MAX",
+    "name": "Клавиатура Keychron K3 Max Low-Profile",
+    "category_slug": "keyboards",
+    "brand": "Keychron",
+    "price": "13490.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические низкопрофильные Gateron Brown",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Сверхтонкая беспроводная механика с радиоканалом 2.4 ГГц (1000 Гц), прошивкой QMK/VIA, тихой пеной IXPE и низкопрофильными PBT-колпачками. Удобно носить в рюкзаке вместе с 14-дюймовым ноутбуком."
+  },
+  {
+    "sku": "KB-AKK-M1WV3",
+    "name": "Клавиатура Akko MonsGeek M1W V3 VIA",
+    "category_slug": "keyboards",
+    "brand": "Akko",
+    "price": "13990.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные Akko Piano Pro",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Увесистая (1.75 кг) беспроводная механика в фрезерованном CNC-алюминиевом корпусе с аккумулятором 6000 мА·ч, горячей заменой Hot-Swap, Gasket Mount и открытой поддержкой VIA. Эталонный вход в мир кастомных клавиатур."
+  },
+  {
+    "sku": "KB-NPH-AIR75V2",
+    "name": "Клавиатура NuPhy Air75 V2",
+    "category_slug": "keyboards",
+    "brand": "NuPhy",
+    "price": "14990.00",
+    "old_price": "16990.00",
+    "stock_qty": 9,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические низкопрофильные тактильные Wisteria",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Культовая ультратонкая механика для разработчиков и владельцев MacBook — фирменные ножки AirFeet позволяют ставить её прямо поверх встроенной клавиатуры ноутбука. Поддержка QMK/VIA, 1000 Гц по 2.4 ГГц и батарея 4000 мА·ч."
+  },
+  {
+    "sku": "KB-AKK-MOD007HE",
+    "name": "Клавиатура Akko MOD 007B HE PC Santorini",
+    "category_slug": "keyboards",
+    "brand": "Akko",
+    "price": "15490.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "магнитные Hall Effect Akko Cream Yellow",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Редкое сочетание беспроводной работы (2.4 ГГц / Bluetooth) и магнитных переключателей с эффектом Холла: настраиваемая точка срабатывания от 0.1 до 4.0 мм, Rapid Trigger, динамические нажатия и приятный мягкий звук поликарбонатного корпуса."
+  },
+  {
+    "sku": "KB-NPH-HALO75V2",
+    "name": "Клавиатура NuPhy Halo75 V2",
+    "category_slug": "keyboards",
+    "brand": "NuPhy",
+    "price": "15990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные NuPhy Mint",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Полнопрофильная дизайнерская механика 75% с 6 слоями звукопоглощения, фирменным тихим пробелом GhostBar, круговой подсветкой Halo по периметру корпуса и поддержкой QMK/VIA."
+  },
+  {
+    "sku": "KB-HYP-RISE75",
+    "name": "Клавиатура HyperX Alloy Rise 75",
+    "category_slug": "keyboards",
+    "brand": "HyperX",
+    "price": "16490.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "механические линейные HyperX Red",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Быстрая игровая механика с частотой опроса 8000 Гц, креплением Gasket Mount, горячей заменой Hot-Swap, съёмными магнитными верхними панелями и встроенным датчиком освещённости для автояркости подсветки."
+  },
+  {
+    "sku": "KB-ASUS-FALRX",
+    "name": "Клавиатура ASUS ROG Falchion RX Low Profile",
+    "category_slug": "keyboards",
+    "brand": "ASUS",
+    "price": "16990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "оптические низкопрофильные ROG RX Red",
+      "layout": "компактная 65%",
+      "backlight": "RGB"
+    },
+    "description": "Сверхтонкая (26.5 мм) беспроводная 65% клавиатура с безлюфтовыми оптическими переключателями ROG RX, сенсорной панелью громкости на торце, жёсткой защитной крышкой-чехлом и переключателем macOS."
+  },
+  {
+    "sku": "KB-ASUS-SCOPE96",
+    "name": "Клавиатура ASUS ROG Strix Scope II 96 Wireless",
+    "category_slug": "keyboards",
+    "brand": "ASUS",
+    "price": "17990.00",
+    "old_price": "19990.00",
+    "stock_qty": 8,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные ROG NX Snow",
+      "layout": "компактная 96%",
+      "backlight": "RGB"
+    },
+    "description": "Универсальная беспроводная 96% механика с цифровым блоком, смазанными с завода линейными переключателями ROG NX Snow, Hot-Swap, силиконовой шумоизоляцией и автономностью до 1500 часов без подсветки."
+  },
+  {
+    "sku": "KB-COR-K70PTKL",
+    "name": "Клавиатура Corsair K70 PRO TKL",
+    "category_slug": "keyboards",
+    "brand": "Corsair",
+    "price": "17990.00",
+    "old_price": "19990.00",
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "магнитные Hall Effect Corsair MGX Hyperdrive",
+      "layout": "TKL 80%",
+      "backlight": "RGB"
+    },
+    "description": "Киберспортивная магнитная TKL-клавиатура с частотой опроса 8000 Гц (AXON), регулировкой срабатывания от 0.1 мм, функцией Rapid Trigger, режимом FlashTap и физическим переключателем Game Mode."
+  },
+  {
+    "sku": "KB-ASUS-FALHFX",
+    "name": "Клавиатура ASUS ROG Falchion Ace HFX",
+    "category_slug": "keyboards",
+    "brand": "ASUS",
+    "price": "18490.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "магнитные Hall Effect ROG HFX",
+      "layout": "компактная 65%",
+      "backlight": "RGB"
+    },
+    "description": "Компактная 65% турнирная клавиатура на магнитных переключателях ROG HFX с опросом 8000 Гц, 5-слойным демпфированием звука, двумя портами USB-C для мгновенного переключения между ПК и аппаратным тумблером Rapid Trigger."
+  },
+  {
+    "sku": "KB-RZR-BWV475",
+    "name": "Клавиатура Razer BlackWidow V4 75%",
+    "category_slug": "keyboards",
+    "brand": "Razer",
+    "price": "18990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "механические тактильные Razer Orange Gen-3",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Кастомная игровая механика 75% от Razer с пластиной FR4 на прокладках Gasket, горячей заменой 3/5-pin переключателей, вкручиваемыми смазанными стабилизаторами, опросом 8000 Гц и мягкой магнитной подставкой под запястья."
+  },
+  {
+    "sku": "KB-LOG-GPXTR",
+    "name": "Клавиатура Logitech G PRO X TKL RAPID",
+    "category_slug": "keyboards",
+    "brand": "Logitech",
+    "price": "19990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "магнитные Hall Effect Logitech",
+      "layout": "TKL 80%",
+      "backlight": "RGB"
+    },
+    "description": "Первая магнитная киберспортивная TKL-клавиатура Logitech G с аналоговыми переключателями 0.1–4.0 мм, Rapid Trigger, Key Priority и возможностью настраивать точку срабатывания прямо на клавиатуре без установки софта."
+  },
+  {
+    "sku": "KB-RZR-DSV2P",
+    "name": "Клавиатура Razer DeathStalker V2 Pro",
+    "category_slug": "keyboards",
+    "brand": "Razer",
+    "price": "21990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "оптические низкопрофильные Razer Linear Red",
+      "layout": "полноразмерная 100%",
+      "backlight": "RGB"
+    },
+    "description": "Флагманская полноразмерная низкопрофильная беспроводная клавиатура с мгновенными линейными оптическими свитчами, алюминиевой верхней панелью, роликом громкости и подключением HyperSpeed 2.4 ГГц + 3 канала Bluetooth."
+  },
+  {
+    "sku": "KB-KCH-Q1MAX",
+    "name": "Клавиатура Keychron Q1 Max",
+    "category_slug": "keyboards",
+    "brand": "Keychron",
+    "price": "22990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные Gateron Jupiter Red",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Премиальная полностью металлическая CNC-клавиатура весом 1.72 кг с двойным Gasket Mount, поликарбонатным плейтом, многослойной акустической пеной, прошивкой QMK/VIA и стабильным игровым радиоканалом 2.4 ГГц."
+  },
+  {
+    "sku": "KB-WOO-60HEP",
+    "name": "Клавиатура Wooting 60HE+",
+    "category_slug": "keyboards",
+    "brand": "Wooting",
+    "price": "22990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "магнитные Hall Effect Lekker L60 V2",
+      "layout": "компактная 60%",
+      "backlight": "RGB"
+    },
+    "description": "Эталонная 60% магнитная клавиатура для CS2, Valorant и osu! с лучшей в индустрии веб-утилитой Wootility (без фонового ПО), истинным Rapid Trigger от 0.1 мм, режимом Tachyon и совместимостью с кастомными корпусами GH60."
+  },
+  {
+    "sku": "KB-RZR-HUNTV3P",
+    "name": "Клавиатура Razer Huntsman V3 Pro TKL",
+    "category_slug": "keyboards",
+    "brand": "Razer",
+    "price": "23990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "оптические аналоговые Razer Gen-2",
+      "layout": "TKL 80%",
+      "backlight": "RGB"
+    },
+    "description": "Профессиональная турнирная TKL-клавиатура с аналоговыми оптическими переключателями 0.1–4.0 мм, режимами Rapid Trigger и Snap Tap, наглядным светодиодным индикатором чувствительности и магнитной подставкой из экокожи."
+  },
+  {
+    "sku": "KB-KCH-Q5MAX",
+    "name": "Клавиатура Keychron Q5 Max",
+    "category_slug": "keyboards",
+    "brand": "Keychron",
+    "price": "24990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 12,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические тактильные Gateron Jupiter Brown",
+      "layout": "компактная 96%",
+      "backlight": "RGB"
+    },
+    "description": "Монументальная 2-килограммовая беспроводная CNC-алюминиевая клавиатура формата 96% с полноценным цифровым блоком Numpad, двойным Gasket Mount и QMK/VIA. Создана для разработчиков, инженеров и финансистов, ценящих премиальную тактильность."
+  },
+  {
+    "sku": "KB-STS-APXPT3",
+    "name": "Клавиатура SteelSeries Apex Pro TKL Gen 3",
+    "category_slug": "keyboards",
+    "brand": "SteelSeries",
+    "price": "24990.00",
+    "old_price": "27990.00",
+    "stock_qty": 4,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "магнитные Hall Effect OmniPoint 3.0",
+      "layout": "TKL 80%",
+      "backlight": "RGB"
+    },
+    "description": "Третье поколение культовой магнитной TKL-клавиатуры с обновлёнными свитчами OmniPoint 3.0, заводской смазкой, многослойной шумоизоляцией, умным режимом защиты от случайных нажатий соседних клавиш Protection Mode и OLED-экраном."
+  },
+  {
+    "sku": "KB-WOO-80HE",
+    "name": "Клавиатура Wooting 80HE",
+    "category_slug": "keyboards",
+    "brand": "Wooting",
+    "price": "26990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "проводная USB-C",
+      "switch_type": "магнитные Hall Effect Lekker L60 V2",
+      "layout": "TKL 80%",
+      "backlight": "RGB"
+    },
+    "description": "Новейший флагман Wooting 80% со стрелками и F-рядом, реальной частотой опроса 8000 Гц (задержка 0.125 мс), мягким креплением Gasket Mount, вкручиваемыми стабилизаторами и настраиваемой LED-полосой статуса."
+  },
+  {
+    "sku": "KB-ASUS-AZOTH",
+    "name": "Клавиатура ASUS ROG Azoth",
+    "category_slug": "keyboards",
+    "brand": "ASUS",
+    "price": "27990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 24,
+    "attributes": {
+      "connection": "беспроводная 2.4 ГГц / Bluetooth / USB-C",
+      "switch_type": "механические линейные ROG NX Snow",
+      "layout": "компактная 75%",
+      "backlight": "RGB"
+    },
+    "description": "Флагманская беспроводная кастом-клавиатура с 2-дюймовым OLED-дисплеем и 3-позиционным джойстиком, силиконовым Gasket Mount, металлической крышкой и полным набором для ручной смазки свитчей Krytox прямо в коробке."
+  }
+]

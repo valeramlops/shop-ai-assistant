@@ -1,0 +1,82 @@
+[
+  {
+    "zone": "moscow",
+    "method": "pickup",
+    "cost": "0.00",
+    "free_from_amount": null,
+    "days_min": 0,
+    "days_max": 1
+  },
+  {
+    "zone": "moscow",
+    "method": "courier",
+    "cost": "390.00",
+    "free_from_amount": "15000.00",
+    "days_min": 1,
+    "days_max": 2
+  },
+  {
+    "zone": "moscow",
+    "method": "express",
+    "cost": "990.00",
+    "free_from_amount": null,
+    "days_min": 0,
+    "days_max": 1
+  },
+  {
+    "zone": "spb",
+    "method": "pickup",
+    "cost": "0.00",
+    "free_from_amount": null,
+    "days_min": 1,
+    "days_max": 2
+  },
+  {
+    "zone": "spb",
+    "method": "courier",
+    "cost": "490.00",
+    "free_from_amount": "20000.00",
+    "days_min": 1,
+    "days_max": 3
+  },
+  {
+    "zone": "spb",
+    "method": "express",
+    "cost": "1190.00",
+    "free_from_amount": null,
+    "days_min": 1,
+    "days_max": 1
+  },
+  {
+    "zone": "regions_west",
+    "method": "pickup_point",
+    "cost": "350.00",
+    "free_from_amount": "25000.00",
+    "days_min": 2,
+    "days_max": 5
+  },
+  {
+    "zone": "regions_west",
+    "method": "courier",
+    "cost": "690.00",
+    "free_from_amount": "35000.00",
+    "days_min": 3,
+    "days_max": 6
+  },
+  {
+    "zone": "regions_east",
+    "method": "pickup_point",
+    "cost": "590.00",
+    "free_from_amount": "40000.00",
+    "days_min": 4,
+    "days_max": 8
+  },
+  {
+    "zone": "regions_east",
+    "method": "courier",
+    "cost": "990.00",
+    "free_from_amount": "50000.00",
+    "days_min": 5,
+    "days_max": 10
+  }
+]

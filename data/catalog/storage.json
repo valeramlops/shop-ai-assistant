@@ -1,0 +1,597 @@
+[
+  {
+    "sku": "SSD-ADA-LEG800-500",
+    "name": "SSD-накопитель ADATA Legend 800 500 ГБ",
+    "category_slug": "storage",
+    "brand": "ADATA",
+    "price": "3690.00",
+    "old_price": null,
+    "stock_qty": 18,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 500,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 3500
+    },
+    "description": "Бюджетный накопитель M.2 2280 с интерфейсом PCIe 4.0 и комплектным тонким алюминиевым радиатором. Подходит для установки операционной системы и офисных программ в недорогие домашние компьютеры и ноутбуки."
+  },
+  {
+    "sku": "SSD-KNG-NV3-500",
+    "name": "SSD-накопитель Kingston NV3 500 ГБ",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "3990.00",
+    "old_price": null,
+    "stock_qty": 22,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 500,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5000
+    },
+    "description": "Быстрый односторонний NVMe SSD начального уровня со скоростью чтения до 5000 МБ/с и низким энергопотреблением. Хорошо подходит для ультрабуков, мини-ПК и системного диска в бюджетной сборке."
+  },
+  {
+    "sku": "SSD-KNG-NV3-1T",
+    "name": "SSD-накопитель Kingston NV3 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "6290.00",
+    "old_price": "6990.00",
+    "stock_qty": 24,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 6000
+    },
+    "description": "Популярный недорогой NVMe-накопитель на 1 ТБ со скоростью чтения до 6000 МБ/с для игр, системы и повседневных файлов. Холодный односторонний контроллер не требует массивного охлаждения и легко становится в ноутбуки."
+  },
+  {
+    "sku": "SSD-WD-SN580-1T",
+    "name": "SSD-накопитель WD Blue SN580 1 ТБ",
+    "category_slug": "storage",
+    "brand": "WD",
+    "price": "6490.00",
+    "old_price": null,
+    "stock_qty": 20,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 4150
+    },
+    "description": "Надёжный терабайтный NVMe SSD на качественной памяти TLC с ресурсом записи 600 TBW, 5-летней гарантией и технологией nCache 4.0. Выделяется стабильной скоростью при копировании больших объёмов данных и низким нагревом."
+  },
+  {
+    "sku": "SSD-TMG-MP44L-1T",
+    "name": "SSD-накопитель TeamGroup MP44L 1 ТБ",
+    "category_slug": "storage",
+    "brand": "TeamGroup",
+    "price": "6590.00",
+    "old_price": null,
+    "stock_qty": 16,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5000
+    },
+    "description": "Сбалансированный накопитель с тонкой графеновой наклейкой-теплоотводом, поддержкой SLC-кэширования и ресурсом 600 TBW. Практичный выбор для среднего игрового ПК и второго слота M.2 в ноутбуке."
+  },
+  {
+    "sku": "SSD-CRU-P3P-1T",
+    "name": "SSD-накопитель Crucial P3 Plus 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Crucial",
+    "price": "6690.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5000
+    },
+    "description": "Доступный PCIe 4.0 SSD от Micron с пятилетней гарантией и обратной совместимостью со слотами PCIe 3.0. Хорош в роли вместительного игрового диска для Steam-библиотеки и повседневного хранения."
+  },
+  {
+    "sku": "SSD-PAT-VP4300L-1T",
+    "name": "SSD-накопитель Patriot Viper VP4300 Lite 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Patriot",
+    "price": "7490.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7400
+    },
+    "description": "Сверхбыстрый DRAM-less накопитель на пределе интерфейса PCIe 4.0 (до 7400 МБ/с) с тонким графеновым радиатором, совместимый с PlayStation 5 и игровыми ноутбуками. Высокий ресурс записи 800 TBW."
+  },
+  {
+    "sku": "SSD-WD-SN770-1T",
+    "name": "SSD-накопитель WD Black SN770 1 ТБ",
+    "category_slug": "storage",
+    "brand": "WD",
+    "price": "7790.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 5150
+    },
+    "description": "Игровой NVMe SSD на фирменном контроллере SanDisk с отличной производительностью случайного чтения и режимом Gaming Mode в утилите Dashboard. Обеспечивает быстрые загрузки уровней при скромном тепловыделении."
+  },
+  {
+    "sku": "SSD-ADA-S70B-1T",
+    "name": "SSD-накопитель ADATA XPG GAMMIX S70 Blade 1 ТБ",
+    "category_slug": "storage",
+    "brand": "ADATA",
+    "price": "8490.00",
+    "old_price": null,
+    "stock_qty": 12,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7400
+    },
+    "description": "Высокоскоростной SSD с полноценным буфером DRAM, скоростью до 7400 МБ/с и съёмным тонким алюминиевым радиатором для PS5, ПК и ноутбуков. Ресурс 740 TBW и аппаратное шифрование AES-256."
+  },
+  {
+    "sku": "SSD-SAM-990EP-1T",
+    "name": "SSD-накопитель Samsung 990 EVO Plus 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "8990.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7150
+    },
+    "description": "Обновлённый сверхэкономичный накопитель Samsung на 5-нм контроллере с поддержкой PCIe 4.0 x4 / PCIe 5.0 x2 и скоростью чтения 7150 МБ/с. Практически не греется даже без радиатора, идеален для ноутбуков и тихих систем."
+  },
+  {
+    "sku": "SSD-KNG-KC3000-1T",
+    "name": "SSD-накопитель Kingston KC3000 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "9490.00",
+    "old_price": "10490.00",
+    "stock_qty": 17,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7000
+    },
+    "description": "Проверенный флагман PCIe 4.0 на контроллере Phison E18 с DRAM-кэшем и высоким ресурсом 800 TBW. Стабильная скорость при записи больших видеофайлов 4K, 3D-сцен и работе с базами данных."
+  },
+  {
+    "sku": "SSD-CRU-T500-1T",
+    "name": "SSD-накопитель Crucial T500 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Crucial",
+    "price": "9790.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7300
+    },
+    "description": "Высококлассный PCIe 4.0 SSD с DRAM-буфером, 232-слойной памятью Micron TLC и поддержкой DirectStorage. Один из самых быстрых и при этом холодных односторонних дисков в своём классе."
+  },
+  {
+    "sku": "SSD-WD-SN850X-1T",
+    "name": "SSD-накопитель WD Black SN850X 1 ТБ",
+    "category_slug": "storage",
+    "brand": "WD",
+    "price": "10490.00",
+    "old_price": null,
+    "stock_qty": 9,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7300
+    },
+    "description": "Топовый игровой NVMe SSD с выделенным DRAM-буфером, предиктивной загрузкой игровых ассетов и минимальными задержками доступа. Полностью соответствует требованиям скорости для PlayStation 5."
+  },
+  {
+    "sku": "SSD-SAM-990PRO-1T",
+    "name": "SSD-накопитель Samsung 990 PRO 1 ТБ",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "10990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 1000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7450
+    },
+    "description": "Эталонный накопитель PCIe 4.0 с фирменным контроллером Pascal, 1 ГБ LPDDR4 DRAM-кэша и рекордными IOPS случайного чтения. Оптимальный выбор под систему, разработку, 4K-монтаж и тяжёлые игры."
+  },
+  {
+    "sku": "SSD-TMG-MP44-2T",
+    "name": "SSD-накопитель TeamGroup MP44 2 ТБ",
+    "category_slug": "storage",
+    "brand": "TeamGroup",
+    "price": "14490.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7400
+    },
+    "description": "Выгодный двухтерабайтный PCIe 4.0 накопитель со скоростью до 7400 МБ/с, внушительным ресурсом 2500 TBW и ультратонкой графеновой пластиной охлаждения. Отличная альтернатива более дорогим моделям с DRAM."
+  },
+  {
+    "sku": "SSD-MSI-M480P-2T",
+    "name": "SSD-накопитель MSI Spatium M480 Pro 2 ТБ",
+    "category_slug": "storage",
+    "brand": "MSI",
+    "price": "15990.00",
+    "old_price": "17990.00",
+    "stock_qty": 8,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7400
+    },
+    "description": "Быстрый двухтерабайтный SSD на платформе Phison E18 с полноценным 2 ГБ DRAM-буфером и ресурсом 1400 TBW. Подходит под штатные радиаторы материнских плат B650/B850/Z790/Z890 и для монтажа видео."
+  },
+  {
+    "sku": "SSD-KNG-KC3000-2T",
+    "name": "SSD-накопитель Kingston KC3000 2 ТБ",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "16490.00",
+    "old_price": null,
+    "stock_qty": 10,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7000
+    },
+    "description": "Двухтерабайтная версия бестселлера KC3000 с DRAM-кэшем, графеново-алюминиевым теплораспределителем и ресурсом 1600 TBW. Универсальный быстрый диск для современных игр объёмом 100+ ГБ и рабочих проектов."
+  },
+  {
+    "sku": "SSD-KNG-REN-2T",
+    "name": "SSD-накопитель Kingston FURY Renegade 2 ТБ",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "17490.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7300
+    },
+    "description": "Усиленный собрат KC3000 с повышенной скоростью чтения 7300 МБ/с и увеличенным ресурсом перезаписи до 2000 TBW. Рассчитан на интенсивную рабочую нагрузку, частый рендеринг и игровые станции."
+  },
+  {
+    "sku": "SSD-WD-SN850X-2T",
+    "name": "SSD-накопитель WD Black SN850X 2 ТБ",
+    "category_slug": "storage",
+    "brand": "WD",
+    "price": "17990.00",
+    "old_price": null,
+    "stock_qty": 7,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7300
+    },
+    "description": "Флагманский игровой NVMe-накопитель объёмом 2 ТБ с высоким устойчивым темпом записи, адаптивным термоконтролем и буфером DRAM. Сохраняет высокую скорость даже при заполнении диска на 80%."
+  },
+  {
+    "sku": "SSD-SAM-990PRO-2T",
+    "name": "SSD-накопитель Samsung 990 PRO 2 ТБ",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "18990.00",
+    "old_price": "20990.00",
+    "stock_qty": 9,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7450
+    },
+    "description": "Один из самых надёжных и быстрых 2-терабайтных PCIe 4.0 SSD на рынке: 2 ГБ DRAM, никелированный контроллер, 1200 TBW и поддержка фирменного ПО Samsung Magician с шифрованием TCG Opal."
+  },
+  {
+    "sku": "SSD-ADA-LEG900-2T",
+    "name": "SSD-накопитель ADATA Legend 900 2 ТБ",
+    "category_slug": "storage",
+    "brand": "ADATA",
+    "price": "13990.00",
+    "old_price": null,
+    "stock_qty": 11,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7000
+    },
+    "description": "Доступный 2-терабайтный PCIe 4.0 накопитель с тонким чёрно-золотым радиатором в комплекте и скоростью чтения 7000 МБ/с. Совместим с PlayStation 5, современными материнскими платами и игровыми ноутбуками."
+  },
+  {
+    "sku": "SSD-SAM-990PRO-4T",
+    "name": "SSD-накопитель Samsung 990 PRO 4 ТБ",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "34990.00",
+    "old_price": null,
+    "stock_qty": 4,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 4000,
+      "interface": "PCIe 4.0 x4",
+      "read_mbps": 7450
+    },
+    "description": "Вместительный односторонний флагман PCIe 4.0 на 4 ТБ с 4 ГБ DRAM-буфера и ресурсом 2400 TBW. Односторонняя компоновка чипов позволяет установить его даже в тонкие ноутбуки и компактные рабочие станции."
+  },
+  {
+    "sku": "SSD-MSI-M570P-2T",
+    "name": "SSD-накопитель MSI Spatium M570 Pro Frozr 2 ТБ",
+    "category_slug": "storage",
+    "brand": "MSI",
+    "price": "27990.00",
+    "old_price": "31490.00",
+    "stock_qty": 4,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 5.0 x4",
+      "read_mbps": 12400
+    },
+    "description": "Сверхбыстрый SSD стандарта PCIe 5.0 с фирменным пассивным башенным радиатором на трёх тепловых трубках, предотвращающим троттлинг без шумного мини-вентилятора. Раскрывает слоты M.2 PCIe 5.0 на платах X870/Z890."
+  },
+  {
+    "sku": "SSD-CRU-T705-2T",
+    "name": "SSD-накопитель Crucial T705 2 ТБ",
+    "category_slug": "storage",
+    "brand": "Crucial",
+    "price": "29990.00",
+    "old_price": null,
+    "stock_qty": 5,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 5.0 x4",
+      "read_mbps": 14500
+    },
+    "description": "Высокопроизводительный накопитель PCIe 5.0 со скоростью чтения 14500 МБ/с и поддержкой DirectStorage для мгновенной загрузки датасетов, 8K-исходников и больших игровых миров. Рекомендуется установка под радиатор материнской платы."
+  },
+  {
+    "sku": "SSD-KNG-RENG5-2T",
+    "name": "SSD-накопитель Kingston FURY Renegade G5 2 ТБ",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "30990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 5.0 x4",
+      "read_mbps": 14700
+    },
+    "description": "Новейший накопитель PCIe 5.0 2026 года на энергоэффективном 6-нм контроллере с буфером LPDDR4 и скоростью до 14700 МБ/с. Греется значительно меньше первых моделей Gen5 и выдаёт ресурс 2000 TBW."
+  },
+  {
+    "sku": "SSD-SAM-9100PRO-2T",
+    "name": "SSD-накопитель Samsung 9100 PRO 2 ТБ",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "31990.00",
+    "old_price": null,
+    "stock_qty": 6,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 2000,
+      "interface": "PCIe 5.0 x4",
+      "read_mbps": 14700
+    },
+    "description": "Флагманский PCIe 5.0 SSD нового поколения от Samsung на 5-нм контроллере Presto с улучшенной на 49% энергоэффективностью и чтением до 14700 МБ/с. Идеален для станций под локальный ИИ, монтаж 8K и топ-сборок на B850/X870/Z890."
+  },
+  {
+    "sku": "SSD-ADA-MARS980-4T",
+    "name": "SSD-накопитель ADATA XPG MARS 980 Blade 4 ТБ",
+    "category_slug": "storage",
+    "brand": "ADATA",
+    "price": "49990.00",
+    "old_price": null,
+    "stock_qty": 2,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "NVMe SSD",
+      "capacity_gb": 4000,
+      "interface": "PCIe 5.0 x4",
+      "read_mbps": 14000
+    },
+    "description": "Сверхёмкий 4-терабайтный PCIe 5.0 накопитель со скоростью 14000 МБ/с и холодным 6-нм контроллером, подходящий даже для флагманских игровых ноутбуков с PCIe 5.0 слотом и рабочих станций."
+  },
+  {
+    "sku": "SSD-KNG-A400-480",
+    "name": "SSD-накопитель Kingston A400 480 ГБ (2.5\")",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "3290.00",
+    "old_price": null,
+    "stock_qty": 19,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "SATA SSD",
+      "capacity_gb": 480,
+      "interface": "SATA III",
+      "read_mbps": 500
+    },
+    "description": "Простой и доступный 2.5-дюймовый SATA SSD для ускорения старых ноутбуков и офисных ПК без слота M.2. В разы ускоряет загрузку операционной системы и программ по сравнению с классическим жёстким диском."
+  },
+  {
+    "sku": "SSD-ADA-SU650-960",
+    "name": "SSD-накопитель ADATA Ultimate SU650 960 ГБ (2.5\")",
+    "category_slug": "storage",
+    "brand": "ADATA",
+    "price": "5490.00",
+    "old_price": null,
+    "stock_qty": 14,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "SATA SSD",
+      "capacity_gb": 960,
+      "interface": "SATA III",
+      "read_mbps": 520
+    },
+    "description": "Вместительный SATA SSD объёмом почти 1 ТБ на базе 3D NAND с алгоритмом SLC-кэширования и коррекцией ошибок ECC. Практичный второй диск под медиатеку и игры, когда все слоты M.2 на плате уже заняты."
+  },
+  {
+    "sku": "SSD-SAM-870EVO-1T",
+    "name": "SSD-накопитель Samsung 870 EVO 1 ТБ (2.5\")",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "8990.00",
+    "old_price": "9990.00",
+    "stock_qty": 12,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "SATA SSD",
+      "capacity_gb": 1000,
+      "interface": "SATA III",
+      "read_mbps": 560
+    },
+    "description": "Эталонный SATA III накопитель с буфером LPDDR4 1 ГБ, памятью V-NAND TLC, ресурсом 600 TBW и 5-летней гарантией. Держит максимальную для интерфейса скорость без просадок на всём объёме записи."
+  },
+  {
+    "sku": "SSD-KNG-XS1000-1T",
+    "name": "Внешний SSD Kingston XS1000 1 ТБ USB-C",
+    "category_slug": "storage",
+    "brand": "Kingston",
+    "price": "7990.00",
+    "old_price": null,
+    "stock_qty": 13,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "Внешний SSD",
+      "capacity_gb": 1000,
+      "interface": "USB 3.2 Gen2",
+      "read_mbps": 1050
+    },
+    "description": "Ультракомпактный карманный внешний SSD весом всего 29 граммов и размером чуть больше флешки. Подключается по USB-C со скоростью до 1050 МБ/с — удобен для резервных копий и переноса проектов между Mac и Windows."
+  },
+  {
+    "sku": "SSD-CRU-X9PRO-2T",
+    "name": "Внешний SSD Crucial X9 Pro 2 ТБ USB-C",
+    "category_slug": "storage",
+    "brand": "Crucial",
+    "price": "14990.00",
+    "old_price": null,
+    "stock_qty": 8,
+    "warranty_months": 60,
+    "attributes": {
+      "type": "Внешний SSD",
+      "capacity_gb": 2000,
+      "interface": "USB 3.2 Gen2",
+      "read_mbps": 1050
+    },
+    "description": "Внешний накопитель в анодированном алюминиевом корпусе с защитой от пыли и влаги IP55 и стабильной записью без падений скорости. Популярен у фотографов и видеографов для прямого монтажа с диска на MacBook и iPad."
+  },
+  {
+    "sku": "SSD-SAM-T7SH-2T",
+    "name": "Внешний SSD Samsung Portable T7 Shield 2 ТБ USB-C",
+    "category_slug": "storage",
+    "brand": "Samsung",
+    "price": "16490.00",
+    "old_price": "18490.00",
+    "stock_qty": 7,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "Внешний SSD",
+      "capacity_gb": 2000,
+      "interface": "USB 3.2 Gen2",
+      "read_mbps": 1050
+    },
+    "description": "Ударопрочный прорезиненный внешний SSD с влагозащитой IP65, выдерживающий падение с высоты до 3 метров, и аппаратным шифрованием AES-256. В комплекте оба кабеля: USB-C — USB-C и USB-C — USB-A."
+  },
+  {
+    "sku": "HDD-SGT-BARRA-2T",
+    "name": "Жесткий диск Seagate BarraCuda 2 ТБ (3.5\")",
+    "category_slug": "storage",
+    "brand": "Seagate",
+    "price": "6490.00",
+    "old_price": null,
+    "stock_qty": 15,
+    "warranty_months": 24,
+    "attributes": {
+      "type": "HDD 3.5\"",
+      "capacity_gb": 2000,
+      "interface": "SATA III",
+      "read_mbps": 220
+    },
+    "description": "Классический настольный жёсткий диск 7200 об/мин с кэшем 256 МБ для бюджетного хранения фотоархивов, фильмов и резервных копий. Экономичное дополнение к системному NVMe SSD."
+  },
+  {
+    "sku": "HDD-WD-RED-4T",
+    "name": "Жесткий диск WD Red Plus 4 ТБ CMR (3.5\")",
+    "category_slug": "storage",
+    "brand": "WD",
+    "price": "11990.00",
+    "old_price": null,
+    "stock_qty": 0,
+    "warranty_months": 36,
+    "attributes": {
+      "type": "HDD 3.5\"",
+      "capacity_gb": 4000,
+      "interface": "SATA III",
+      "read_mbps": 175
+    },
+    "description": "Тихий и надёжный диск с традиционной магнитной записью CMR (5400 об/мин), рассчитанный на круглосуточную работу 24/7 в домашних серверах NAS и RAID-массивах. Пониженные вибрации и трёхлетняя гарантия."
+  }
+]
