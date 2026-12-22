@@ -1,5 +1,10 @@
 """Service layer: local embeddings and strict Pydantic contracts for the 5 store services."""
 
+from ai_support.services.catalog import (
+    DEFAULT_RRF_K,
+    compute_discount,
+    search_products,
+)
 from ai_support.services.embeddings import (
     DEFAULT_BATCH_SIZE,
     DEFAULT_QUERY_CACHE_SIZE,
@@ -35,6 +40,7 @@ from ai_support.services.schemas import (
 __all__ = [
     "DEFAULT_BATCH_SIZE",
     "DEFAULT_QUERY_CACHE_SIZE",
+    "DEFAULT_RRF_K",
     "CalculateCheckoutInput",
     "CalculateCheckoutOutput",
     "CheckoutItemInput",
@@ -59,5 +65,7 @@ __all__ = [
     "SearchProductsOutput",
     "ServiceModel",
     "SortBy",
+    "compute_discount",
     "get_embedding_service",
+    "search_products",
 ]
