@@ -2,7 +2,9 @@
 
 from ai_support.services.catalog import (
     DEFAULT_RRF_K,
+    compare_products,
     compute_discount,
+    get_product_details,
     search_products,
 )
 from ai_support.services.embeddings import (
@@ -65,7 +67,9 @@ __all__ = [
     "SearchProductsOutput",
     "ServiceModel",
     "SortBy",
+    "compare_products",
     "compute_discount",
     "get_embedding_service",
+    "get_product_details",
     "search_products",
 ]

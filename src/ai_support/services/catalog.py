@@ -9,9 +9,15 @@ from typing import Any
 from sqlalchemy import Select, func, literal_column, select
 from sqlalchemy.ext.asyncio import AsyncSession
 
-from ai_support.db.models import Category, Product
+from ai_support.db.models import Category, Product, StoreSetting
 from ai_support.services.embeddings import EmbeddingProvider, get_embedding_service
 from ai_support.services.schemas import (
+    CompareProductsInput,
+    CompareProductsOutput,
+    ComparisonAttributeRow,
+    ProductDetails,
+    ProductDetailsInput,
+    ProductDetailsOutput,
     ProductSearchItem,
     SearchProductsInput,
     SearchProductsOutput,
@@ -21,6 +27,7 @@ DEFAULT_RRF_K = 60
 DEFAULT_VECTOR_WEIGHT = 1.0
 DEFAULT_FTS_WEIGHT = 1.2
 DEFAULT_MAX_VECTOR_DISTANCE = 0.52
+DEFAULT_RETURN_DAYS = 14
 _TITLE_SKU_WEIGHTS = literal_column("ARRAY[0.0, 0.0, 0.4, 1.0]::real[]")
 _TWO_PLACES = Decimal("0.01")
 _HUNDRED = Decimal("100")
@@ -404,4 +411,169 @@ async def search_products(
         total_found=total_found,
         applied_filters=applied_filters,
         message=message,
+    )
+
+
+async def _get_return_days(session: AsyncSession) -> int:
+    raw = await session.scalar(
+        select(StoreSetting.value).where(StoreSetting.key == "return_days")
+    )
+    if raw is None:
+        return DEFAULT_RETURN_DAYS
+    parsed = int(str(raw).strip())
+    if parsed < 0:
+        raise ValueError(f"Invalid return_days setting in store_settings: {raw!r}")
+    return parsed
+
+
+def _to_product_details(
+    product: Product,
+    *,
+    category_slug: str,
+    category_name: str,
+    return_days: int,
+) -> ProductDetails:
+    discount_amount, discount_percent = compute_discount(product.price, product.old_price)
+    return ProductDetails(
+        sku=product.sku,
+        name=product.name,
+        category_slug=category_slug,
+        category_name=category_name,
+        brand=product.brand,
+        price=product.price,
+        old_price=product.old_price,
+        discount_amount=discount_amount,
+        discount_percent=discount_percent,
+        stock_qty=product.stock_qty,
+        in_stock=product.stock_qty > 0,
+        warranty_months=product.warranty_months,
+        return_days=return_days,
+        attributes=dict(product.attributes),
+        description=product.description,
+    )
+
+
+def _values_differ(values: Sequence[Any]) -> bool:
+    if len(values) < 2:
+        return False
+    first = values[0]
+    first_is_bool = isinstance(first, bool)
+    return any(
+        (isinstance(val, bool) != first_is_bool) or (val != first)
+        for val in values[1:]
+    )
+
+
+def _build_attribute_matrix(products: Sequence[ProductDetails]) -> list[ComparisonAttributeRow]:
+    if len(products) < 2:
+        return []
+
+    all_keys = sorted({key for product in products for key in product.attributes})
+    matrix: list[ComparisonAttributeRow] = []
+    for key in all_keys:
+        values = {product.sku: product.attributes.get(key) for product in products}
+        matrix.append(
+            ComparisonAttributeRow(
+                attribute=key,
+                values=values,
+                is_different=_values_differ(list(values.values())),
+            )
+        )
+    return matrix
+
+
+async def get_product_details(
+    session: AsyncSession,
+    params: ProductDetailsInput,
+) -> ProductDetailsOutput:
+    """Fetch complete product specifications, discount, stock, warranty, and return days by SKU."""
+    stmt = (
+        select(Product, Category.slug, Category.name)
+        .join(Category, Category.id == Product.category_id)
+        .where(func.lower(Product.sku) == params.sku.lower())
+    )
+    row = (await session.execute(stmt)).one_or_none()
+    if row is None:
+        return ProductDetailsOutput(
+            found=False,
+            product=None,
+            message=f"Товар с артикулом {params.sku!r} не найден в каталоге.",
+        )
+
+    product, category_slug, category_name = row
+    return_days = await _get_return_days(session)
+    details = _to_product_details(
+        product,
+        category_slug=str(category_slug),
+        category_name=str(category_name),
+        return_days=return_days,
+    )
+    return ProductDetailsOutput(found=True, product=details, message=None)
+
+
+async def compare_products(
+    session: AsyncSession,
+    params: CompareProductsInput,
+) -> CompareProductsOutput:
+    """Build a side-by-side JSONB attribute comparison matrix for 2 to 4 products by SKU."""
+    requested_lower = [sku.lower() for sku in params.skus]
+    stmt = (
+        select(Product, Category.slug, Category.name)
+        .join(Category, Category.id == Product.category_id)
+        .where(func.lower(Product.sku).in_(requested_lower))
+    )
+    rows = (await session.execute(stmt)).all()
+    by_sku_lower = {
+        row[0].sku.lower(): (row[0], str(row[1]), str(row[2]))
+        for row in rows
+    }
+
+    return_days = await _get_return_days(session) if by_sku_lower else DEFAULT_RETURN_DAYS
+
+    products: list[ProductDetails] = []
+    missing_skus: list[str] = []
+    for requested_sku in params.skus:
+        match = by_sku_lower.get(requested_sku.lower())
+        if match is None:
+            missing_skus.append(requested_sku)
+            continue
+        product, category_slug, category_name = match
+        products.append(
+            _to_product_details(
+                product,
+                category_slug=category_slug,
+                category_name=category_name,
+                return_days=return_days,
+            )
+        )
+
+    same_category = len({item.category_slug for item in products}) <= 1
+    attribute_matrix = _build_attribute_matrix(products)
+
+    notes: list[str] = []
+    if not products:
+        notes.append(f"Товары с артикулами {', '.join(missing_skus)} не найдены в каталоге.")
+    elif len(products) == 1:
+        notes.append(
+            f"Для сравнения недостаточно товаров: не найдены артикулы {', '.join(missing_skus)}. "
+            f"Найден только {products[0].sku}."
+        )
+    else:
+        if missing_skus:
+            notes.append(
+                f"Часть артикулов не найдена ({', '.join(missing_skus)}); "
+                "сравнение выполнено для найденных товаров."
+            )
+        if not same_category:
+            notes.append(
+                "Сравниваемые товары относятся к разным категориям; "
+                "часть характеристик отсутствует у отдельных моделей."
+            )
+
+    return CompareProductsOutput(
+        products=products,
+        missing_skus=missing_skus,
+        attribute_matrix=attribute_matrix,
+        same_category=same_category,
+        message=" ".join(notes) if notes else None,
     )
