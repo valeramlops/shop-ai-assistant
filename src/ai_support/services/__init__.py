@@ -14,6 +14,11 @@ from ai_support.services.embeddings import (
     LocalEmbeddingService,
     get_embedding_service,
 )
+from ai_support.services.policies import (
+    DEFAULT_POLICY_RRF_K,
+    TOPIC_SETTING_KEYS,
+    search_store_policies,
+)
 from ai_support.services.schemas import (
     CalculateCheckoutInput,
     CalculateCheckoutOutput,
@@ -41,8 +46,10 @@ from ai_support.services.schemas import (
 
 __all__ = [
     "DEFAULT_BATCH_SIZE",
+    "DEFAULT_POLICY_RRF_K",
     "DEFAULT_QUERY_CACHE_SIZE",
     "DEFAULT_RRF_K",
+    "TOPIC_SETTING_KEYS",
     "CalculateCheckoutInput",
     "CalculateCheckoutOutput",
     "CheckoutItemInput",
@@ -72,4 +79,5 @@ __all__ = [
     "get_embedding_service",
     "get_product_details",
     "search_products",
+    "search_store_policies",
 ]
