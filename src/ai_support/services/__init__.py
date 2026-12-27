@@ -7,6 +7,12 @@ from ai_support.services.catalog import (
     get_product_details,
     search_products,
 )
+from ai_support.services.checkout import (
+    calculate_checkout,
+    evaluate_delivery_quotes,
+    evaluate_promo_code,
+    resolve_delivery_zone,
+)
 from ai_support.services.embeddings import (
     DEFAULT_BATCH_SIZE,
     DEFAULT_QUERY_CACHE_SIZE,
@@ -74,10 +80,14 @@ __all__ = [
     "SearchProductsOutput",
     "ServiceModel",
     "SortBy",
+    "calculate_checkout",
     "compare_products",
     "compute_discount",
+    "evaluate_delivery_quotes",
+    "evaluate_promo_code",
     "get_embedding_service",
     "get_product_details",
+    "resolve_delivery_zone",
     "search_products",
     "search_store_policies",
 ]
