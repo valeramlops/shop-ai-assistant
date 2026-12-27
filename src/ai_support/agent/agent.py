@@ -17,6 +17,7 @@ from pydantic_ai.providers.openai import OpenAIProvider
 from pydantic_ai.usage import RunUsage
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 
+from ai_support.agent.prompts import SYSTEM_PROMPT
 from ai_support.agent.tools import ToolCallTrace, register_store_tools
 from ai_support.config import Settings, get_settings
 from ai_support.services.embeddings import EmbeddingProvider
@@ -216,6 +217,7 @@ def create_support_agent(
     *,
     model: Model | None = None,
     http_client: httpx2.AsyncClient | None = None,
+    instructions: str | None = None,
     register_tools: bool = True,
 ) -> Agent[AgentDeps, str]:
     """Create the Pydantic AI consultation agent backed by the configured LLM provider."""
@@ -227,6 +229,7 @@ def create_support_agent(
         resolved_model,
         deps_type=AgentDeps,
         output_type=str,
+        instructions=instructions if instructions is not None else SYSTEM_PROMPT,
         name="technovector-support-agent",
     )
     if register_tools:

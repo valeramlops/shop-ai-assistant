@@ -14,6 +14,12 @@ from ai_support.agent.agent import (
     estimate_cost_usd,
     run_agent_with_metrics,
 )
+from ai_support.agent.prompts import (
+    SYSTEM_PROMPT,
+    VALID_CATEGORY_SLUGS,
+    build_system_prompt,
+    prompt_hash,
+)
 from ai_support.agent.tools import (
     ToolCallTrace,
     register_store_tools,
@@ -23,16 +29,20 @@ from ai_support.agent.tools import (
 __all__ = [
     "MODEL_PRICING_USD_PER_1M",
     "RETRYABLE_HTTP_STATUS_CODES",
+    "SYSTEM_PROMPT",
+    "VALID_CATEGORY_SLUGS",
     "AgentDeps",
     "AgentRunMetrics",
     "RetryAsyncTransport",
     "ToolCallTrace",
+    "build_system_prompt",
     "build_usage_limits",
     "compute_run_metrics",
     "create_llm_http_client",
     "create_openai_model",
     "create_support_agent",
     "estimate_cost_usd",
+    "prompt_hash",
     "register_store_tools",
     "run_agent_with_metrics",
     "wrap_untrusted_text",
