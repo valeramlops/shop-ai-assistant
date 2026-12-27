@@ -17,6 +17,7 @@ from pydantic_ai.providers.openai import OpenAIProvider
 from pydantic_ai.usage import RunUsage
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 
+from ai_support.agent.tools import ToolCallTrace, register_store_tools
 from ai_support.config import Settings, get_settings
 from ai_support.services.embeddings import EmbeddingProvider
 
@@ -114,6 +115,7 @@ class AgentDeps:
     embedder: EmbeddingProvider | None = None
     settings: Settings = field(default_factory=get_settings)
     today: date | None = None
+    tool_traces: list[ToolCallTrace] = field(default_factory=list)
 
 
 def estimate_cost_usd(
@@ -214,18 +216,22 @@ def create_support_agent(
     *,
     model: Model | None = None,
     http_client: httpx2.AsyncClient | None = None,
+    register_tools: bool = True,
 ) -> Agent[AgentDeps, str]:
     """Create the Pydantic AI consultation agent backed by the configured LLM provider."""
     resolved = settings or get_settings()
     resolved_model: Model = (
         model if model is not None else create_openai_model(resolved, http_client=http_client)
     )
-    return Agent(
+    agent: Agent[AgentDeps, str] = Agent(
         resolved_model,
         deps_type=AgentDeps,
         output_type=str,
         name="technovector-support-agent",
     )
+    if register_tools:
+        register_store_tools(agent)
+    return agent
 
 
 async def run_agent_with_metrics(
