@@ -1,0 +1,259 @@
+"""Pydantic AI agent core with OpenAI-compatible provider, HTTP 503/429 retry, and usage metrics."""
+
+import asyncio
+import time
+from collections.abc import Awaitable, Callable, Mapping
+from dataclasses import dataclass, field
+from datetime import date
+from decimal import ROUND_HALF_UP, Decimal
+
+import httpx2
+from openai import AsyncOpenAI
+from pydantic import BaseModel, ConfigDict, Field
+from pydantic_ai import Agent, UsageLimits
+from pydantic_ai.models import Model
+from pydantic_ai.models.openai import OpenAIChatModel
+from pydantic_ai.providers.openai import OpenAIProvider
+from pydantic_ai.usage import RunUsage
+from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
+
+from ai_support.config import Settings, get_settings
+from ai_support.services.embeddings import EmbeddingProvider
+
+RETRYABLE_HTTP_STATUS_CODES: frozenset[int] = frozenset({429, 503})
+_ONE_MILLION = Decimal("1000000")
+_COST_QUANT = Decimal("0.000001")
+
+# Approximate (input_usd_per_1M, output_usd_per_1M) estimates for cost tracking.
+# Free-tier Google AI Studio and local Ollama models default to $0.00; paid aggregator models
+# carry explicit estimates so Stage 4 eval reports can compare price/quality cleanly.
+MODEL_PRICING_USD_PER_1M: dict[str, tuple[Decimal, Decimal]] = {
+    "gemma-4-26b-a4b-it": (Decimal("0.00"), Decimal("0.00")),
+    "gemma-4-31b-it": (Decimal("0.00"), Decimal("0.00")),
+    "google/gemma-4-26b-a4b-it": (Decimal("0.15"), Decimal("0.45")),
+    "google/gemma-4-31b-it": (Decimal("0.30"), Decimal("0.90")),
+    "qwen3.5:9b": (Decimal("0.00"), Decimal("0.00")),
+}
+
+
+class RetryAsyncTransport(httpx2.AsyncBaseTransport):
+    """httpx2 async transport retrying HTTP 503/429 responses with configurable delay."""
+
+    def __init__(
+        self,
+        wrapped: httpx2.AsyncBaseTransport,
+        *,
+        max_retries: int = 4,
+        retry_delay_seconds: float = 2.5,
+        sleep_fn: Callable[[float], Awaitable[None]] = asyncio.sleep,
+    ) -> None:
+        if max_retries < 0:
+            raise ValueError("max_retries cannot be negative")
+        if retry_delay_seconds < 0:
+            raise ValueError("retry_delay_seconds cannot be negative")
+        self._wrapped = wrapped
+        self.max_retries = max_retries
+        self.retry_delay_seconds = retry_delay_seconds
+        self._sleep = sleep_fn
+        self.retry_count = 0
+        self.retry_statuses: list[int] = []
+
+    def _compute_delay(self, response: httpx2.Response) -> float:
+        raw_retry_after = response.headers.get("retry-after")
+        if raw_retry_after is not None:
+            try:
+                parsed = float(raw_retry_after.strip())
+                if parsed >= 0:
+                    cap = max(self.retry_delay_seconds * 4.0, 30.0)
+                    return min(parsed, cap)
+            except ValueError:
+                pass
+        return self.retry_delay_seconds
+
+    async def handle_async_request(self, request: httpx2.Request) -> httpx2.Response:
+        attempt = 0
+        while True:
+            response = await self._wrapped.handle_async_request(request)
+            if (
+                response.status_code not in RETRYABLE_HTTP_STATUS_CODES
+                or attempt >= self.max_retries
+            ):
+                return response
+            delay = self._compute_delay(response)
+            self.retry_statuses.append(response.status_code)
+            await response.aclose()
+            attempt += 1
+            self.retry_count += 1
+            await self._sleep(delay)
+
+    async def aclose(self) -> None:
+        await self._wrapped.aclose()
+
+
+class AgentRunMetrics(BaseModel):
+    """Token usage, latency, retries, and estimated USD cost captured from Pydantic AI."""
+
+    model_config = ConfigDict(extra="forbid")
+
+    model_name: str
+    requests: int = Field(default=0, ge=0)
+    tool_calls: int = Field(default=0, ge=0)
+    input_tokens: int = Field(default=0, ge=0)
+    output_tokens: int = Field(default=0, ge=0)
+    total_tokens: int = Field(default=0, ge=0)
+    elapsed_ms: float = Field(default=0.0, ge=0.0)
+    estimated_cost_usd: Decimal = Decimal("0.000000")
+    http_retries: int = Field(default=0, ge=0)
+
+
+@dataclass
+class AgentDeps:
+    """Runtime dependencies injected into Pydantic AI RunContext[AgentDeps]."""
+
+    session_factory: async_sessionmaker[AsyncSession] | None = None
+    embedder: EmbeddingProvider | None = None
+    settings: Settings = field(default_factory=get_settings)
+    today: date | None = None
+
+
+def estimate_cost_usd(
+    model_name: str,
+    *,
+    input_tokens: int,
+    output_tokens: int,
+    pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
+) -> Decimal:
+    """Compute estimated USD cost in Decimal from token counts and per-1M pricing."""
+    if input_tokens < 0 or output_tokens < 0:
+        raise ValueError("Token counts cannot be negative")
+    rates = pricing_table.get(model_name)
+    if rates is None:
+        return Decimal("0.000000")
+    in_rate, out_rate = rates
+    raw_cost = (
+        (Decimal(input_tokens) * in_rate) + (Decimal(output_tokens) * out_rate)
+    ) / _ONE_MILLION
+    return raw_cost.quantize(_COST_QUANT, rounding=ROUND_HALF_UP)
+
+
+def compute_run_metrics(
+    usage: RunUsage,
+    *,
+    elapsed_ms: float,
+    model_name: str,
+    http_retries: int = 0,
+    pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
+) -> AgentRunMetrics:
+    """Build AgentRunMetrics directly from Pydantic AI result.usage()."""
+    input_tokens = int(usage.input_tokens or 0)
+    output_tokens = int(usage.output_tokens or 0)
+    return AgentRunMetrics(
+        model_name=model_name,
+        requests=int(usage.requests or 0),
+        tool_calls=int(usage.tool_calls or 0),
+        input_tokens=input_tokens,
+        output_tokens=output_tokens,
+        total_tokens=input_tokens + output_tokens,
+        elapsed_ms=round(max(elapsed_ms, 0.0), 1),
+        estimated_cost_usd=estimate_cost_usd(
+            model_name,
+            input_tokens=input_tokens,
+            output_tokens=output_tokens,
+            pricing_table=pricing_table,
+        ),
+        http_retries=max(http_retries, 0),
+    )
+
+
+def create_llm_http_client(
+    settings: Settings,
+    *,
+    transport: httpx2.AsyncBaseTransport | None = None,
+    sleep_fn: Callable[[float], Awaitable[None]] = asyncio.sleep,
+) -> tuple[httpx2.AsyncClient, RetryAsyncTransport]:
+    """Build an httpx2.AsyncClient wrapped with RetryAsyncTransport for HTTP 503/429."""
+    base_transport = transport or httpx2.AsyncHTTPTransport()
+    retry_transport = RetryAsyncTransport(
+        base_transport,
+        max_retries=settings.llm_max_retries,
+        retry_delay_seconds=settings.llm_retry_delay_seconds,
+        sleep_fn=sleep_fn,
+    )
+    client = httpx2.AsyncClient(
+        transport=retry_transport,
+        timeout=httpx2.Timeout(settings.llm_timeout_seconds),
+    )
+    return client, retry_transport
+
+
+def create_openai_model(
+    settings: Settings,
+    *,
+    http_client: httpx2.AsyncClient | None = None,
+) -> OpenAIChatModel:
+    """Build an OpenAI-compatible Pydantic AI model configured from Settings (.env)."""
+    # Disable SDK internal retries so RetryAsyncTransport owns the exact 503/429 policy.
+    openai_client = AsyncOpenAI(
+        api_key=settings.llm_api_key or "ollama",
+        base_url=settings.llm_base_url,
+        http_client=http_client,
+        timeout=settings.llm_timeout_seconds,
+        max_retries=0,
+    )
+    provider = OpenAIProvider(openai_client=openai_client)
+    return OpenAIChatModel(settings.llm_model, provider=provider)
+
+
+def build_usage_limits(settings: Settings) -> UsageLimits:
+    """Build Pydantic AI UsageLimits capping tool calls per turn from Settings."""
+    return UsageLimits(tool_calls_limit=settings.agent_max_tool_calls)
+
+
+def create_support_agent(
+    settings: Settings | None = None,
+    *,
+    model: Model | None = None,
+    http_client: httpx2.AsyncClient | None = None,
+) -> Agent[AgentDeps, str]:
+    """Create the Pydantic AI consultation agent backed by the configured LLM provider."""
+    resolved = settings or get_settings()
+    resolved_model: Model = (
+        model if model is not None else create_openai_model(resolved, http_client=http_client)
+    )
+    return Agent(
+        resolved_model,
+        deps_type=AgentDeps,
+        output_type=str,
+        name="technovector-support-agent",
+    )
+
+
+async def run_agent_with_metrics(
+    agent: Agent[AgentDeps, str],
+    user_prompt: str,
+    *,
+    deps: AgentDeps,
+    usage_limits: UsageLimits | None = None,
+    retry_transport: RetryAsyncTransport | None = None,
+    pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
+) -> tuple[str, AgentRunMetrics]:
+    """Execute one agent run and return (answer_text, AgentRunMetrics)."""
+    retries_before = retry_transport.retry_count if retry_transport is not None else 0
+    started = time.perf_counter()
+    result = await agent.run(
+        user_prompt,
+        deps=deps,
+        usage_limits=usage_limits or build_usage_limits(deps.settings),
+    )
+    elapsed_ms = (time.perf_counter() - started) * 1000.0
+    retries_used = (
+        retry_transport.retry_count - retries_before if retry_transport is not None else 0
+    )
+    metrics = compute_run_metrics(
+        result.usage,
+        elapsed_ms=elapsed_ms,
+        model_name=deps.settings.llm_model,
+        http_retries=retries_used,
+        pricing_table=pricing_table,
+    )
+    return str(result.output), metrics
