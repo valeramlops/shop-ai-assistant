@@ -2,7 +2,7 @@
 
 import asyncio
 import time
-from collections.abc import Awaitable, Callable, Mapping
+from collections.abc import Awaitable, Callable, Mapping, Sequence
 from dataclasses import dataclass, field
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
@@ -11,6 +11,8 @@ import httpx2
 from openai import AsyncOpenAI
 from pydantic import BaseModel, ConfigDict, Field
 from pydantic_ai import Agent, UsageLimits
+from pydantic_ai.capabilities import ProcessHistory
+from pydantic_ai.messages import ModelMessage, ModelRequest, ToolReturnPart, UserPromptPart
 from pydantic_ai.models import Model
 from pydantic_ai.models.openai import OpenAIChatModel
 from pydantic_ai.providers.openai import OpenAIProvider
@@ -23,6 +25,7 @@ from ai_support.config import Settings, get_settings
 from ai_support.services.embeddings import EmbeddingProvider
 
 RETRYABLE_HTTP_STATUS_CODES: frozenset[int] = frozenset({429, 503})
+DEFAULT_MAX_HISTORY_MESSAGES = 24
 _ONE_MILLION = Decimal("1000000")
 _COST_QUANT = Decimal("0.000001")
 
@@ -212,6 +215,64 @@ def build_usage_limits(settings: Settings) -> UsageLimits:
     return UsageLimits(tool_calls_limit=settings.agent_max_tool_calls)
 
 
+@dataclass(frozen=True)
+class AgentTurnResult:
+    """Complete outcome of a single multi-turn agent exchange."""
+
+    answer: str
+    message_history: list[ModelMessage]
+    tool_traces: list[ToolCallTrace]
+    metrics: AgentRunMetrics
+    error: str | None = None
+
+
+def _is_user_turn_start(message: ModelMessage) -> bool:
+    if not isinstance(message, ModelRequest):
+        return False
+    has_user_prompt = any(isinstance(part, UserPromptPart) for part in message.parts)
+    has_tool_return = any(isinstance(part, ToolReturnPart) for part in message.parts)
+    return has_user_prompt and not has_tool_return
+
+
+def trim_message_history(
+    messages: Sequence[ModelMessage],
+    *,
+    max_messages: int = DEFAULT_MAX_HISTORY_MESSAGES,
+) -> list[ModelMessage]:
+    """Keep the most recent messages without ever splitting a tool-call/tool-return pair."""
+    if max_messages <= 0:
+        raise ValueError("max_messages must be positive")
+    msg_list = list(messages)
+    if len(msg_list) <= max_messages:
+        return msg_list
+
+    start_idx = len(msg_list) - max_messages
+    for idx in range(start_idx, len(msg_list)):
+        if _is_user_turn_start(msg_list[idx]):
+            return msg_list[idx:]
+
+    # Current turn itself spans more than max_messages (e.g. multiple tool calls):
+    # walk back to keep the opening user prompt of the active turn intact.
+    for idx in range(start_idx - 1, -1, -1):
+        if _is_user_turn_start(msg_list[idx]):
+            return msg_list[idx:]
+
+    return msg_list[start_idx:]
+
+
+def make_history_processor(
+    max_messages: int = DEFAULT_MAX_HISTORY_MESSAGES,
+) -> Callable[[list[ModelMessage]], list[ModelMessage]]:
+    """Build a Pydantic AI ProcessHistory callback capping history on clean user boundaries."""
+    if max_messages <= 0:
+        raise ValueError("max_messages must be positive")
+
+    def _processor(messages: list[ModelMessage]) -> list[ModelMessage]:
+        return trim_message_history(messages, max_messages=max_messages)
+
+    return _processor
+
+
 def create_support_agent(
     settings: Settings | None = None,
     *,
@@ -219,6 +280,7 @@ def create_support_agent(
     http_client: httpx2.AsyncClient | None = None,
     instructions: str | None = None,
     register_tools: bool = True,
+    max_history_messages: int = DEFAULT_MAX_HISTORY_MESSAGES,
 ) -> Agent[AgentDeps, str]:
     """Create the Pydantic AI consultation agent backed by the configured LLM provider."""
     resolved = settings or get_settings()
@@ -230,6 +292,7 @@ def create_support_agent(
         deps_type=AgentDeps,
         output_type=str,
         instructions=instructions if instructions is not None else SYSTEM_PROMPT,
+        capabilities=[ProcessHistory(make_history_processor(max_history_messages))],
         name="technovector-support-agent",
     )
     if register_tools:
@@ -237,23 +300,28 @@ def create_support_agent(
     return agent
 
 
-async def run_agent_with_metrics(
+async def run_agent_turn(
     agent: Agent[AgentDeps, str],
     user_prompt: str,
     *,
     deps: AgentDeps,
+    message_history: Sequence[ModelMessage] | None = None,
     usage_limits: UsageLimits | None = None,
     retry_transport: RetryAsyncTransport | None = None,
     pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
-) -> tuple[str, AgentRunMetrics]:
-    """Execute one agent run and return (answer_text, AgentRunMetrics)."""
+) -> AgentTurnResult:
+    """Execute one conversation turn with multi-turn message_history, traces, and metrics."""
     retries_before = retry_transport.retry_count if retry_transport is not None else 0
+    traces_before = len(deps.tool_traces)
     started = time.perf_counter()
+
     result = await agent.run(
         user_prompt,
         deps=deps,
+        message_history=list(message_history) if message_history is not None else None,
         usage_limits=usage_limits or build_usage_limits(deps.settings),
     )
+
     elapsed_ms = (time.perf_counter() - started) * 1000.0
     retries_used = (
         retry_transport.retry_count - retries_before if retry_transport is not None else 0
@@ -265,4 +333,33 @@ async def run_agent_with_metrics(
         http_retries=retries_used,
         pricing_table=pricing_table,
     )
-    return str(result.output), metrics
+    return AgentTurnResult(
+        answer=str(result.output),
+        message_history=list(result.all_messages()),
+        tool_traces=list(deps.tool_traces[traces_before:]),
+        metrics=metrics,
+        error=None,
+    )
+
+
+async def run_agent_with_metrics(
+    agent: Agent[AgentDeps, str],
+    user_prompt: str,
+    *,
+    deps: AgentDeps,
+    message_history: Sequence[ModelMessage] | None = None,
+    usage_limits: UsageLimits | None = None,
+    retry_transport: RetryAsyncTransport | None = None,
+    pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
+) -> tuple[str, AgentRunMetrics]:
+    """Execute one agent run and return (answer_text, AgentRunMetrics)."""
+    turn = await run_agent_turn(
+        agent,
+        user_prompt,
+        deps=deps,
+        message_history=message_history,
+        usage_limits=usage_limits,
+        retry_transport=retry_transport,
+        pricing_table=pricing_table,
+    )
+    return turn.answer, turn.metrics
