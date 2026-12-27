@@ -7,16 +7,19 @@ from dataclasses import dataclass, field
 from datetime import date
 from decimal import ROUND_HALF_UP, Decimal
 
+import asyncpg
 import httpx2
-from openai import AsyncOpenAI
+from openai import APIError, AsyncOpenAI
 from pydantic import BaseModel, ConfigDict, Field
 from pydantic_ai import Agent, UsageLimits
 from pydantic_ai.capabilities import ProcessHistory
+from pydantic_ai.exceptions import ModelHTTPError, UnexpectedModelBehavior, UsageLimitExceeded
 from pydantic_ai.messages import ModelMessage, ModelRequest, ToolReturnPart, UserPromptPart
 from pydantic_ai.models import Model
 from pydantic_ai.models.openai import OpenAIChatModel
 from pydantic_ai.providers.openai import OpenAIProvider
 from pydantic_ai.usage import RunUsage
+from sqlalchemy.exc import SQLAlchemyError
 from sqlalchemy.ext.asyncio import AsyncSession, async_sessionmaker
 
 from ai_support.agent.prompts import SYSTEM_PROMPT
@@ -281,6 +284,7 @@ def create_support_agent(
     instructions: str | None = None,
     register_tools: bool = True,
     max_history_messages: int = DEFAULT_MAX_HISTORY_MESSAGES,
+    retries: int = 2,
 ) -> Agent[AgentDeps, str]:
     """Create the Pydantic AI consultation agent backed by the configured LLM provider."""
     resolved = settings or get_settings()
@@ -292,12 +296,58 @@ def create_support_agent(
         deps_type=AgentDeps,
         output_type=str,
         instructions=instructions if instructions is not None else SYSTEM_PROMPT,
+        retries=retries,
         capabilities=[ProcessHistory(make_history_processor(max_history_messages))],
         name="technovector-support-agent",
     )
     if register_tools:
         register_store_tools(agent)
     return agent
+
+
+def _format_user_facing_error(exc: Exception) -> tuple[str, str]:
+    """Map runtime/DB/API exceptions to clean Russian user messages without leaking tracebacks."""
+    if isinstance(exc, UsageLimitExceeded):
+        return (
+            "Запрос оказался слишком сложным и превысил лимит обращений к каталогу. "
+            "Пожалуйста, уточните вопрос или разбейте его на 2 коротких шага.",
+            f"usage_limit_exceeded: {exc}",
+        )
+    if isinstance(exc, httpx2.TimeoutException):
+        return (
+            "Сервис ИИ не успел ответить вовремя (таймаут). "
+            "Пожалуйста, повторите запрос через несколько секунд.",
+            f"llm_timeout: {type(exc).__name__}",
+        )
+    if isinstance(exc, TimeoutError):
+        return (
+            "База данных каталога временно не отвечает (таймаут). "
+            "Пожалуйста, повторите запрос через несколько секунд.",
+            f"db_timeout: {type(exc).__name__}",
+        )
+    if isinstance(exc, (SQLAlchemyError, asyncpg.PostgresError)):
+        return (
+            "Не удалось получить данные из базы каталога. "
+            "Пожалуйста, повторите запрос через несколько секунд.",
+            f"db_error: {type(exc).__name__}",
+        )
+    if isinstance(exc, (ModelHTTPError, APIError, httpx2.HTTPError)):
+        return (
+            "Сервис ИИ временно недоступен или перегружен после нескольких попыток. "
+            "Пожалуйста, повторите запрос чуть позже.",
+            f"llm_api_error: {type(exc).__name__}",
+        )
+    if isinstance(exc, UnexpectedModelBehavior):
+        return (
+            "Не удалось корректно обработать запрос автоматически. "
+            "Попробуйте переформулировать его чуть конкретнее (укажите категорию или SKU).",
+            f"model_retry_exhausted: {type(exc).__name__}",
+        )
+    return (
+        "Произошла непредвиденная ошибка при обработке запроса. "
+        "Пожалуйста, попробуйте повторить его ещё раз.",
+        f"unexpected_error: {type(exc).__name__}",
+    )
 
 
 async def run_agent_turn(
@@ -309,18 +359,40 @@ async def run_agent_turn(
     usage_limits: UsageLimits | None = None,
     retry_transport: RetryAsyncTransport | None = None,
     pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
+    raise_on_error: bool = False,
 ) -> AgentTurnResult:
-    """Execute one conversation turn with multi-turn message_history, traces, and metrics."""
+    """Execute one conversation turn with multi-turn history, traces, metrics, and resilience."""
+    safe_history = list(message_history) if message_history is not None else []
     retries_before = retry_transport.retry_count if retry_transport is not None else 0
     traces_before = len(deps.tool_traces)
     started = time.perf_counter()
 
-    result = await agent.run(
-        user_prompt,
-        deps=deps,
-        message_history=list(message_history) if message_history is not None else None,
-        usage_limits=usage_limits or build_usage_limits(deps.settings),
-    )
+    try:
+        result = await agent.run(
+            user_prompt,
+            deps=deps,
+            message_history=safe_history or None,
+            usage_limits=usage_limits or build_usage_limits(deps.settings),
+        )
+    except Exception as exc:
+        if raise_on_error:
+            raise
+        elapsed_ms = (time.perf_counter() - started) * 1000.0
+        retries_used = (
+            retry_transport.retry_count - retries_before if retry_transport is not None else 0
+        )
+        user_msg, error_code = _format_user_facing_error(exc)
+        return AgentTurnResult(
+            answer=user_msg,
+            message_history=safe_history,
+            tool_traces=list(deps.tool_traces[traces_before:]),
+            metrics=AgentRunMetrics(
+                model_name=deps.settings.llm_model,
+                elapsed_ms=round(max(elapsed_ms, 0.0), 1),
+                http_retries=max(retries_used, 0),
+            ),
+            error=error_code,
+        )
 
     elapsed_ms = (time.perf_counter() - started) * 1000.0
     retries_used = (
@@ -352,7 +424,7 @@ async def run_agent_with_metrics(
     retry_transport: RetryAsyncTransport | None = None,
     pricing_table: Mapping[str, tuple[Decimal, Decimal]] = MODEL_PRICING_USD_PER_1M,
 ) -> tuple[str, AgentRunMetrics]:
-    """Execute one agent run and return (answer_text, AgentRunMetrics)."""
+    """Execute one agent run (propagating errors) and return (answer_text, AgentRunMetrics)."""
     turn = await run_agent_turn(
         agent,
         user_prompt,
@@ -361,5 +433,6 @@ async def run_agent_with_metrics(
         usage_limits=usage_limits,
         retry_transport=retry_transport,
         pricing_table=pricing_table,
+        raise_on_error=True,
     )
     return turn.answer, turn.metrics

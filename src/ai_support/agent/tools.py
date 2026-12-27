@@ -4,8 +4,8 @@ import time
 from decimal import Decimal
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict, Field
-from pydantic_ai import Agent, RunContext
+from pydantic import BaseModel, ConfigDict, Field, ValidationError
+from pydantic_ai import Agent, ModelRetry, RunContext
 
 from ai_support.db import get_ro_session
 from ai_support.services import (
@@ -58,6 +58,15 @@ def _require_session_factory(ctx: RunContext[Any]) -> Any:
     if factory is None:
         raise RuntimeError("AgentDeps.session_factory is required to execute database tools")
     return factory
+
+
+def _format_validation_error(exc: ValidationError) -> str:
+    parts: list[str] = []
+    for err in exc.errors():
+        loc = ".".join(str(item) for item in err.get("loc", ()))
+        msg = err.get("msg", "invalid value")
+        parts.append(f"{loc}: {msg}" if loc else str(msg))
+    return "; ".join(parts)
 
 
 def _record_trace(
@@ -115,21 +124,40 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
             "limit": limit,
         }
         try:
-            params = SearchProductsInput(
-                query=query,
-                category=category,
-                brand=brand,
-                sku=sku,
-                price_min=price_min,
-                price_max=price_max,
-                in_stock_only=in_stock_only,
-                has_discount=has_discount,
-                sort_by=sort_by,
-                limit=limit,
-            )
+            try:
+                params = SearchProductsInput(
+                    query=query,
+                    category=category,
+                    brand=brand,
+                    sku=sku,
+                    price_min=price_min,
+                    price_max=price_max,
+                    in_stock_only=in_stock_only,
+                    has_discount=has_discount,
+                    sort_by=sort_by,
+                    limit=limit,
+                )
+            except ValidationError as exc:
+                raise ModelRetry(
+                    f"Некорректные аргументы search_products: {_format_validation_error(exc)}. "
+                    "Проверь диапазон цен (price_min <= price_max), limit (1..20) и повтори вызов."
+                ) from exc
+
             factory = _require_session_factory(ctx)
             async with get_ro_session(factory) as session:
                 result = await search_products(session, params, embedder=ctx.deps.embedder)
+
+            if (
+                params.category is not None
+                and not result.items
+                and result.message is not None
+                and "Доступные категории:" in result.message
+            ):
+                raise ModelRetry(
+                    f"{result.message} Повтори search_products с корректным slug категории "
+                    "из списка или вызови поиск без параметра category."
+                )
+
             payload = result.model_dump(mode="json")
             _record_trace(
                 ctx,
@@ -147,7 +175,7 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
                 arguments=raw_args,
                 started=started,
                 ok=False,
-                summary="failed",
+                summary="retry" if isinstance(exc, ModelRetry) else "failed",
                 error=str(exc),
             )
             raise
@@ -161,7 +189,13 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
         started = time.perf_counter()
         raw_args = {"sku": sku}
         try:
-            params = ProductDetailsInput(sku=sku)
+            try:
+                params = ProductDetailsInput(sku=sku)
+            except ValidationError as exc:
+                raise ModelRetry(
+                    f"Некорректный SKU для get_product_details: {_format_validation_error(exc)}. "
+                    "Передай непустой артикул товара из каталога."
+                ) from exc
             factory = _require_session_factory(ctx)
             async with get_ro_session(factory) as session:
                 result = await get_product_details(session, params)
@@ -187,7 +221,7 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
                 arguments=raw_args,
                 started=started,
                 ok=False,
-                summary="failed",
+                summary="retry" if isinstance(exc, ModelRetry) else "failed",
                 error=str(exc),
             )
             raise
@@ -201,7 +235,13 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
         started = time.perf_counter()
         raw_args = {"skus": skus}
         try:
-            params = CompareProductsInput(skus=skus)
+            try:
+                params = CompareProductsInput(skus=skus)
+            except ValidationError as exc:
+                raise ModelRetry(
+                    "Для compare_products нужно передать от 2 до 4 уникальных SKU "
+                    f"({_format_validation_error(exc)}). Исправь список skus и повтори вызов."
+                ) from exc
             factory = _require_session_factory(ctx)
             async with get_ro_session(factory) as session:
                 result = await compare_products(session, params)
@@ -229,7 +269,7 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
                 arguments=raw_args,
                 started=started,
                 ok=False,
-                summary="failed",
+                summary="retry" if isinstance(exc, ModelRetry) else "failed",
                 error=str(exc),
             )
             raise
@@ -245,7 +285,14 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
         started = time.perf_counter()
         raw_args = {"query": query, "topic": topic, "top_k": top_k}
         try:
-            params = SearchPoliciesInput(query=query, topic=topic, top_k=top_k)
+            try:
+                params = SearchPoliciesInput(query=query, topic=topic, top_k=top_k)
+            except ValidationError as exc:
+                raise ModelRetry(
+                    "Некорректные аргументы search_store_policies: "
+                    f"{_format_validation_error(exc)}. Используй непустой query, "
+                    "topic из (delivery, returns, warranty, promotions, payment) и top_k 1..10."
+                ) from exc
             factory = _require_session_factory(ctx)
             async with get_ro_session(factory) as session:
                 result = await search_store_policies(session, params, embedder=ctx.deps.embedder)
@@ -275,7 +322,7 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
                 arguments=raw_args,
                 started=started,
                 ok=False,
-                summary="failed",
+                summary="retry" if isinstance(exc, ModelRetry) else "failed",
                 error=str(exc),
             )
             raise
@@ -297,12 +344,18 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
             "promo_code": promo_code,
         }
         try:
-            params = CalculateCheckoutInput(
-                items=items,
-                city_or_zone=city_or_zone,
-                delivery_method=delivery_method,
-                promo_code=promo_code,
-            )
+            try:
+                params = CalculateCheckoutInput(
+                    items=items,
+                    city_or_zone=city_or_zone,
+                    delivery_method=delivery_method,
+                    promo_code=promo_code,
+                )
+            except ValidationError as exc:
+                raise ModelRetry(
+                    f"Некорректные аргументы calculate_checkout: {_format_validation_error(exc)}. "
+                    "Передай непустой список уникальных items (sku, quantity >= 1) и city_or_zone."
+                ) from exc
             factory = _require_session_factory(ctx)
             async with get_ro_session(factory) as session:
                 result = await calculate_checkout(session, params, today=ctx.deps.today)
@@ -328,7 +381,7 @@ def register_store_tools(agent: Agent[Any, str]) -> None:
                 arguments=raw_args,
                 started=started,
                 ok=False,
-                summary="failed",
+                summary="retry" if isinstance(exc, ModelRetry) else "failed",
                 error=str(exc),
             )
             raise
